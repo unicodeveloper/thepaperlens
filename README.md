@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="assets/lens.svg" width="34" alt="" />&nbsp;Trial Lens
+  <img src="assets/lens.svg" width="34" alt="" />&nbsp;The Paper Lens
 </h1>
 
 <p align="center">
@@ -8,19 +8,19 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://trial-lens.pages.dev/">Open Trial Lens ↗</a></strong>
+  <strong><a href="https://the-paper-lens.pages.dev/">Open The Paper Lens ↗</a></strong>
   &nbsp; · &nbsp; <a href="REVIEW-NOTES.md">Read the reviews</a>
   &nbsp; · &nbsp; <a href="REPRODUCING.md">Reproduce the audit</a>
-  &nbsp; · &nbsp; <a href="https://trial-lens.pages.dev/trial-audit.zip">Download the audit ZIP</a>
+  &nbsp; · &nbsp; <a href="https://the-paper-lens.pages.dev/the-paper-lens-audit.zip">Download the audit ZIP</a>
 </p>
 
 <p align="center">
-  <a href="https://trial-lens.pages.dev/"><img src="docs/media/trial-lens.png" width="77%" alt="Trial Lens on desktop, showing paper search and the reviewed library" /></a>
-  <a href="https://trial-lens.pages.dev/"><img src="docs/media/mobile.png" width="21%" alt="Trial Lens on a phone with the searchable country menu open" /></a>
+  <a href="https://the-paper-lens.pages.dev/"><img src="docs/media/the-paper-lens.png" width="77%" alt="The Paper Lens on desktop, showing paper search and the reviewed library" /></a>
+  <a href="https://the-paper-lens.pages.dev/"><img src="docs/media/mobile.png" width="21%" alt="The Paper Lens on a phone with the searchable country menu open" /></a>
 </p>
 
 <p align="center">
-  <strong>30 countries</strong> &nbsp; · &nbsp; <strong>348 indexed papers</strong> &nbsp; · &nbsp; <strong>11 detailed reviews</strong> &nbsp; · &nbsp; <strong>409 references screened</strong>
+  <strong>30 countries</strong> &nbsp; · &nbsp; <strong>348 papers screened internationally</strong> &nbsp; · &nbsp; <strong>11 detailed reviews</strong> &nbsp; · &nbsp; <strong>41,178 international reference entries</strong>
 </p>
 
 ## Start with a country
@@ -28,15 +28,15 @@
 Click **Nigerian** in the headline to choose another country. The library, university filters, charts and live search follow your selection. Share a collection by copying its URL.
 
 <p align="center">
-  <a href="https://trial-lens.pages.dev/#library">Nigeria</a> &nbsp; · &nbsp;
-  <a href="https://trial-lens.pages.dev/?country=GH#library">Ghana</a> &nbsp; · &nbsp;
-  <a href="https://trial-lens.pages.dev/?country=KE#library">Kenya</a> &nbsp; · &nbsp;
-  <a href="https://trial-lens.pages.dev/?country=IN#library">India</a> &nbsp; · &nbsp;
-  <a href="https://trial-lens.pages.dev/?country=BR#library">Brazil</a> &nbsp; · &nbsp;
-  <a href="https://trial-lens.pages.dev/?country=GB#library">United Kingdom</a>
+  <a href="https://the-paper-lens.pages.dev/#library">Nigeria</a> &nbsp; · &nbsp;
+  <a href="https://the-paper-lens.pages.dev/?country=GH#library">Ghana</a> &nbsp; · &nbsp;
+  <a href="https://the-paper-lens.pages.dev/?country=KE#library">Kenya</a> &nbsp; · &nbsp;
+  <a href="https://the-paper-lens.pages.dev/?country=IN#library">India</a> &nbsp; · &nbsp;
+  <a href="https://the-paper-lens.pages.dev/?country=BR#library">Brazil</a> &nbsp; · &nbsp;
+  <a href="https://the-paper-lens.pages.dev/?country=GB#library">United Kingdom</a>
 </p>
 
-[**Nigeria**](https://trial-lens.pages.dev/) opens 11 detailed reviews across 20 universities and 7 fields. **Each of the other 29 countries** opens 12 papers selected by first-author affiliation. We checked their bibliographic records against OpenAlex and Crossref. Their findings and peer-review status remain unverified. [How we selected the papers](REPRODUCING.md#international-catalogue).
+[**Nigeria**](https://the-paper-lens.pages.dev/) opens 11 detailed reviews across 20 universities and 7 fields. **Each of the other 29 countries** opens 12 papers selected by first-author affiliation. Open **Read audit notes** or **See checks and sources** to inspect the version, calculations, citations and evidence of peer review. [How we selected the papers](REPRODUCING.md#international-catalogue).
 
 <details>
 <summary><strong>Watch how to find papers from the University of Ghana</strong></summary>
@@ -45,25 +45,37 @@ Click **Nigerian** in the headline to choose another country. The library, unive
 
 </details>
 
+## What the international checks found
+
+We obtained text beyond the abstract for **310 of 348 papers**. The other 38 had abstracts only. We traced **18 printed DOIs in 14 papers** to different works. The [page-by-page comparisons](international/LINKS.md) link the printed bibliography to the records and, where available, a possible title match.
+
+| Open an audit | What to check |
+| --- | --- |
+| [Japan · Agent READMEs](https://the-paper-lens.pages.dev/?country=JP&paper=JP02) | Three medians and three effect sizes reproduce from the public CSVs. One p-value needs clarification in the linked manuscript. |
+| [Uganda · Health worker interviews](https://the-paper-lens.pages.dev/?country=UG&paper=UG06) | Do the reported percentages match the two counts out of 36? |
+| [Germany · Medical imaging](https://the-paper-lens.pages.dev/?country=DE&paper=DE11) | Which DOI takes a reader to the study named in the reference? |
+
+[**Read the international report**](international/REPORT.md) · [All 348 records](international/PAPERS.md) · [Run the checks](international/README.md)
+
 ## Find a paper
 
-Try `10.1371/journal.pone.0347554` in the [live search](https://trial-lens.pages.dev/), or type a title or author name. Typing searches the selected collection locally. Press **Search** to look beyond it with [Valyu](https://www.valyu.ai/).
+Try `10.1371/journal.pone.0347554` in the [live search](https://the-paper-lens.pages.dev/), or type a title or author name. Typing searches the selected collection locally. Press **Search** to look beyond it with [Valyu](https://www.valyu.ai/).
 
-The first check compares available counts and percentages, looks for repeated DOIs and checks reference titles and publication notices against Crossref and OpenAlex. Choose **Check paper** on an indexed record to run the same check by DOI. Results show how much material was available. Searches never add papers or findings to the public collection.
+The first check compares available counts and percentages, looks for repeated DOIs and checks reference titles and publication notices against Crossref and OpenAlex. Choose **Run live check** on an international record to run the same check by DOI. Results show how much material was available. Searches never add papers or findings to the public collection.
 
 ## Follow a citation
 
-In the [library](https://trial-lens.pages.dev/#library), choose **University**, **Field** or **Category** and select a bar. Open a paper’s references to compare the passage, the bibliography entry and the source it points to.
+In the [library](https://the-paper-lens.pages.dev/#library), choose **University**, **Field** or **Category** and select a bar. Open a paper’s references to compare the passage, the bibliography entry and the source it points to.
 
 ![Filtering the library by university and opening a paper’s citation notes](docs/media/explore.gif)
 
 **What did 83% measure?** On page 9, the [student survey](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0347554) uses the figure for medication use. In [reference 24](https://oarjbp.com/sites/default/files/OARJBP-2022-0045.pdf#page=6), it describes students who tested positive for malaria during exams. The comparison needs a second look. The survey’s own measurements are a separate question.
 
-The [citation register](citations/register.csv) covers all 409 entries, including repeats. We wrote [individual notes](citations/REPORT.md) for 131. The remaining 278 have screening records only. A matching DOI alone cannot establish that a source supports a claim.
+The [Nigerian citation register](citations/register.csv) covers all 409 entries, including repeats. We wrote [individual notes](citations/REPORT.md) for 131. The remaining 278 have screening records only. A matching DOI alone cannot establish that a source supports a claim.
 
 ## Repeat a calculation
 
-Open [Clinical trials](https://trial-lens.pages.dev/#findings), switch between **Chart** and **Table**, then choose **Read full analysis** to see the evidence and the question for reviewers.
+Open [Clinical trials](https://the-paper-lens.pages.dev/#findings), switch between **Chart** and **Table**, then choose **Read full analysis** to see the evidence and the question for reviewers.
 
 ![Switching a clinical trial from chart to table and opening the detailed review](docs/media/review.gif)
 
@@ -79,7 +91,7 @@ That choice changes how this exploratory comparison reads. The paper alone canno
 
 ## Read the labels
 
-Each label applies to one calculation, passage or citation. Trial Lens gives no grades to papers, people or institutions.
+Each label applies to one calculation, passage or citation. The Paper Lens gives no grades to papers, people or institutions.
 
 | Label | What it tells you |
 | --- | --- |
@@ -88,7 +100,7 @@ Each label applies to one calculation, passage or citation. Trial Lens gives no 
 | **Correction suggested** | A specific detail conflicts with the evidence. The suggestion carries no official editorial status. |
 | **Could not verify** | The available public material could not settle the question. |
 
-[Peer-review evidence](https://trial-lens.pages.dev/#peer-review) is recorded separately for each of the 11 detailed reviews. Trial Lens itself has not undergone external peer review.
+[Peer-review evidence](https://the-paper-lens.pages.dev/#peer-review) is recorded separately for the Nigerian reviews and on [each international record](international/PAPERS.md). The Paper Lens itself has not undergone external peer review.
 
 ## Requirements
 
@@ -102,17 +114,18 @@ Each label applies to one calculation, passage or citation. Trial Lens gives no 
 ### Quick start
 
 ```sh
-git clone https://github.com/unicodeveloper/trial-lens.git
-cd trial-lens
+git clone https://github.com/unicodeveloper/the-paper-lens.git
+cd the-paper-lens
 python3.11 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python citations/verify.py
 .venv/bin/python scripts/catalogue.py
+.venv/bin/python international/verify.py
 .venv/bin/python scripts/reproduce.py --paper-only
 .venv/bin/python scripts/build_site.py
 ```
 
-Open **`Trial-Lens.html`** in your browser. It contains all 30 collections, the charts and the Nigerian citation register. To find the example above, look for `Gel, age` under `table5` in the calculation output.
+Open **`The-Paper-Lens.html`** in your browser. It contains all 30 collections, the charts and the Nigerian citation register. To find the example above, look for `Gel, age` under `table5` in the calculation output.
 
 ### Live search with Valyu
 
@@ -122,7 +135,7 @@ To inspect the saved searches, run `.venv/bin/python scripts/valyu.py`. To send 
 
 ## Inside the collection
 
-The collection covers **17 December 2025 to 17 December 2026**. Each paper in the detailed review has at least one Nigerian university affiliation. Multiple universities can share a paper. These counts describe a selected collection. An affiliation alone cannot establish nationality or who submitted the manuscript.
+The collection covers **17 December 2025 to 17 December 2026**. Each paper in the Nigerian review has at least one Nigerian university affiliation. Multiple universities can share a paper. These counts describe a selected collection. An affiliation alone cannot establish nationality or who submitted the manuscript.
 
 - **[Clinical trials](REPORT.md)** · Six papers from five trials, with [claim checks](CLAIMS.md) and a [record of revisions](RECHECK.md).
 - **[Beyond clinical trials](expansion/REPORT.md)** · A student survey, environmental screening, a Parkinson’s prevalence study, parasite genetics and the NaijaFacts benchmark.
@@ -133,6 +146,6 @@ The collection covers **17 December 2025 to 17 December 2026**. Each paper in th
 <details>
 <summary>Artwork and licences</summary>
 
-The walkthroughs use screenshots of Trial Lens with a pointer added to show each click. The [microscope illustration](assets/artwork.md) was created for Trial Lens. Font licences accompany the [font files](assets/fonts/). The GitHub mark comes from [Primer Octicons](https://github.com/primer/octicons/blob/main/icons/mark-github-24.svg) under its [own licence](assets/github-license.txt).
+The walkthroughs use screenshots of The Paper Lens with a pointer added to show each click. The [microscope illustration](assets/artwork.md) was created for The Paper Lens. Font licences accompany the [font files](assets/fonts/). The GitHub mark comes from [Primer Octicons](https://github.com/primer/octicons/blob/main/icons/mark-github-24.svg) under its [own licence](assets/github-license.txt).
 
 </details>

@@ -20,17 +20,18 @@ fs.mkdirSync("work",{recursive:true});
       let calls=0;
       await p.route("**/*",async route=>{
         const req=route.request(),u=new URL(req.url());
-        if(u.host!=="trial-lens.pages.dev")return route.abort();
+        if(u.host!=="the-paper-lens.pages.dev"&&u.href!=="https://trial-lens.pages.dev/api/search")return route.abort();
         if(u.pathname==="/api/search"){
+          if(req.method()==="OPTIONS")return route.fulfill({status:204,headers:{"access-control-allow-origin":"https://the-paper-lens.pages.dev","access-control-allow-headers":"Content-Type","access-control-allow-methods":"POST"}});
           calls++;
-          if(calls===2)return route.fulfill({status:429,json:{error:"Try after midnight."}});
-          return route.fulfill({json:{papers:[{title:"Test <b>only</b>",date:"2026-04-20",doi:"10.1371/journal.pone.0347554",authors:["Test"],venue:"Test",source:"Valyu",universities:["Afe Babalola University"],ratios:[{a:2,b:3,printed:"66.7",calculated:"66.67",matches:true}],duplicates:[],updates:[],segments:1,abstract:true,record:true,attempted:1,located:1,compared:1,comparisons:[{n:1,doi:"10.1314/notreal",listed:"Demo title",registered:"Metadata title",check:true}],refs:2,identifiers:1}]}});
+          if(calls===2)return route.fulfill({headers:{"access-control-allow-origin":"https://the-paper-lens.pages.dev"},status:429,json:{error:"Try after midnight."}});
+          return route.fulfill({headers:{"access-control-allow-origin":"https://the-paper-lens.pages.dev"},json:{papers:[{title:"Test <b>only</b>",date:"2026-04-20",doi:"10.1371/journal.pone.0347554",authors:["Test"],venue:"Test",source:"Valyu",universities:["Afe Babalola University"],ratios:[{a:2,b:3,printed:"66.7",calculated:"66.67",matches:true}],duplicates:[],updates:[],segments:1,abstract:true,record:true,attempted:1,located:1,compared:1,comparisons:[{n:1,doi:"10.1314/notreal",listed:"Demo title",registered:"Metadata title",check:true}],refs:2,identifiers:1}]}});
         }
         const f=u.pathname==="/"?"index.html":u.pathname.slice(1);
         if(!fs.existsSync(f))return route.abort();
         return route.fulfill({path:path.resolve(f)});
       });
-      await p.goto("https://trial-lens.pages.dev/");
+      await p.goto("https://the-paper-lens.pages.dev/");
       await p.evaluate(()=>document.fonts.ready);
       await fits("initial");
       if([1440,390,820].includes(width))await p.screenshot({path:"work/search-"+width+".png"});

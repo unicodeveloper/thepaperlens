@@ -3,6 +3,7 @@ const rors = /* ROR_INDEX */ {};
 const archiveNames = /* NAME_INDEX */ {};
 const countries = /* COUNTRIES */ {};
 const start="2025-12-17", end="2026-12-17";
+const siteOrigin="https://the-paper-lens.pages.dev";
 const headers={"content-type":"application/json; charset=utf-8","cache-control":"private, no-store","x-content-type-options":"nosniff","cross-origin-resource-policy":"same-origin"};
 const reply=(data,status=200)=>new Response(JSON.stringify(data),{headers,status});
 const failure=(message,status)=>reply({error:message},status);
@@ -14,7 +15,7 @@ export function identifier(s){
   return /^10\.\d{4,9}\/[-._;()/a-z0-9:+]{2,160}$/.test(d) && !d.includes("..")?d:"";
 }
 async function json(url,opts={}){
-  const r=await fetch(url,{...opts,headers:{"Accept":"application/json","User-Agent":"TrialLens/1.0 (+https://trial-lens.pages.dev/)",...opts.headers},signal:AbortSignal.timeout(10000),redirect:"manual"});
+  const r=await fetch(url,{...opts,headers:{"Accept":"application/json","User-Agent":"ThePaperLens/1.0 (+https://the-paper-lens.pages.dev/)",...opts.headers},signal:AbortSignal.timeout(10000),redirect:"manual"});
   if(!r.ok)throw Error("provider");
   return r.json();
 }
@@ -155,7 +156,7 @@ export function localDOI(q,cc="NG"){
 async function search(request,env){
   if(request.method!=="POST")return failure("Use POST.",405);
   const url=new URL(request.url);
-  if(url.hostname!=="trial-lens.pages.dev"||request.headers.get("origin")!==url.origin||url.search)return failure("Search is available on the Trial Lens website.",403);
+  if(url.origin!=="https://trial-lens.pages.dev"||![siteOrigin,url.origin].includes(request.headers.get("origin"))||url.search)return failure("Search is available on the The Paper Lens website.",403);
   if(!/^application\/json(?:\s*;|$)/i.test(request.headers.get("content-type")||""))return failure("Use JSON.",415);
   if(!/^\d+$/.test(request.headers.get("content-length")||"")||Number(request.headers.get("content-length"))>2048)return failure("Shorten the search.",413);
   const body=await request.json().catch(()=>null),q=typeof body?.query==="string"?body.query.trim().replace(/\s+/g," "):"";
@@ -197,6 +198,15 @@ export default {async fetch(request,env){
   const path=new URL(request.url).pathname;
   if(!path.startsWith("/api/"))return env.ASSETS.fetch(request);
   if(path!=="/api/search")return failure("Unknown route.",404);
-  try{return await search(request,env);}catch{return failure("Live checks are unavailable. Try again later.",503);}
+  const client=request.headers.get("origin")===siteOrigin;
+  let response;
+  if(request.method==="OPTIONS"&&client&&request.headers.get("access-control-request-method")==="POST"){
+    response=new Response(null,{status:204,headers:{"Access-Control-Allow-Methods":"POST","Access-Control-Allow-Headers":"Content-Type","Access-Control-Max-Age":"3600"}});
+  }else{
+    try{response=await search(request,env);}catch{response=failure("Live checks are unavailable. Try again later.",503);}
+  }
+  response.headers.set("Vary","Origin");
+  if(client)response.headers.set("Access-Control-Allow-Origin",siteOrigin);
+  return response;
 }};
 

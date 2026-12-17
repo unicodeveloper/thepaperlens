@@ -126,3 +126,13 @@ for(const [cc,[p]] of Object.entries(catalogue)){
 }
 Date.now=realNow;
 console.log("Worker tests passed. Country selection, affiliation, dates, DOI deduplication, arithmetic, metadata, origin, all three budgets and rollover.");
+
+const client="https://the-paper-lens.pages.dev";
+for(const origin of [client,"https://example.org"]){
+  const preflight=await worker.fetch(new Request(base+"/api/search",{method:"OPTIONS",headers:{Origin:origin,"Access-Control-Request-Method":"POST"}}),env);
+  assert.equal(preflight.status,origin===client?204:405);
+  assert.equal(preflight.headers.get("access-control-allow-origin"),origin===client?client:null);
+}
+const guard=await get("a",{Origin:client});
+assert.equal(guard.status,400);
+assert.equal(guard.headers.get("access-control-allow-origin"),client);

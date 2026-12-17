@@ -35,6 +35,7 @@
       const next=new URL(location.href);
       if(cc==="NG")next.searchParams.delete("country");
       else next.searchParams.set("country",cc);
+      next.searchParams.delete("paper");
       next.hash=hash;
       try { history.pushState(null,"",next); } catch { /* file viewers can block history */ }
     }

@@ -1,4 +1,4 @@
-# Trial Lens • corrections and second check
+# The Paper Lens • corrections and second check
 17 December 2026 · Six papers from five trials at Nigerian sites
 
 **Conclusion.** The sources establish specific reporting discrepancies. No public evidence traced a random-number generator to an observation presented as measured. No claim about an individual, the authenticity of a trial or the frequency of errors in Nigerian research follows from this selected sample.

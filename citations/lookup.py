@@ -10,7 +10,7 @@ def get(url,timeout=28,tries=1):
     f=cache/hashlib.sha256(url.encode()).hexdigest()
     if f.exists():return f.read_bytes()
     for i in range(tries):
-        v=subprocess.run(['curl','-qfsSL','--compressed','--proto','=https','--max-time',str(timeout),'-A','TrialLens/1.0 (public bibliography check; https://trial-lens.pages.dev/)',url],capture_output=True)
+        v=subprocess.run(['curl','-qfsSL','--compressed','--proto','=https','--max-time',str(timeout),'-A','ThePaperLens/1.0 (public bibliography check; https://the-paper-lens.pages.dev/)',url],capture_output=True)
         if not v.returncode and v.stdout:
             f.write_bytes(v.stdout)
             return v.stdout

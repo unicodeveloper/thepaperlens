@@ -1,6 +1,6 @@
 # Microscope illustration
 
-Original editorial image generated with the built-in imagegen tool for Trial Lens. It depicts no real study, participants, measurements or institution. The site uses a WebP copy of microscope.png for faster loading.
+Original editorial image generated with the built-in imagegen tool for The Paper Lens. It depicts no real study, participants, measurements or institution. The site uses a WebP copy of microscope.png for faster loading.
 
 ## Generation prompt
 

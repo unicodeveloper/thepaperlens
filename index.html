@@ -3,27 +3,34 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="canonical" href="https://trial-lens.pages.dev/" />
+    <link rel="canonical" href="https://the-paper-lens.pages.dev/" />
     <meta name="theme-color" content="#fbfaf6" />
-    <title>Trial Lens — Explore research by country</title>
+    <title>The Paper Lens | Research Paper Audits and Citation Checks</title>
     <meta
       name="description"
-      content="Explore papers by university affiliation across 30 countries. Search with Valyu, compare references and read detailed reviews of 11 Nigerian papers."
+      content="Explore research paper audits and citation checks across 30 countries. Search by title, author or DOI, compare calculations and follow the original evidence."
     />
+    <meta property="og:site_name" content="The Paper Lens" />
+    <meta property="og:title" content="The Paper Lens | Research Paper Audits and Citation Checks" />
+    <meta property="og:description" content="Follow a citation, repeat a calculation and see what the evidence can tell us across 30 countries." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://the-paper-lens.pages.dev/" />
+    <meta property="og:image" content="https://the-paper-lens.pages.dev/assets/microscope.webp" />
+    <meta property="og:image:alt" content="Illustrated microscope and research notes" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="assets/lens.svg" />
-    <link rel="stylesheet" href="styles.css?v=0199d1571680" />
-    <script src="audit-data.js?v=28d455ebae69" defer></script>
+    <link rel="stylesheet" href="styles.css?v=640051ec7973" />
+    <script src="audit-data.js?v=6360616a4985" defer></script>
     <script src="app.js?v=371d49bcf35d" defer></script>
-    <script src="library.js?v=3ccdf8c61fce" defer></script>
-    <script src="countries.js?v=01ffa59e4f13" defer></script>
+    <script src="library.js?v=22b83aed9d71" defer></script>
+    <script src="countries.js?v=eec6e2f1ebb1" defer></script>
   </head>
   <body>
     <a class="skip" href="#library">Skip to the library</a>
     <header id="mast">
       <div class="wrap mast">
         <a class="brand" href="#overview"
-          ><img src="assets/lens.svg" width="38" height="38" alt="" />Trial
-          Lens</a
+          ><img src="assets/lens.svg" width="38" height="38" alt="" />The Paper Lens</a
         >
         <nav id="nav" aria-label="Main">
           <a href="#overview" data-global hidden>Paper search</a>
@@ -32,9 +39,9 @@
           ><a data-ng href="#peer-review">Peer review</a><a data-ng href="#methods">Methods</a><a data-global href="#coverage" hidden>Coverage</a><a data-global href="#country-methods" hidden>Methods</a>
         </nav>
         <div class="actions">
-          <a class="repo-header" href="https://github.com/unicodeveloper/trial-lens"
-             target="_blank" rel="noopener noreferrer" aria-label="View Trial Lens on GitHub (opens in a new tab)"
-             title="View Trial Lens on GitHub">
+          <a class="repo-header" href="https://github.com/unicodeveloper/the-paper-lens"
+             target="_blank" rel="noopener noreferrer" aria-label="View The Paper Lens on GitHub (opens in a new tab)"
+             title="View The Paper Lens on GitHub">
             <span class="repo-label">View on GitHub<i data-icon="out"></i></span>
             <span class="repo-corner" aria-hidden="true"><img src="assets/github.svg" width="26" height="26" alt="" /></span>
           </a>
@@ -135,6 +142,12 @@
             <p id="bar-guide"></p>
           </div>
         </div>
+        <div class="citation-strip international-summary" data-global hidden>
+          <div><h3>Across 29 international collections</h3>
+          <p>We screened 348 papers. We had text beyond the abstract for 310. In 14 papers we found 18 printed DOIs that point to a different work. These are questions about particular links. We don’t grade authors or institutions.</p></div>
+          <div><a class="button ink" href="https://github.com/unicodeveloper/the-paper-lens/blob/main/international/REPORT.md" target="_blank" rel="noopener noreferrer">Read the report<i data-icon="out"></i></a>
+          <a class="quiet" href="the-paper-lens-audit.zip" download>Download evidence</a></div>
+        </div>
         <div class="citation-strip" data-ng>
           <div><h3>Inside the bibliographies</h3>
             <p>We screened 409 references and added notes on 131. Four DOIs led to a different work. Nine entries had DOIs that didn’t resolve, including one shared by two papers. A broken link alone tells us little about the underlying work.</p></div>
@@ -147,11 +160,15 @@
         <h2 id="country-about">About this collection</h2>
         <p id="country-about-text"></p>
         <p>We checked the titles, DOIs and dates against Crossref. OpenAlex supplies the field and publication type. We group papers by the institution listed in the author’s affiliation. This says nothing about nationality. These selections cannot represent a country’s entire research output.</p>
+        <details class="review-guide"><summary>What do the audit notes mean?</summary>
+          <p>Reproduced means a calculation or count matched. Clarification needed means several explanations remain possible. Correction suggested points to a specific detail to check and amend. Could not verify means public evidence was insufficient. A suggestion carries no official editorial status.</p>
+          <p>A journal policy alone cannot establish that a specific article underwent review. Missing public reports do not imply that review never occurred. Our own checks have not undergone external peer review.</p>
+        </details>
         <details class="review-guide"><summary>What does a live check cover?</summary>
           <p>Valyu searches academic sources. OpenAlex can fill gaps. We check direct count–percentage pairs in available text, look for duplicate identifiers and notices, and compare up to 120 distinct reference DOIs with available titles. Missing sources, adjusted estimates and translations can all affect results. No paper receives a grade.</p>
           <p>We share public search terms and DOIs with the research indexes. Searches do not enter the public collection. Usage limits are three per minute and twelve per day per connection, with sixty daily across the site. Daily limits reset at midnight UTC.</p>
         </details>
-        <div class="card-actions"><a class="quiet" href="https://github.com/unicodeveloper/trial-lens/blob/main/REPRODUCING.md" target="_blank" rel="noopener noreferrer">See selection methods<i data-icon="out"></i></a><a class="quiet" href="/#library" id="back-ng">Read the Nigerian reviews<i data-icon="right"></i></a></div>
+        <div class="card-actions"><a class="quiet" href="https://github.com/unicodeveloper/the-paper-lens/blob/main/REPRODUCING.md" target="_blank" rel="noopener noreferrer">See selection methods<i data-icon="out"></i></a><a class="quiet" href="/#library" id="back-ng">Read the Nigerian reviews<i data-icon="right"></i></a></div>
       </section>
       <section id="labels" data-ng class="wrap" aria-labelledby="labels-heading">
         <h2 id="labels-heading">Review notes</h2>
@@ -322,11 +339,11 @@
               come from rounding, a definition or a change between versions.
               We draw no conclusions about anyone’s intent.
             </p>
-            <a class="button ink repo-methods" href="https://github.com/unicodeveloper/trial-lens"
+            <a class="button ink repo-methods" href="https://github.com/unicodeveloper/the-paper-lens"
                target="_blank" rel="noopener noreferrer"><img src="assets/github.svg" width="20" height="20" alt="" />
               Reproduce on GitHub<i data-icon="out"></i></a>
             <div class="offline-audit">
-              <a href="trial-audit.zip" download><i data-icon="download"></i>Download audit ZIP</a>
+              <a href="the-paper-lens-audit.zip" download><i data-icon="download"></i>Download audit ZIP</a>
               <span class="filetype">Reports, scripts &amp; aggregate data</span>
             </div>
           </div>
@@ -463,8 +480,7 @@
     </main>
     <footer class="wrap">
       <a class="brand" href="#overview"
-        ><img src="assets/lens.svg" width="30" height="30" alt="" />Trial
-        Lens</a
+        ><img src="assets/lens.svg" width="30" height="30" alt="" />The Paper Lens</a
       ><span>Independent audit · 17 December 2026</span
       ><a href="#overview">Back to top<i data-icon="up"></i></a>
     </footer>

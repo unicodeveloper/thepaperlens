@@ -55,7 +55,11 @@ assert list(directory)==list("DTMBCHSLPGN")
 regions=load("regions")
 catalogue=load("catalogue")
 verify_catalogue(catalogue)
+international=json.loads(Path("international/audit.json").read_text())
+expected={f"{cc}{j:02}":p["doi"] for cc,rows in catalogue.items() for j,p in enumerate(rows,1)}
+assert {key:v["doi"] for key,v in international.items()}==expected
 entry = {
+    "international":international,
     "regions":regions,
     "catalogue":catalogue,
     "directory":directory,
@@ -81,7 +85,7 @@ def review_text(check):
 
 
 guide = [
-    "# Trial Lens • Review notes",
+    "# The Paper Lens • Review notes",
     "17 December 2026 · Independent checks of public records. This review has not undergone peer review.",
     "Each label applies to one calculation, passage or source. A paper can have several different labels. We do not grade papers, authors or universities or make judgments about intent. Our suggestions have no official editorial status.",
     "## What the four labels mean",
@@ -155,9 +159,10 @@ def bundle(name, files, aliases=None):
 
 
 bundle(
-    "trial-audit.zip",
+    "the-paper-lens-audit.zip",
     [
         "REPORT.md",
+        *[str(f) for f in Path("international").glob("*.*") if f.suffix in (".py",".json",".csv",".md")],
         *[str(f) for f in Path("citations").glob("*.*") if f.suffix in (".py",".json",".csv",".md")],
         "REVIEW-NOTES.md",
         "RECHECK.md",
@@ -201,7 +206,7 @@ if Path("index.html").exists():
         compiled=compiled.replace(key,json.dumps(data,ensure_ascii=False,separators=(",",":")))
     Path("_worker.js").write_text(compiled)
     bundle(
-        "trial-lens-public-upload.zip",
+        "the-paper-lens-public-upload.zip",
         [
             "index.html",
             "_routes.json",
@@ -212,7 +217,7 @@ if Path("index.html").exists():
             "countries.js",
             "citations/register.csv",
             "audit-data.js",
-            "trial-audit.zip",
+            "the-paper-lens-audit.zip",
             "assets/microscope.webp",
             "assets/lens.svg",
             "assets/github.svg",
@@ -222,7 +227,7 @@ if Path("index.html").exists():
         ],
     )
     bundle(
-        "trial-lens-site.zip",
+        "the-paper-lens-site.zip",
         [
             "index.html",
             "styles.css",
@@ -239,7 +244,7 @@ if Path("index.html").exists():
             "DEPLOY.md",
             "_routes.json",
             "audit-data.js",
-            "trial-audit.zip",
+            "the-paper-lens-audit.zip",
             "assets/microscope.webp",
             "assets/artwork.md",
             "assets/lens.svg",
@@ -286,4 +291,4 @@ if Path("index.html").exists():
         p.read_text() for p in [*sorted(Path("assets/fonts").glob("*-OFL.txt")),Path("assets/github-license.txt")]
     )
     html.body.append(licenses)
-    Path("Trial-Lens.html").write_text(str(html))
+    Path("The-Paper-Lens.html").write_text(str(html))

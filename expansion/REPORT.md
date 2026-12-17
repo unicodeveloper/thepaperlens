@@ -1,4 +1,4 @@
-# Trial Lens • Five studies beyond clinical trials
+# The Paper Lens • Five studies beyond clinical trials
 
 17 December 2026 · Public sources · Independent audit, not peer reviewed
 

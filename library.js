@@ -12,15 +12,17 @@
   const byKey=k=>original.find(p=>p.key===k);
   const countryName=()=>AUDIT.regions[country][0];
   const place=()=>(["GB","US","NL","PH"].includes(country)?"the ":"")+countryName();
-  const description=()=>country==="NG"?"Reviewed papers":"Indexed papers · "+countryName();
+  const description=()=>country==="NG"?"Reviewed papers":"Screened papers · "+countryName();
   function importedPaper(p,i){
     const universities=Object.values(p.institutions);
     const date=new Date(p.date+"T12:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
-    return {...p,universities,date,index:i,name:p.title,url:"https://doi.org/"+p.doi,
+    const key=country+String(i+1).padStart(2,"0"),audit=AUDIT.international[key];
+    if(audit?.doi!==p.doi)throw Error("Paper and audit do not match");
+    return {...p,universities,key,audit,date,index:i,name:p.title,url:"https://doi.org/"+p.doi,
       match:clean([p.title,p.journal,p.doi,p.field,p.category,...universities,...p.authors].join(" "))};
   }
   const query=$("#query"),suggest=$("#suggest"),live=$("#live"),results=$("#matches");
-  const online=location.protocol==="https:"&&location.hostname==="trial-lens.pages.dev";
+  const online=location.protocol==="https:"&&location.hostname==="the-paper-lens.pages.dev";
   if(!online){
     $("#privacy").textContent="Search these 11 papers offline. Visit the live site for Valyu checks.";
     $("#find-paper").textContent="Find";
@@ -37,14 +39,39 @@
     return p.id?'<a class="review-link" href="#'+p.id+'">'+text+'</a>':'<button class="review-link" aria-haspopup="dialog" data-library-trial="'+p.trial+'">'+text+'</button>';
   }
   const refsFor=k=>AUDIT.registry.filter(r=>r.id[0]===k);
+  const auditPage=(p,page)=>external("PDF p. "+page,p.audit.source+"#page="+page);
+  function auditPanel(p){
+    const a=p.audit,r=a.references,peer=a.peer;
+    const scope=r.entries?r.entries+" deposited references. "+(r.identifiers||0)+" include a DOI. We found "+(r.located||0)+" of those entries in OpenAlex or Crossref and compared "+(r.compared||0)+" titles or citations.":"No bibliography in the Crossref deposit. "+(r.identifiers?r.identifiers+" possible DOI strings in the available text.":"We could not check the reference list.");
+    const detail=a.notes.length||a.pairs.length;
+    const notes=a.notes.map(([label,page,text])=>'<div class="audit-note">'+(label==="context"?"<strong>Study context</strong>":noteLabel(label))+'<p>'+esc(text)+'</p>'+(page?auditPage(p,page):"")+'</div>').join("");
+    const citations=a.pairs.map(x=>'<div class="audit-note">'+noteLabel("correct")+'<p>The entry about '+esc(x.printed)+' gives a DOI for '+esc(x.target)+'. Please check the link.</p><div class="card-actions">'+auditPage(p,x.page)+doiLink(x.doi,"Printed DOI")+external("Record",x.record)+(x.alternative?doiLink(x.alternative,"Possible title match"):"")+'</div></div>').join("");
+    const notices=r.notices.map(x=>'<p>'+esc(x.date)+' · '+doiLink(x.notice,"Notice")+' on a '+doiLink(x.cited,"cited source")+'. Check the timing and what the citation supports.</p>').join("");
+    const figures=a.numbers.map(([page,kind,input,printed,result,fits])=>{
+      const where=a.format==="pdf"?"p. "+page+" · ":"";
+      const output=kind==="interval"?"95% interval "+printed:kind==="percent"?printed+"% → "+Number(result.toFixed(3))+"%":"p "+printed+" → "+Number(result.toPrecision(4));
+      return "<li>"+esc(where+input+" · "+output)+"</li>";
+    }).join("");
+    const qualifier=["submittedVersion","acceptedVersion"].includes(a.kind)?"This is a linked version. Check the final article for changes. ":a.kind==="abstract"?"Only the abstract was available for text checks. ":"";
+    return '<details class="paper-audit" data-audit="'+p.key+'"><summary>'+icon("reports")+(detail?"Read audit notes":"See checks and sources")+icon("chevron")+'</summary><div class="audit-body">'+
+      '<div class="kicker">'+p.key+' · 17 Dec 2026</div><div class="card-actions">'+external(a.version,a.source)+(peer.url?external(peer.label,peer.url):esc(peer.label))+'</div>'+
+      (qualifier?'<p>'+qualifier+'</p>':'')+notes+citations+
+      '<div class="audit-scope"><strong>What we checked</strong><p>'+esc(scope)+'</p>'+
+      (figures?'<details><summary>'+a.numbers.length+' automatic numerical comparison'+(a.numbers.length===1?"":"s")+'</summary><p>Extracted figures can include quotations. Arrows show a calculation from the printed inputs. For intervals we checked only whether the estimate fell inside the bounds.</p><ul>'+figures+'</ul></details>':'<p>No count, test or interval matched our automatic rules.</p>')+
+      (a.files!=null?'<p>'+a.files+' source files screened for random draws. No study code was run.</p>':'')+
+      (a.timeline?'<p>Accepted '+esc(a.timeline[0])+'. Published online '+esc(a.timeline[1])+'.</p>':'')+
+      '<p>Valyu title search · '+esc(a.valyu)+'. We also checked Crossref and OpenAlex for updates to this paper.</p>'+notices+
+      '<div class="card-actions">'+Object.entries(a.links).map(([k,v])=>external(k,v)).join("")+external("Audit method","https://github.com/unicodeveloper/the-paper-lens/blob/main/international/README.md")+'</div>'+
+      '<p class="micro">These checks cover selected details. Missing records are inconclusive. We give no overall grade.</p></div></div></details>';
+  }
   function card(p){
     const affiliations=p.universities.length>2?p.universities.slice(0,2).join(" · ")+" +"+(p.universities.length-2):p.universities.join(" · ");
     if(p.record){
       const names=p.authors.slice(0,3).join(", ")+(p.authors.length>3?" et al.":"");
       return '<article class="feed-item indexed"><div class="kicker"><time>'+esc(p.date)+'</time> · '+esc(p.field)+' · '+esc(p.category)+'</div>'+
         '<h3>'+reviewLink(p,p.title)+'</h3><p class="by-author">'+esc(names)+' · <em>'+esc(p.journal)+'</em></p><p>'+esc(p.universities.join(" · "))+'</p>'+
-        '<div class="card-actions">'+(online?'<button class="run-check" data-paper="'+p.index+'">'+icon("search")+'Check paper</button>':'')+
-        external("OpenAlex",p.record)+external("Crossref","https://api.crossref.org/works/"+p.doi)+'</div></article>';
+        '<div class="card-actions">'+(online?'<button class="run-check" data-paper="'+p.index+'">'+icon("search")+'Run live check</button>':'')+
+        external("OpenAlex",p.record)+external("Crossref","https://api.crossref.org/works/"+p.doi)+'</div>'+auditPanel(p)+'</article>';
     }
     return '<article class="feed-item"><div class="kicker"><time>'+esc(p.date)+'</time> <span>·</span> '+esc(p.field)+' <span>·</span> '+esc(p.review)+'</div>'+
       '<h3>'+reviewLink(p,p.name)+'</h3><p>'+esc(affiliations)+'</p><div class="card-actions">'+
@@ -71,7 +98,7 @@
     $("#expand-bars").setAttribute("aria-expanded",allBars);
     $("#expand-bars").textContent=allBars?"Show fewer":"View all "+ordered.length+" groups";
     $("#bar-guide").textContent="Select a bar to filter the list. "+(axis==="universities"?"We count each paper once per listed Nigerian university. A paper can appear under several universities.":"We assigned one "+(axis==="field"?"field":"study category")+" per paper. Two papers cover one trial.")+" These counts describe only this collection.";
-    if(country!=="NG")$("#bar-guide").textContent="Select a bar to filter these "+entries.length+" indexed papers. "+(axis==="universities"?"Each paper counts once for every listed academic institution in "+place()+".":"OpenAlex supplies the primary field and publication type.")+" These counts describe only this selection.";
+    if(country!=="NG")$("#bar-guide").textContent="Select a bar to filter these "+entries.length+" screened papers. "+(axis==="universities"?"Each paper counts once for every listed academic institution in "+place()+".":"OpenAlex supplies the primary field and publication type.")+" These counts describe only this selection.";
     $$(".modes button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.axis===axis));
   }
   $(".modes").onclick=e=>{
@@ -176,16 +203,24 @@
     selection="";expanded=allBars=false;axis="field";
     suggest.hidden=true;suggest.replaceChildren();query.value="";
     if(!online)$("#privacy").textContent="Search these "+entries.length+" papers offline. Visit the live site for Valyu checks.";
-    $("#collection-label").textContent=home?"Reviewed collection":countryName()+" · Indexed collection";
-    $("#library-heading").textContent=home?"Latest papers":"Selected papers";
-    $("#country-intro").textContent=home?"Find a paper with a Nigerian university affiliation. Run a first check or read one of our 11 detailed reviews.":"Find papers from academic institutions in "+place()+". Browse "+entries.length+" indexed papers or run a first check with Valyu.";
-    $(".hero-cta .primary").innerHTML=(home?"Browse reviews":"Browse papers")+icon("down");
-    $("#country-about-text").textContent="These "+entries.length+" papers have first authors affiliated with higher education institutions in "+place()+". They are a starting point for exploration. We have not independently reviewed their findings or confirmed their peer-review status.";
-    $("#country-status").textContent=countryName()+" selected. "+entries.length+(home?" reviewed":" indexed")+" papers.";
-    document.title="Trial Lens — Research in "+place();
+    $("#collection-label").textContent=home?"Reviewed collection":countryName()+" · Audit collection";
+    $("#library-heading").textContent=home?"Latest papers":"Paper audits";
+    $("#country-intro").textContent=home?"Find a paper with a Nigerian university affiliation. Run a first check or read one of our 11 detailed reviews.":"Find papers from academic institutions in "+place()+". Explore "+entries.length+" audit records or run a live check with Valyu.";
+    $(".hero-cta .primary").innerHTML=(home?"Browse reviews":"Browse audits")+icon("down");
+    $("#country-about-text").textContent="These "+entries.length+" papers have first authors affiliated with higher education institutions in "+place()+". Each record shows the version we could read, reference coverage and any evidence of peer review. Some have a closer check of a passage, calculation or code file. We have not verified every claim.";
+    $("#country-status").textContent=countryName()+" selected. "+entries.length+(home?" reviewed":" screened")+" papers.";
+    document.title=home?"The Paper Lens | Research Paper Audits and Citation Checks":"The Paper Lens | Research Paper Audits in "+place();
     $$("[data-ng]").forEach(el=>el.hidden=!home);
     $$("[data-global]").forEach(el=>el.hidden=home);
+    const selected=new URL(location.href).searchParams.get("paper");
+    const target=!home&&entries.find(p=>p.key===selected);
+    if(target)expanded=true;
     render();
+    if(target){
+      const panel=document.querySelector('#feed [data-audit="'+target.key+'"]');
+      panel.open=true;
+      requestAnimationFrame(()=>panel.closest("article").scrollIntoView({behavior:"instant"}));
+    }
     syncNav();
   }
   document.addEventListener("lens:country",event=>changeCountry(event.detail));
@@ -214,7 +249,7 @@
     const current=controller=new AbortController();
     const timeout=setTimeout(()=>current.abort(),38000);
     try{
-      const response=await fetch("/api/search",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query:q,country}),signal:current.signal});
+      const response=await fetch("https://trial-lens.pages.dev/api/search",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query:q,country}),signal:current.signal});
       const data=await response.json();
       if(current!==controller)return;
       if(!response.ok){status.textContent=data.error||"Live checks unavailable.";return;}

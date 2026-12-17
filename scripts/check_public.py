@@ -4,9 +4,9 @@ from datetime import datetime,timezone
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
-import json,requests,re
-base="https://trial-lens.pages.dev/"
-with ZipFile("trial-lens-public-upload.zip") as z:
+import json,requests,re,sys
+base="https://the-paper-lens.pages.dev/"
+with ZipFile("the-paper-lens-public-upload.zip") as z:
     wanted={n:sha256(z.read(n)).hexdigest() for n in z.namelist() if n not in ("_worker.js","_routes.json")}
     urls=dict(re.findall(r'(?:href|src)="([a-z-]+\.(?:js|css))\?v=([0-9a-f]+)"',z.read("index.html").decode()))
     assert set(urls)=={"styles.css","audit-data.js","app.js","library.js","countries.js"}
@@ -18,7 +18,17 @@ def verify(n):
     if sha256(r.content).hexdigest()!=wanted[n]:raise ValueError("Byte mismatch "+n+" "+sha256(r.content).hexdigest()[:10]+" length "+str(len(r.content)))
     print("OK",n)
 with ThreadPoolExecutor(4) as pool:list(pool.map(verify,wanted))
-api=requests.get(base+"api/search",timeout=15)
+if "--static" in sys.argv:sys.exit(0)
+old="https://trial-lens.pages.dev/"
+for path,dest in [("",""),("?country=JP","?country=JP"),("trial-audit.zip","the-paper-lens-audit.zip")]:
+    redirect=requests.get(old+path,timeout=16,allow_redirects=False)
+    assert redirect.is_redirect and redirect.headers["Location"]==base+dest,(path,redirect.status_code,redirect.headers.get("Location"))
+endpoint=old+"api/search"
+origin={"Origin":base.rstrip("/")}
+pre=requests.options(endpoint,headers={**origin,"Access-Control-Request-Method":"POST","Access-Control-Request-Headers":"content-type"},timeout=15)
+assert pre.status_code==204 and pre.headers["access-control-allow-origin"]==origin["Origin"]
+api=requests.get(endpoint,headers=origin,timeout=15)
+assert api.headers["access-control-allow-origin"]==origin["Origin"]
 assert api.status_code==405 and api.json().get("error")
 Path("publication-check.json").write_text(json.dumps(dict(checked_utc=datetime.now(timezone.utc).isoformat(),url=base,verified_files=wanted,api_get=api.status_code),indent=2)+"\n")
 print("Verified production assets and GET guard.")

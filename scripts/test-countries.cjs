@@ -5,7 +5,7 @@ const path=require("node:path");
 const fs=require("node:fs");
 const regions=JSON.parse(fs.readFileSync("evidence/regions.json"));
 const papers=JSON.parse(fs.readFileSync("evidence/catalogue.json"));
-const base="https://trial-lens.pages.dev/";
+const base="https://the-paper-lens.pages.dev/";
 fs.mkdirSync("work",{recursive:true});
 (async()=>{
   const b=await chromium.launch({executablePath:process.env.CHROME_BIN||"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"});
@@ -18,11 +18,12 @@ fs.mkdirSync("work",{recursive:true});
       const $=s=>p.locator(s);
       await p.route("**/*",async route=>{
         const req=route.request(),u=new URL(req.url());
-        if(u.origin+"/"!==base)return route.abort();
+        if(u.origin+"/"!==base&&u.href!=="https://trial-lens.pages.dev/api/search")return route.abort();
         if(u.pathname==="/api/search"){
+          if(req.method()==="OPTIONS")return route.fulfill({status:204,headers:{"access-control-allow-origin":"https://the-paper-lens.pages.dev","access-control-allow-headers":"Content-Type","access-control-allow-methods":"POST"}});
           requests.push(req.postDataJSON());
           const selected=papers.GH[0];
-          return route.fulfill({json:{country:"GH",papers:[{
+          return route.fulfill({headers:{"access-control-allow-origin":"https://the-paper-lens.pages.dev"},json:{country:"GH",papers:[{
             ...selected,source:"Collection",abstract:true,segments:0,venue:selected.journal,
             universities:Object.values(selected.institutions),ratios:[],duplicates:[],updates:[],
             comparisons:[],record:true,refs:50,identifiers:44,attempted:44,located:3,compared:3,
@@ -84,6 +85,9 @@ fs.mkdirSync("work",{recursive:true});
           if(cc==="NG")continue;
           const collection=AUDIT.catalogue[cc];
           el("#expand-feed").click();
+          const audits=Array.from(document.querySelectorAll("#feed .paper-audit"));
+          if(audits.length!==12||audits.some((a,i)=>AUDIT.international[a.dataset.audit].doi!==collection[i].doi))failed.push([cc,"audit"]);
+          for(const a of audits){a.open=true;for(const d of a.querySelectorAll("details"))d.open=true}
           const links=Array.from(document.querySelectorAll("#feed h3 a"),a=>a.getAttribute("href"));
           if(JSON.stringify(links)!==JSON.stringify(collection.map(p=>"https://doi.org/"+p.doi)))failed.push([cc,"links"]);
           el("[data-axis=universities]").click();
@@ -100,6 +104,9 @@ fs.mkdirSync("work",{recursive:true});
         return failed;
       });
       assert.deepEqual(failures,[],width+" "+JSON.stringify(failures.slice(0,3)));
+      await p.goto(base+"?country=JP&paper=JP02");
+      assert.match(await $('[data-audit="JP02"][open]').innerText(),/0.0105/);
+      assert.match(await p.title(),/The Paper Lens/);
       await p.goto(base+"?country=za#library");
       assert.equal(await $("#country-word").innerText(),"South African");
       await p.goto(base+"?country=unknown");

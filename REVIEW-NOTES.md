@@ -1,4 +1,4 @@
-# Trial Lens • Review notes
+# The Paper Lens • Review notes
 
 17 December 2026 · Independent checks of public records. This review has not undergone peer review.
 
