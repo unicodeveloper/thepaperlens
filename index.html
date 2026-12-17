@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="canonical" href="https://trial-lens.pages.dev/" />
+    <meta name="theme-color" content="#fbfaf6" />
+    <title>Trial Lens — A closer look at Nigerian research</title>
+    <meta
+      name="description"
+      content="Review notes on 11 papers with Nigerian university affiliations. Explore reproducible results, suggested corrections and open questions for authors and reviewers."
+    />
+    <link rel="icon" href="assets/lens.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="audit-data.js" defer></script>
+    <script src="app.js" defer></script>
+    <script src="library.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#labels">Skip to review notes</a>
+    <header id="mast">
+      <div class="wrap mast">
+        <a class="brand" href="#overview"
+          ><img src="assets/lens.svg" width="38" height="38" alt="" />Trial
+          Lens</a
+        >
+        <nav id="nav" aria-label="Main">
+          <a href="#library" aria-current="location">Library</a><a href="#research">Research</a
+          ><a href="#findings">Clinical trials</a
+          ><a href="#peer-review">Peer review</a><a href="#methods">Methods</a>
+        </nav>
+        <div class="actions">
+          <a class="repo-header" href="https://github.com/unicodeveloper/trial-lens"
+             target="_blank" rel="noopener noreferrer" aria-label="View Trial Lens on GitHub (opens in a new tab)"
+             title="View Trial Lens on GitHub">
+            <span class="repo-label">View on GitHub<i data-icon="out"></i></span>
+            <span class="repo-corner" aria-hidden="true"><img src="assets/github.svg" width="26" height="26" alt="" /></span>
+          </a>
+          <button
+            id="menu"
+            aria-controls="nav"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+          >
+            <i data-icon="menu"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section id="overview" aria-labelledby="h1">
+        <div class="wrap hero">
+          <div class="copy">
+            <div class="eyebrow"><span></span>Independent research review</div>
+            <h1 id="h1">
+              A closer look at<br /><em>Nigerian research<span>.</span></em>
+            </h1>
+            <p>Find a paper with a Nigerian university affiliation. Run a first check or read one of our 11 detailed reviews.</p>
+            <form role="search" id="paper-search">
+              <label for="query" class="sr">Search by paper title, author or DOI</label>
+              <div class="search-box"><i data-icon="search"></i>
+                <input id="query" type="search" placeholder="Paper title, author or DOI" maxlength="300" autocomplete="off" aria-describedby="privacy" required />
+                <button id="find-paper" type="submit">Search</button>
+              </div>
+              <small id="privacy">Use public terms only. Valyu and OpenAlex handle searches. Results aren’t posted.</small>
+              <div id="suggest" hidden></div>
+            </form>
+            <div class="hero-cta">
+              <a class="button primary" href="#library">Browse reviews<i data-icon="down"></i></a>
+              <span class="date"><i data-icon="date"></i>17 Dec 2025 – 17 Dec 2026</span>
+            </div>
+          </div>
+          <div class="illustration" aria-hidden="true">
+            <div class="print">
+              <img
+                width="1536"
+                height="1024"
+                alt=""
+                src="assets/microscope.webp"
+                fetchpriority="high"
+                draggable="false"
+              />
+              <div id="loupe"></div>
+              <svg viewBox="0 0 740 493" class="optic">
+                <g fill="none" stroke="currentColor" stroke-width="1.4">
+                  <path class="scan" d="M125 337H556" />
+                  <g class="target">
+                    <path
+                      d="M357 343v-11h11m89 0h11v11m0 71v11h-11m-89 0h-11v-11"
+                    />
+                    <path d="M405 379h16m-8 -8v16" />
+                  </g>
+                </g>
+              </svg>
+            </div>
+          </div>
+          <button
+            id="motion"
+            class="round"
+            aria-label="Pause motion"
+            title="Pause motion"
+          >
+            <i data-icon="pause"></i>
+          </button>
+        </div>
+      </section>
+      <section id="live" class="wrap" aria-label="Paper search results" hidden>
+        <div class="lib-head"><h2 tabindex="-1">Search results</h2><button class="quiet" id="reset-search">Clear search</button></div>
+        <p id="response" role="status"></p>
+        <div id="matches"></div>
+      </section>
+      <section id="library" class="wrap" aria-labelledby="library-heading">
+        <div class="shelf">
+          <div>
+            <div class="eyebrow"><span></span>Reviewed collection</div>
+            <div class="lib-head">
+              <h2 id="library-heading">Latest papers</h2>
+              <span class="paper-count" id="paper-count"></span>
+            </div>
+            <div id="filtered" hidden><span></span> <button type="button" class="quiet">Clear filter</button></div>
+            <div id="feed"></div>
+            <button class="quiet" id="expand-feed" aria-controls="feed"></button>
+          </div>
+          <div class="coverage">
+            <h3>Collection by</h3>
+            <div class="modes" role="group" aria-label="Group papers by">
+              <button aria-pressed="true" data-axis="field">Field</button>
+              <button aria-pressed="false" data-axis="universities">University</button>
+              <button aria-pressed="false" data-axis="category">Category</button>
+            </div>
+            <div id="bars"></div>
+            <button class="quiet" id="expand-bars" aria-controls="bars" hidden></button>
+            <p id="bar-guide"></p>
+          </div>
+        </div>
+        <div class="citation-strip">
+          <div><h3>Inside the bibliographies</h3>
+            <p>We screened 409 references and added notes on 131. Four DOIs led to a different work. Nine entries had DOIs that didn’t resolve, including one shared by two papers. A broken link alone tells us little about the underlying work.</p></div>
+          <div><button id="see-refs" class="button ink" aria-haspopup="dialog">Explore citations<i data-icon="right"></i></button>
+            <a class="quiet" href="citations/register.csv" download>Download CSV</a></div>
+        </div>
+      </section>
+      <section id="labels" class="wrap" aria-labelledby="labels-heading">
+        <h2 id="labels-heading">Review notes</h2>
+        <p class="lead">Each colour and icon identifies a type of check. We don’t grade papers, researchers or universities.
+          Select a label for an example.</p>
+        <dl id="label-key"></dl>
+        <p class="key-note">“Correction suggested” expresses our view. It does not mean a journal has issued a correction.
+          <a href="#peer-review">See the separate peer-review record<i data-icon="down"></i></a></p>
+        <details class="review-guide" id="impact">
+          <summary></summary>
+          <p></p>
+          <dl id="impact-key"></dl>
+          <p></p>
+        </details>
+      </section>
+      <section id="research" class="wrap section" aria-labelledby="research-heading">
+        <div class="section-heading">
+          <h2 id="research-heading">Beyond clinical trials</h2>
+          <a class="more jump" href="#findings">Skip to trials<i data-icon="down"></i></a>
+        </div>
+        <p class="lead">Open any of these five studies to compare the numbers, inspect the sources and see a question for reviewers.</p>
+        <div id="briefs"></div>
+      </section>
+      <section id="findings" class="wrap section" aria-labelledby="fh">
+        <div class="section-heading">
+          <h2 id="fh">Clinical trials</h2>
+          <div class="pager">
+            <span id="count" aria-live="polite">01 <b>/ 05</b></span
+            ><button class="round" id="prev" aria-label="Previous trial">
+              <i data-icon="left"></i></button
+            ><button class="round" id="next" aria-label="Next trial">
+              <i data-icon="right"></i>
+            </button>
+          </div>
+        </div>
+        <div class="explorer">
+          <div id="choices" aria-label="Choose a trial" role="group"></div>
+          <div class="mobile-choice">
+            <label for="select">Select a trial</label>
+            <div>
+              <select id="select"></select
+              ><i data-icon="chevron"></i>
+            </div>
+            <p id="affiliation"></p>
+          </div>
+          <article id="analysis" aria-labelledby="topic">
+            <div class="analysis-head">
+              <div class="topic-group">
+                <div id="issue"></div>
+                <h3 id="topic"></h3>
+              </div>
+              <div class="view" role="group" aria-label="Display">
+                <button id="chart" aria-pressed="true">
+                  <i data-icon="chart"></i>Chart</button
+                ><button id="table" aria-pressed="false">
+                  <i data-icon="table"></i>Table
+                </button>
+              </div>
+            </div>
+            <div id="plot"></div>
+            <p id="summary"></p>
+            <div id="trial-prompt"></div>
+            <div class="analysis-bottom">
+              <button id="details" class="more">
+                Read full analysis<i data-icon="right"></i>
+              </button>
+              <div id="sources"></div>
+            </div>
+          </article>
+        </div>
+        <aside id="spotlight" aria-labelledby="spot-title">
+          <div>
+            <div class="eyebrow"><span></span>Kano dental trial · Table 5</div>
+            <h3 id="spot-title">Which tail gives <br />the p-value?</h3>
+            <div id="tail-label"></div>
+            <p>
+              Using the counts in Table 5, all four printed p-values match the
+              probability <em>below</em> the test statistic after rounding.
+              The usual test uses the probability <em>above</em> it.
+              For gel by age, that changes 0.994 to 0.00586.
+            </p>
+            <a
+              href="https://doi.org/10.1371/journal.pone.0339771.t005"
+              class="ext"
+              target="_blank"
+              rel="noopener noreferrer"
+              >See the original table<i data-icon="out"></i
+            ></a>
+          </div>
+          <div class="tails">
+            <div class="tail-header">
+              p-value
+              <div
+                role="group"
+                aria-label="Choose probability"
+                class="tail-switch"
+              >
+                <button id="printed" aria-pressed="true">Published</button
+                ><button id="upper" aria-pressed="false">Recalculated</button>
+              </div>
+            </div>
+            <div id="lines" aria-live="polite"></div>
+            <div class="ticks" aria-hidden="true">
+              <span>0</span><span>0.5</span><span>1</span>
+            </div>
+            <p>
+              Only the gel-by-age comparison crosses 0.05. It is also the only
+              one whose counts match the workbook in every cell. This is an
+              exploratory result within one treatment.
+            </p>
+          </div>
+        </aside>
+        <noscript
+          >Enable JavaScript for the interactive audit or download the audit ZIP
+          to read the full reports.</noscript
+        >
+      </section>
+      <section class="beyond" id="claims" aria-labelledby="ch">
+        <div class="wrap section">
+          <div class="section-heading"><h2 id="ch">Beyond the numbers</h2></div>
+          <p class="lead">
+            Open a trial to see what matched, where a more precise definition
+            could help and what a reviewer could check next.
+          </p>
+          <div id="questions"></div>
+        </div>
+      </section>
+      <section id="peer-review" aria-labelledby="rh" class="wrap section">
+        <div class="section-heading">
+          <h2 id="rh">Were the papers peer reviewed?</h2>
+        </div>
+        <p class="lead">
+          One paper has public reviewer reports. Four others carry a publisher’s
+          peer-review label. For three, we could verify only the journal’s policy.
+          Two are preprints. Review of the arXiv workshop paper remains unverified.
+        </p>
+        <details class="review-guide" id="review-labels">
+          <summary>What do the publication labels mean?</summary>
+          <dl id="publication-key"></dl>
+        </details>
+        <div class="review-scroll">
+          <table class="reviews">
+            <thead>
+              <tr>
+                <th>Paper</th>
+                <th>Journal or platform</th>
+                <th>Date</th>
+                <th>Review evidence</th>
+              </tr>
+            </thead>
+            <tbody id="reviews"></tbody>
+          </table>
+        </div>
+        <p class="small">
+          A journal policy describes usual practice. A missing public report
+          does not mean a paper went unreviewed. A review label alone cannot
+          tell us whether reviewers checked the data.
+        </p>
+        <aside id="history"></aside>
+      </section>
+      <section id="methods" aria-labelledby="mh">
+        <div class="wrap section">
+          <div class="method-intro">
+            <div class="eyebrow"><span></span>Scope &amp; limitations</div>
+            <h2 id="mh">How we checked <br />the evidence</h2>
+            <p>
+              These notes are a starting point for checking the record. A difference can
+              come from rounding, a definition or a change between versions.
+              We draw no conclusions about anyone’s intent.
+            </p>
+            <a class="button ink repo-methods" href="https://github.com/unicodeveloper/trial-lens"
+               target="_blank" rel="noopener noreferrer"><img src="assets/github.svg" width="20" height="20" alt="" />
+              Reproduce on GitHub<i data-icon="out"></i></a>
+            <div class="offline-audit">
+              <a href="trial-audit.zip" download><i data-icon="download"></i>Download audit ZIP</a>
+              <span class="filetype">Reports, scripts &amp; aggregate data</span>
+            </div>
+          </div>
+          <div class="steps">
+            <details>
+              <summary>What does live search check?</summary>
+              <p>Typing searches the 11 reviews locally. Submitting sends your terms to Valyu’s academic index. When a name or exact title identifies one reviewed paper, we search its DOI directly. OpenAlex can fill gaps for author names, titles and DOIs. We look for a Nigerian education affiliation in institutional records or the reviewed papers. Results are limited to this review period and may miss papers with incomplete records.</p>
+              <p>Live results use abstracts and indexed excerpts. We check simple count–percentage pairs for agreement within rounding precision. Weighted estimates and adjusted percentages may differ for good reasons. We use Crossref for notices and deposited references, then look up at most 120 distinct reference DOIs per paper via OpenAlex and Crossref. Entries and titles with at least five distinct words of four or more characters are compared for shared words. No overlap prompts a closer look. Shared words cannot establish that the source supports a claim.</p>
+              <p>These checks can suggest a question or reproduce arithmetic. Only the reviewed notes suggest corrections. Searches never enter the feed. We send DOI lookups to the indexes, store no search text in the application and use short-lived counters for usage limits. Live search allows three requests per minute and twelve per UTC day per connection, with sixty daily across the site. The reviewed collection remains available without a quota.</p>
+            </details>
+            <details>
+              <summary>How were references reviewed?</summary>
+              <p>All 409 entries were screened for identifiers, a corresponding record and use in the paper. We added individual notes on 131, including evidence that agreed. The remaining 278 have screening records only. We did not establish whether each source supports every statement. The citation report on GitHub gives the methods, page numbers and scope of each check.</p>
+            </details>
+            <details>
+              <summary>How can a reviewer follow up?</summary>
+              <p>Start with the linked version and the exact table, passage or figure.
+                Check the units, denominators and footnotes. Compare the data version
+                and analysis method before suggesting a change.</p>
+              <p>Each study includes a question for reviewers. A clearer caption,
+                corrected reference or worked example may resolve it. If a later
+                version explains a difference, read that update alongside these
+                dated notes. Our own calculations are open to the same scrutiny.</p>
+            </details>
+            <details open>
+              <summary>Which papers qualified?</summary>
+              <p>
+                We used Valyu and Europe PMC to search for articles published
+                from 17 December 2025 through 17 December 2026, inclusive. The
+                five featured trials took place in Nigeria. Each of the 11 papers lists
+                an author at a Nigerian academic institution. Affiliation cannot
+                establish nationality, academic rank or who submitted a
+                manuscript.
+              </p>
+              <p>
+                Six papers cover five trials. Two share one registration.
+                We added one study from each of five Valyu sources with suitable
+                examples, covering PubMed, medRxiv, bioRxiv, ChemRxiv and arXiv.
+                We grouped versions of the same work. We checked the matching
+                Research Square version of the chemistry study because its ChemRxiv PDF was inaccessible.
+              </p>
+              <p>
+                The two Wiley finance collections returned no matches for our
+                queries. The Health &amp; Life Sciences search failed.
+                This selected group cannot estimate the frequency
+                of errors in Nigerian research.
+              </p>
+            </details>
+            <details>
+              <summary>How were the numbers checked?</summary>
+              <p>
+                For the five additional studies we reconstructed survey scores,
+                checked cited units, compared age standards, counted supplement
+                rows and tested rounded percentages. We inspected a public
+                notebook as text. A second script repeated the main calculations.
+                No research code was executed.
+              </p>
+              <p>
+                We compared tables with public spreadsheets, statistical files,
+                protocols and registry definitions. We recalculated tests,
+                preserved paired observations and checked results that did
+                match. The four linked trial registrations lacked independent
+                numerical results in the versions reviewed.
+              </p>
+              <p>
+                We checked public data files for the dental and TB studies.
+                For the other three trials, the numerical checks rely on
+                published summaries. The separate code review in the report
+                includes an international study with a Nigerian university
+                affiliation. We could not verify how the original observations
+                were generated. We found no substantiated instance of random
+                numbers being reported as measured observations.
+              </p>
+            </details>
+            <details id="revision">
+              <summary>What changed after the second check?</summary>
+              <p>
+                On 17 December 2026 we repeated the calculations using a second
+                script and checked the original tables, diagrams and footnotes.
+                We verified the Kano probability pattern and added the subgroup
+                differences. We also flagged an unresolved step-count test and
+                a discrepancy in the reasons for leaving the staff trial.
+              </p>
+              <p>
+                We separated the two March Bayelsa comparisons from the June
+                paper. The June abstract pairs a t statistic with an inconsistent
+                p-value, while its table footnote names a different test. We also clarified that multiple reasons
+                for one newborn admission are possible. The audit itself has
+                not undergone independent peer review.
+              </p>
+            </details>
+            <details>
+              <summary>Were these issues already known?</summary>
+              <p>
+                We checked publisher pages, review histories, Crossref notices
+                and indexed discussions including PubPeer and
+                <a
+                  href="https://audit.science/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Audit Science</a
+                >. Some Bayelsa questions had already been raised in review. We
+                found no correction resolving the Kano probability pattern or
+                the TB table. Direct access to PubPeer was blocked, so priority
+                remains unverified.
+              </p>
+              <p>
+                We found no notice resolving the new comparisons in the sources
+                checked by 17 December 2026. Crossref records an October update to
+                the genetics paper. Its current PDF still shows the fraction
+                and range discussed here. Search indexes can miss discussions.
+              </p>
+            </details>
+            <details>
+              <summary>How can I reproduce the audit?</summary>
+              <p>The GitHub repository contains the website, search service, audit scripts and tests.
+                Its README explains how to check the published numbers without a Valyu key.
+                The smaller ZIP contains the research materials for offline reading.</p>
+              <p>
+                Start with the review notes in REVIEW-NOTES.md for the label definitions and questions for reviewers.
+                The archive also contains a revision record, numerical reports, claim checks, source
+                links, aggregate results and Python scripts with reproduction
+                instructions. It excludes participant records. Some source links
+                lead to public data downloads.
+              </p>
+              <p>
+                This independent audit has not been peer reviewed. It provides
+                no clinical advice or assessment of any individual.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="#overview"
+        ><img src="assets/lens.svg" width="30" height="30" alt="" />Trial
+        Lens</a
+      ><span>Independent audit · 17 December 2026</span
+      ><a href="#overview">Back to top<i data-icon="up"></i></a>
+    </footer>
+    <dialog id="citations" aria-labelledby="cite-title">
+      <div class="dialog-bar"><span class="label">Reference register</span>
+        <button class="round" aria-label="Close citations" autofocus><i data-icon="close"></i></button>
+      </div>
+      <div class="cite-body">
+        <h2 id="cite-title">Citation checks</h2>
+        <p>Each note concerns one reference or passage. “Screened” means we looked for a record and a citation in the paper. We haven’t verified every claim. A lead may be a different work or a possible match.</p>
+        <div class="cite-filters">
+          <label>Paper<select id="cite-paper"></select></label>
+          <label>Show<select id="cite-group">
+            <option value="notes">Individual notes</option><option value="all">All entries</option>
+            <option>Different work</option><option>Did not resolve</option>
+            <option>Correction suggested</option><option>Clarification needed</option>
+            <option>Could not verify</option><option value="notices">Source notices</option>
+          </select></label>
+        </div>
+        <label class="sr" for="cite-filter">Find a reference by number, title, author or DOI</label>
+        <input id="cite-filter" type="search" placeholder="Reference, title, author or DOI" />
+        <p id="cite-count" role="status"></p><div id="cite-list"></div>
+        <button class="quiet" id="more-refs">Show more references</button>
+      </div>
+    </dialog>
+    <dialog id="drawer" aria-labelledby="detail-title">
+      <div class="dialog-bar">
+        <span class="label">Trial analysis</span
+        ><button id="close" class="round" aria-label="Close analysis" autofocus>
+          <i data-icon="close"></i>
+        </button>
+      </div>
+      <div id="detail-body"></div>
+    </dialog>
+    <dialog id="meaning" aria-labelledby="meaning-title" aria-describedby="meaning-definition">
+      <div class="meaning-head">
+        <h2 id="meaning-title"></h2>
+        <button class="round" id="close-meaning" aria-label="Close label explanation" autofocus>
+          <i data-icon="close"></i>
+        </button>
+      </div>
+      <p id="meaning-definition"></p>
+      <h3>Example from this review</h3>
+      <p id="meaning-example"></p>
+      <p class="small">Each label applies to a single check. It carries no judgement about the authors or their institution.</p>
+    </dialog>
+  </body>
+</html>

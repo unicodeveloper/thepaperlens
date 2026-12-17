@@ -1,0 +1,75 @@
+{
+  "checks": {
+    "reproduced": {
+      "name": "Reproduced",
+      "icon": "repeat",
+      "description": "We repeated a calculation or count and got the reported result.",
+      "example": "The 54 country rows in NaijaFacts add up to 2,681 correct answers out of 6,689. This verifies the arithmetic. Checking how each answer was graded would require the model outputs."
+    },
+    "clarify": {
+      "name": "Clarification needed",
+      "icon": "question",
+      "description": "The sources differ or the method is unclear. More than one explanation could fit.",
+      "example": "The student survey’s public scores total 1,396 points. The group means imply 1,516 to 1,518. Another scoring rule comes close to the table. The original scoring instructions could explain the gap."
+    },
+    "correct": {
+      "name": "Correction suggested",
+      "icon": "edit",
+      "description": "A specific detail conflicts with the evidence. We suggest checking and amending it.",
+      "example": "In the Lagos chemistry preprint, the DOI in reference 11 opens a paper about stress detection. The water study listed in that reference has a different DOI. This label is our suggestion. It does not mean the preprint has been revised."
+    },
+    "unverified": {
+      "name": "Could not verify",
+      "icon": "search",
+      "description": "The public information was insufficient to check this claim. It may still be correct.",
+      "example": "The labour paper describes an equivalence study. We could not locate the numerical margin needed to judge equivalence. A dated analysis plan could settle this question."
+    }
+  },
+  "impact": {
+    "title": "Could a discrepancy change the conclusion?",
+    "intro": "Start with the claim that depends on the disputed detail. One missing source can matter more than several typos if it provides the only support for a central claim.",
+    "cases": [
+      {
+        "name": "Wrong reference details",
+        "description": "If the intended work exists but the DOI points elsewhere, suggest a correction and link both records. Then check what the intended source actually says."
+      },
+      {
+        "name": "Source not located",
+        "description": "Use “Could not verify”. Record the search date and check the title, authors, year, journal archive and alternative versions. An unsuccessful search cannot establish that a publication never existed."
+      },
+      {
+        "name": "Claim unsupported by the cited source",
+        "description": "Compare the exact passage with the source. In the Lagos preprint, fixing the DOI would still leave the comparison on page 9 unexplained. The cited water study reports a much lower concentration. This check concerns the comparison alone.",
+        "study": "leachate"
+      },
+      {
+        "name": "A result may change",
+        "description": "Show which result changes under which assumptions. In the student survey, two comparisons fall on different sides of the 0.05 threshold under two scoring rules. The original scoring key could clarify which rule applies.",
+        "study": "survey"
+      }
+    ],
+    "next": "If several findings affect the same conclusion, check whether they share one cause. Show what still holds after correcting it. If a key claim remains unsupported or could reverse, prioritise independent review of that claim and explain what evidence could resolve it. We report formal corrections or retractions only with a link to the official notice."
+  },
+  "publication": [
+    {
+      "name": "Public reports",
+      "description": "Readers can inspect the reviewer reports and responses for this paper."
+    },
+    {
+      "name": "Publisher confirmed",
+      "description": "The publisher explicitly identifies this article as peer reviewed. We did not locate public reports for it."
+    },
+    {
+      "name": "Journal policy only",
+      "description": "We found the journal’s usual review policy. We could not confirm the review of this specific article."
+    },
+    {
+      "name": "Preprint",
+      "description": "We checked a publicly posted manuscript. We could not confirm peer review of that version."
+    },
+    {
+      "name": "Review unverified",
+      "description": "The arXiv record names a workshop. We could not confirm whether this submission was peer reviewed."
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "table5": [
+    {
+      "label": "Gel, sex",
+      "LR": 0.2660570377343905,
+      "printed": 0.125,
+      "upper": 0.875440125192091,
+      "lower": 0.12455987480790898,
+      "exact": 0.8694512190909154
+    },
+    {
+      "label": "Gel, age",
+      "LR": 10.278161833292584,
+      "printed": 0.994,
+      "upper": 0.005863075893237329,
+      "lower": 0.9941369241067627,
+      "exact": 0.008792378004546113
+    },
+    {
+      "label": "Drilling, sex",
+      "LR": 5.14781921317064,
+      "printed": 0.924,
+      "upper": 0.07623690571379259,
+      "lower": 0.9237630942862074,
+      "exact": 0.10088373282985655
+    },
+    {
+      "label": "Drilling, age",
+      "LR": 0.3531169174184652,
+      "printed": 0.162,
+      "upper": 0.8381497805686856,
+      "lower": 0.1618502194313144,
+      "exact": 0.8790829414227392
+    }
+  ],
+  "papers": {
+    "ldl_table": {
+      "F": 0.362,
+      "p147": 0.6969013171716173,
+      "p146": 0.6969055444834211,
+      "lower_bound_p_df2_any_denominator": 0.695934313678642
+    },
+    "ldl_text": {
+      "F": 2.85,
+      "p147": 0.06104567220629256,
+      "p146": 0.06106763129808485,
+      "lower_bound_p_df2_any_denominator": 0.0578154059437362
+    },
+    "sbp_control": {
+      "F": 5.818,
+      "p147": 0.003700798450061386,
+      "p146": 0.0037060717533674817,
+      "lower_bound_p_df2_any_denominator": 0.0029720598927238102
+    },
+    "bmi_implied_weight_upper_kg": 76.7355712365524,
+    "weight_min_kg": 84.525,
+    "bayelsa": {
+      "household": {
+        "df": 177,
+        "t": 2.32,
+        "p": 0.021481919847390302,
+        "min_one_sided_p_allowing_rounding": 0.010035980100274075,
+        "welch_p_from_rounded_inputs": 0.020709122409014596
+      },
+      "community": {
+        "df": 177,
+        "t": 7.76,
+        "p": 6.50610856059827e-13,
+        "min_one_sided_p_allowing_rounding": 4.082261201183409e-15,
+        "welch_p_from_rounded_inputs": 1.0060718047627064e-12
+      },
+      "breastfeeding_ITT": {
+        "df": 173,
+        "t": 2.92,
+        "p": 0.003966646457467919,
+        "min_one_sided_p_allowing_rounding": 0.0017222811158676262,
+        "welch_p_from_rounded_inputs": 0.0042913161759465385
+      },
+      "breastfeeding_PP": {
+        "df": 169,
+        "t": 3.01,
+        "p": 0.0030129165208425466,
+        "min_one_sided_p_allowing_rounding": 0.001284896278403862,
+        "welch_p_from_rounded_inputs": 0.002133921537302443
+      },
+      "household_by_day_seven": 36,
+      "printed_below_day_one": 107,
+      "max_below_day_one_if_exact_medians": 87
+    },
+    "NICU": {
+      "admitted": [
+        4,
+        7
+      ],
+      "indication_totals": [
+        6,
+        7
+      ],
+      "fisher_lower": 0.2650885839609166,
+      "fisher_two_sided": 0.5301771679218332
+    }
+  },
+  "dental": {
+    "n": 33,
+    "rating_rows_cmcr_columns_conventional_234": [
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        4,
+        11,
+        4
+      ],
+      [
+        0,
+        2,
+        9
+      ]
+    ],
+    "table4_pearson_as_printed": 23.45,
+    "cmcr_counts": [
+      3,
+      19,
+      11
+    ],
+    "conventional_counts": [
+      5,
+      15,
+      13
+    ],
+    "paper_counts": [
+      [
+        3,
+        19,
+        11
+      ],
+      [
+        22,
+        6,
+        5
+      ]
+    ],
+    "minimum_changed_conventional_ratings": 17,
+    "conventional_higher_equal_lower": [
+      6,
+      21,
+      6
+    ],
+    "paired_exact_p": 1.0,
+    "age_by_cmcr": [
+      [
+        3,
+        12,
+        2
+      ],
+      [
+        0,
+        7,
+        9
+      ]
+    ],
+    "LR": 10.278161833292584,
+    "LR_p": 0.00586307589323733,
+    "exact_age_p": 0.008792378004546113,
+    "time_means": [
+      692.3636363636364,
+      266.90909090909093
+    ],
+    "time": {
+      "t": 11.730321134007253,
+      "p": 3.9812559097809795e-13
+    },
+    "positive_baselines_n": 30,
+    "cmcr_before_after": {
+      "t": 12.472643933990135,
+      "p": 3.5243785495265004e-13
+    },
+    "conventional_before_after": {
+      "t": 4.649362224035851,
+      "p": 6.715617400255553e-05
+    },
+    "max_conventional_after": 8100002,
+    "cmcr_pct_mean": 68.62564811177299,
+    "as_deposited": {
+      "n": 30,
+      "mean_pct_conventional": 74.61744135843854,
+      "mean_pct_cmcr": 68.62564811177299,
+      "t": -0.7398440009548414,
+      "p": 0.46534221915082874
+    },
+    "omit_max": {
+      "n": 29,
+      "mean_pct_conventional": 83.37357429469861,
+      "mean_pct_cmcr": 69.90156936997441,
+      "t": -4.192828676252805,
+      "p": 0.00025005550234968876
+    },
+    "hypothetical_digit_removal": {
+      "n": 30,
+      "mean_pct_conventional": 82.9967540021167,
+      "mean_pct_cmcr": 68.62564811177299,
+      "t": -4.446858569080005,
+      "p": 0.00011758574679911492
+    }
+  },
+  "TB": {
+    "n_by_arm": [
+      216,
+      226
+    ],
+    "below_5": [
+      18,
+      6
+    ],
+    "any_missing": [
+      41,
+      43
+    ],
+    "missing_final": [
+      27,
+      31
+    ],
+    "other_than_completed_cured": [
+      62,
+      58
+    ],
+    "observed_final_in_other_groups": 66,
+    "complete_case_medians": [
+      [
+        12.0,
+        6.0,
+        4.0,
+        0.0
+      ],
+      [
+        12.0,
+        6.0,
+        4.0,
+        0.0
+      ]
+    ],
+    "locf_medians": [
+      [
+        12.0,
+        6.0,
+        4.0,
+        0.0
+      ],
+      [
+        12.0,
+        7.0,
+        5.0,
+        1.0
+      ]
+    ],
+    "observed": {
+      "n": 384,
+      "groups": [
+        {
+          "n": 318,
+          "mean": 1.8270440251572326,
+          "sd": 2.7774937193145366,
+          "se": 0.15575411359571367
+        },
+        {
+          "n": 51,
+          "mean": 1.6470588235294117,
+          "sd": 3.357520093234081,
+          "se": 0.470146851827955
+        },
+        {
+          "n": 15,
+          "mean": 7.333333333333333,
+          "sd": 4.303929544475551,
+          "se": 1.1112698299335921
+        }
+      ],
+      "F": 25.785192859369175,
+      "bonferroni_p_12_13_23": [
+        1,
+        1.6739942581372604e-11,
+        3.90683108221007e-10
+      ]
+    },
+    "locf": {
+      "n": 442,
+      "groups": [
+        {
+          "n": 322,
+          "mean": 1.8385093167701863,
+          "sd": 2.7692135283024832,
+          "se": 0.1543222365291894
+        },
+        {
+          "n": 97,
+          "mean": 5.597938144329897,
+          "sd": 7.411505405188208,
+          "se": 0.7525243591024937
+        },
+        {
+          "n": 23,
+          "mean": 8.91304347826087,
+          "sd": 4.953539078993384,
+          "se": 1.0328842985651274
+        }
+      ],
+      "F": 50.20955759124749,
+      "bonferroni_p_12_13_23": [
+        1.2566846546766337e-12,
+        7.637696341772041e-13,
+        0.003221012656393616
+      ]
+    }
+  },
+  "static_trace": {
+    "archive_matches": true,
+    "markers": {
+      "200": "rowtotal",
+      "265": "set obs",
+      "272": "expand",
+      "285": "merge 1:1",
+      "376": "CHD_all",
+      "465": "recode",
+      "473": "xtgee"
+    },
+    "matched_lines": [],
+    "coronary_pct": [
+      58.27814569536424,
+      32.41379310344828
+    ],
+    "help_healed_pct": [
+      24.615384615384617,
+      29.23076923076923
+    ]
+  },
+  "registry": {
+    "dual_arm_n": 834,
+    "triple_minus_dual": {
+      "OG001": -5.44,
+      "OG002": -2.49,
+      "OG003": -4.42
+    },
+    "implied_TI_minus_TA": -2.95,
+    "implied_TI_minus_AI": -1.93
+  }
+}

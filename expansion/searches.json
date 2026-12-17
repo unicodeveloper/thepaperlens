@@ -1,0 +1,430 @@
+{
+  "checked": "2026-12-17",
+  "valyu": [
+    {
+      "args": {
+        "query": "\"10.1371/journal.pone.0347554\" correction comments PubPeer antimalarial students",
+        "max_num_results": 6,
+        "response_length": 840,
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17"
+      },
+      "status": "Found 6 results for \"\"10.1371/journal.pone.0347554\" correction comments PubPeer antimalarial students\".",
+      "hits": [
+        {
+          "title": "Gaps in knowledge and use of artemether-lumefantrine among university students in Southwestern Nigeria: A cross-sectional study",
+          "url": "https://doi.org/10.1371/journal.pone.0347554",
+          "source": "valyu/valyu-pubmed"
+        },
+        {
+          "title": "Gaps in knowledge and use of artemether-lumefantrine among university students in Southwestern Nigeria: A cross-sectional study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42008437/",
+          "source": "web"
+        },
+        {
+          "title": "Gaps in knowledge and use of artemether-lumefantrine among university students in Southwestern Nigeria: A cross-sectional study | PLOS One",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0347554",
+          "source": "web"
+        },
+        {
+          "title": "Gaps in knowledge and use of artemether-lumefantrine among university students in Southwestern Nigeria: A cross-sectional study",
+          "url": "https://doi.org/10.1371/journal.pone.0347554",
+          "source": "valyu/valyu-pubmed"
+        },
+        {
+          "title": "Gaps in knowledge and use of artemether-lumefantrine among university students in Southwestern Nigeria: A cross-sectional study",
+          "url": "https://doi.org/10.1371/journal.pone.0347554",
+          "source": "valyu/valyu-pubmed"
+        },
+        {
+          "title": "Correction: Controlled human malaria infection with Plasmodium falciparum demonstrates impact of naturally acquired immunity on virulence gene expression | PLOS Pathogens",
+          "url": "https://journals.plos.org/plospathogens/article?id=10.1371%2Fjournal.ppat.1014177",
+          "source": "web"
+        }
+      ]
+    },
+    {
+      "args": {
+        "query": "\"NaijaFacts\" Nigeria Afolabi benchmark release data code github correction workshop review",
+        "max_num_results": 6,
+        "response_length": 840,
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17"
+      },
+      "status": "Found 6 results for \"\"NaijaFacts\" Nigeria Afolabi benchmark release data code github correction workshop review\".",
+      "hits": [
+        {
+          "title": "NaijaFacts: A Framework for Disentangling Language from Knowledge in Facts about Nigeria",
+          "url": "https://arxiv.org/abs/2611.06504v1",
+          "source": "web"
+        },
+        {
+          "title": "NaijaFacts: A Framework for Disentangling Language from Knowledge in Facts about Nigeria | ArcXiv",
+          "url": "https://arcxiv.org/abs/2611.06504",
+          "source": "web"
+        },
+        {
+          "title": "NaijaFacts: A Framework for Disentangling Language from Knowledge in Facts about Nigeria — The 8088",
+          "url": "https://the8088.com/story/naijafacts-a-framework-for-disentangling-language-from-knowledge-in-facts-about-137614/",
+          "source": "web"
+        },
+        {
+          "title": "NaijaFacts: A Framework for Disentangling Language from Knowledge in Facts about Nigeria · ArXivSignals",
+          "url": "https://arxivsignals.io/papers/2611.06504",
+          "source": "web"
+        },
+        {
+          "title": "NaijaFacts | OpenTrain AI",
+          "url": "https://www.opentrain.ai/papers/naijafacts-a-framework-for-disentangling-language-from-knowledge-in-facts-about--arxiv-2611.06504/",
+          "source": "web"
+        },
+        {
+          "title": "Nigeria unit codes collide ACROSS WAVES but decode is wave-blind — 53,142 rows (19.1%) mislabelled, incl. a hard 10x kg error (ml decoded as cl) · Issue #607 · ligon/LSMS_Library · GitHub",
+          "url": "https://github.com/ligon/LSMS_Library/issues/607",
+          "source": "web"
+        }
+      ]
+    },
+    {
+      "args": {
+        "query": "\"Prevalence of Parkinson’s disease in Lagos\" medRxiv 26356731 correction published TraPCAf",
+        "max_num_results": 6,
+        "response_length": 840,
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17"
+      },
+      "status": "Found 6 results for \"\"Prevalence of Parkinson’s disease in Lagos\" medRxiv 26356731 correction published TraPCAf\".",
+      "hits": [
+        {
+          "title": "Prevalence of Parkinson’s disease in Lagos, Southwestern Nigeria: a descriptive community-based study from the Transforming Parkinson’s Care in Africa (TraPCAf) project",
+          "url": "https://doi.org/10.64898/2026.06.27.26356731",
+          "source": "valyu/valyu-medrxiv"
+        },
+        {
+          "title": "Prevalence of Parkinson’s disease in Lagos, Southwestern Nigeria: a descriptive community-based study from the Transforming Parkinson’s Care in Africa (TraPCAf) project",
+          "url": "https://doi.org/10.64898/2026.06.27.26356731",
+          "source": "valyu/valyu-medrxiv"
+        },
+        {
+          "title": "Prevalence of Parkinson’s disease in Lagos, Southwestern Nigeria: a descriptive community-based study from the Transforming Parkinson’s Care in Africa (TraPCAf) project | medRxiv",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.06.27.26356731v1.full",
+          "source": "web"
+        },
+        {
+          "title": "Prevalence of Parkinson's disease in Lagos, Southwestern Nigeria: a descriptive community-based study from the Transforming Parkinson's Care in Africa (TraPCAf) project. | alphaXiv",
+          "url": "https://www.alphaxiv.org/abs/10.64898/2026.06.27.26356731",
+          "source": "web"
+        },
+        {
+          "title": "(PDF) Prevalence of Parkinson’s disease in Lagos, Southwestern Nigeria: a descriptive community-based study from the Transforming Parkinson’s Care in Africa (TraPCAf) project",
+          "url": "https://www.researchgate.net/publication/408293273_Prevalence_of_Parkinson's_disease_in_Lagos_Southwestern_Nigeria_a_descriptive_community-based_study_from_the_Transforming_Parkinson's_Care_in_Africa_TraPCAf_project",
+          "source": "web"
+        },
+        {
+          "title": "The Prevalence of Parkinson’s Disease in Kilifi County, Kenya: A ‘Transforming Parkinson’s Care in Africa’ (TraPCAf) study - MDS Abstracts",
+          "url": "https://www.mdsabstracts.org/abstract/the-prevalence-of-parkinsons-disease-in-kilifi-county-kenya-a-transforming-parkinsons-care-in-africa-trapcaf-study/",
+          "source": "web"
+        }
+      ]
+    },
+    {
+      "args": {
+        "query": "\"10.1371/journal.ppat.1014625\" correction comments PubPeer October",
+        "max_num_results": 6,
+        "response_length": 840,
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17"
+      },
+      "status": "Found 6 results for \"\"10.1371/journal.ppat.1014625\" correction comments PubPeer October\".",
+      "hits": [
+        {
+          "title": "Misleading inference of schistosome epidemiology from ribosomal internal transcribed spacer (ITS) and mitochondrial DNA - PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42821612/",
+          "source": "web"
+        },
+        {
+          "title": "Misleading inference of schistosome epidemiology from ribosomal internal transcribed spacer (ITS) and… — Draconitic Research",
+          "url": "https://research.draconitic.com/paper/1j9b9vt3gtt5t",
+          "source": "web"
+        },
+        {
+          "title": "Correction: Adaptive morphological changes link to poor clinical outcomes by conferring echinocandin tolerance in Candida tropicalis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42085420",
+          "source": "valyu/valyu-pubmed"
+        },
+        {
+          "title": "Correction: AI-guided prefusion stabilization of the human coronavirus OC43 spike protein enables universal embecovirus antigen design",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42658828/",
+          "source": "web"
+        },
+        {
+          "title": "Correction: Norovirus-mediated translation repression promotes macrophage cell death",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43153408",
+          "source": "web"
+        },
+        {
+          "title": "Author Correction: Organocatalytic enantioselective [2 π + 2 σ ] cycloaddition reactions of bicyclo[1.1.0]butanes with α , β -unsaturated aldehydes",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/PMC12992826",
+          "source": "valyu/valyu-pubmed"
+        }
+      ]
+    },
+    {
+      "args": {
+        "query": "\"Occurrence and Physicochemical Characterisation of Analgesic Pharmaceutical Residues\" Lagos correction published ChemRxiv",
+        "max_num_results": 6,
+        "response_length": 840,
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17"
+      },
+      "status": "Found 6 results for \"\"Occurrence and Physicochemical Characterisation of Analgesic Pharmaceutical Residues\" Lagos correction published ChemRxiv\".",
+      "hits": [
+        {
+          "title": "Occurrence and Physicochemical Characterisation of Analgesic Pharmaceutical Residues in Leachate from a Municipal Solid Waste Dumpsite in Lagos, Nigeria: A Baseline Environmental Screening Study",
+          "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15003946/v1",
+          "source": "valyu/valyu-chemrxiv"
+        },
+        {
+          "title": "Occurrence and Physicochemical Characterisation of Analgesic Pharmaceutical Residues in Leachate from a Municipal Solid Waste Dumpsite in Lagos, Nigeria: A Baseline Environmental Screening Study",
+          "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15003946/v1",
+          "source": "valyu/valyu-chemrxiv"
+        },
+        {
+          "title": "First Evidence of Pharmaceutical Residues in the Cerrón Grande Reservoir, El Salvador",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41683432/",
+          "source": "web"
+        },
+        {
+          "title": "Quality Assessment of Paracetamol Tablets in Developing Countries: A Critical Review of Analytical Techniques for Detecting Substandard and Suspected Falsified Medicines",
+          "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15013447/v1",
+          "source": "valyu/valyu-chemrxiv"
+        },
+        {
+          "title": "Molasses-Assisted Green Combustion Synthesis of LaFeO3 Perovskites: Structural and Interfacial Insights for the Simultaneous Electrochemical Determination of Acetaminophen and 4-Aminoantipyrine",
+          "url": "https://www.mdpi.com/1422-0067/27/22/10139",
+          "source": "web"
+        },
+        {
+          "title": "Green synthesis of Ag/MgO nanocomposites from red pepper seed waste for efficient sunlight-driven diclofenac… — Draconitic Research",
+          "url": "https://research.draconitic.com/paper/1va2df0xzrbp9",
+          "source": "web"
+        }
+      ]
+    },
+    {
+      "args": {
+        "query": "Nigeria",
+        "max_num_results": 6,
+        "response_length": 840,
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17",
+        "included_sources": [
+          "wiley/wiley-finance-papers"
+        ]
+      },
+      "status": "No results for \"Nigeria\" in wiley/wiley-finance-papers.",
+      "hits": []
+    },
+    {
+      "args": {
+        "query": "Nigeria",
+        "max_num_results": 6,
+        "response_length": 840,
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17",
+        "included_sources": [
+          "wiley/wiley-finance-books"
+        ]
+      },
+      "status": "No results for \"Nigeria\" in wiley/wiley-finance-books.",
+      "hits": []
+    },
+    {
+      "args": {
+        "query": "Nigeria",
+        "max_num_results": 6,
+        "response_length": 840,
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17",
+        "included_sources": [
+          "wiley/wiley-hls"
+        ]
+      },
+      "status": "Search failed: the requested dataset (wiley/wiley-hls) is licensed separately or not a valid dataset id, so switching plans does not unlock it.",
+      "hits": []
+    },
+    {
+      "args": {
+        "query": "\"Occurrence and Physicochemical Characterisation\" pharmaceutical Lagos leachate table parameters measured mean",
+        "max_num_results": 6,
+        "response_length": 10000,
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17",
+        "included_sources": [
+          "valyu/valyu-chemrxiv"
+        ]
+      },
+      "status": "Found 6 results for \"\"Occurrence and Physicochemical Characterisation\" pharmaceutical Lagos leachate table parameters measured mean\".",
+      "hits": [
+        {
+          "title": "Occurrence and Physicochemical Characterisation of Analgesic Pharmaceutical Residues in Leachate from a Municipal Solid Waste Dumpsite in Lagos, Nigeria: A Baseline Environmental Screening Study",
+          "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15003946/v1",
+          "source": "valyu/valyu-chemrxiv"
+        },
+        {
+          "title": "Occurrence and Physicochemical Characterisation of Analgesic Pharmaceutical Residues in Leachate from a Municipal Solid Waste Dumpsite in Lagos, Nigeria: A Baseline Environmental Screening Study",
+          "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15003946/v1",
+          "source": "valyu/valyu-chemrxiv"
+        },
+        {
+          "title": "Pharmaceutical wastewater remediation: occurrence, risk assessment, biological and advanced treatment technologies, and regulatory drivers",
+          "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012387/v1",
+          "source": "valyu/valyu-chemrxiv"
+        },
+        {
+          "title": "Pharmaceutical wastewater remediation: occurrence, risk assessment, biological and advanced treatment technologies, and regulatory drivers",
+          "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012387/v1",
+          "source": "valyu/valyu-chemrxiv"
+        },
+        {
+          "title": "Pharmaceutical Contamination in European Groundwater and Drinking Water",
+          "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15000810/v1",
+          "source": "valyu/valyu-chemrxiv"
+        },
+        {
+          "title": "Pharmaceutical Contamination in European Groundwater and Drinking Water",
+          "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15000810/v1",
+          "source": "valyu/valyu-chemrxiv"
+        }
+      ]
+    }
+  ],
+  "indexed": [
+    {
+      "queries": [
+        "\"0347554\" \"artemether\" Nigeria PLOS correction PubPeer errors",
+        "\"NaijaFacts\" benchmark Nigeria 2611.06504 github data release workshop openreview"
+      ],
+      "links": [
+        "https://pubmed.ncbi.nlm.nih.gov/42008437/",
+        "https://journals.plos.org/plosone/article/authors?id=10.1371%2Fjournal.pone.0347554",
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0347554",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13094982/pdf/#page=1",
+        "https://arxiv.cnoctave.top/pdf/2611.06504#page=1",
+        "https://benchmark-radar.org/records/semantic-scholar/de16deef9959c1ea7fa526d70ebe74a88eb96d75/",
+        "https://arxiv.cnoctave.top/abs/2611.06504",
+        "https://thelatestinai.com/papers/2611.06504",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13094982/",
+        "https://pith.science/paper/2611.06504",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13094982/pdf/#page=3",
+        "https://openalex.org/W7154958030"
+      ]
+    },
+    {
+      "queries": [
+        "\"Prevalence of Parkinson’s disease in Lagos\" correction published TraPCAf journal Lagos 2026",
+        "\"10.1371/journal.ppat.1014625\" erratum PubPeer correction numbers"
+      ],
+      "links": [
+        "https://www.medrxiv.org/content/10.64898/2026.06.27.26356731v1",
+        "https://orcid.org/0000-0003-0626-2426",
+        "https://www.medrxiv.org/content/10.64898/2026.06.27.26356731v1.full",
+        "https://www.researchgate.net/scientific-contributions/Ayodapo-Oyeleye-2347960176",
+        "https://medinjuz.com/en/archiv/2026-06/",
+        "https://www.researchgate.net/profile/Francisca-Nwaokorie",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13705598/pdf/#page=1",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13705598/",
+        "https://www.researchgate.net/profile/Adedoyin-Ogunyemi-2",
+        "https://www.maratto.africa/people/oluwadamilola-omolara-ojo-ebb77c",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13705598/pdf/#page=4",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13705598/pdf/#page=15"
+      ]
+    },
+    {
+      "queries": [
+        "\"Occurrence and Physicochemical Characterisation of Analgesic\" Adeyemo Nigeria Lagos journal correction 2026",
+        "\"10.26434/chemrxiv.15003946\" version publication"
+      ],
+      "links": [
+        "https://assets-eu.researchsquare.com/files/rs-9815889/v1/ad0f380c-61d2-4458-aca3-cb5e5d1c4073.pdf?c=1780391017#page=1",
+        "https://www.researchgate.net/publication/405332695_Occurrence_and_Physicochemical_Characterisation_of_Analgesic_Pharmaceutical_Residues_in_Leachate_from_a_Municipal_Solid_Waste_Dumpsite_in_Lagos_Nigeria_A_Baseline_Environmental_Screening_Study",
+        "https://www.researchgate.net/publication/405368093_Occurrence_and_Physicochemical_Characterisation_of_Analgesic_Pharmaceutical_Residues_in_Leachate_from_a_Municipal_Solid_Waste_Dumpsite_in_Lagos_Nigeria_A_Baseline_Environmental_Screening_Study",
+        "https://www.maratto.africa/people/maleek-babatunde-adeyemo-a2b628",
+        "https://assets-eu.researchsquare.com/files/rs-9815889/v1/ad0f380c-61d2-4458-aca3-cb5e5d1c4073.pdf?c=1780391017#page=2",
+        "https://assets-eu.researchsquare.com/files/rs-9815889/v1/ad0f380c-61d2-4458-aca3-cb5e5d1c4073.pdf?c=1780391017#page=12",
+        "https://assets-eu.researchsquare.com/files/rs-9815889/v1/ad0f380c-61d2-4458-aca3-cb5e5d1c4073.pdf?c=1780391017#page=10",
+        "https://assets-eu.researchsquare.com/files/rs-9815889/v1/ad0f380c-61d2-4458-aca3-cb5e5d1c4073.pdf?c=1780391017#page=5",
+        "https://assets-eu.researchsquare.com/files/rs-9815889/v1/ad0f380c-61d2-4458-aca3-cb5e5d1c4073.pdf?c=1780391017#page=3",
+        "https://www.researchgate.net/figure/Occurrence-of-antibiotics-in-surface-waters_tbl3_47730082",
+        "https://www.researchgate.net/publication/301509746_Quantification_of_pharmaceutical_residues_in_wastewater_impacted_surface_waters_and_sewage_sludge_from_Lagos_Nigeria",
+        "https://www.upes.ac.in/sustainable-development/upes-sdg3-publications"
+      ]
+    },
+    {
+      "queries": [
+        "site:audit.science \"NaijaFacts\" OR \"0347554\" OR \"1014625\" OR \"26356731\" OR \"15003946\"",
+        "site:pubpeer.com \"0347554\" \"Nigeria\" OR \"NaijaFacts\" OR \"journal.ppat.1014625\" OR \"26356731\" OR \"15003946\""
+      ],
+      "links": []
+    },
+    {
+      "queries": [
+        "\"10.1371/journal.ppat.1014625\" \"Oct 26\" OR \"October 26\" correction republication PLOS Pathogens version",
+        "\"37/132\" \"43.7\" schistosome Enabuele \"25%\" 2026 error median Nigeria"
+      ],
+      "links": [
+        "https://www.sciencedirect.com/science/article/pii/S2255502115000826",
+        "https://documents1.worldbank.org/curated/en/303601468008464852/pdf/649360PUB0Afri00Box361550B00Public0.pdf#page=129",
+        "https://www.thenauticalalmanac.com/The_Air_Almanac/aira26_all.pdf#page=189",
+        "https://documents1.worldbank.org/curated/en/303601468008464852/pdf/649360PUB0Afri00Box361550B00Public0.pdf#page=75",
+        "https://openjicareport.jica.go.jp/pdf/12146445.pdf#page=55",
+        "https://aa.usno.navy.mil/downloads/publications/aira26_all.pdf#page=59",
+        "https://assets.speakcdn.com/assets/2793/p66b2_liangken_lyh_disclosures.pdf#page=46",
+        "https://www.researchgate.net/publication/408804615_Sepsis_neonatorum_Bacterial_profile_antimicrobial_resistance_patterns_among_neonates_and_associated_factors_Dilla_University_Referral_Hospital_southern_Ethiopia_with_special_reference_to_WHO_prioritiz",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8215500/"
+      ]
+    },
+    {
+      "queries": [
+        "\"0347554\" \"storage\" \"knowledge\" questionnaire scores 302 \"Table 4\" Orok mistake OR correction OR Pubpeer",
+        "\"3.69\" \"3.97\" artemether \"knowledge\" Orok open space storage 392 Nigeria scoring dataset discrepancy"
+      ],
+      "links": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13094982/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13094982/pdf/#page=8",
+        "https://www.researchgate.net/publication/403995869_Gaps_in_knowledge_and_use_of_artemether-lumefantrine_among_university_students_in_Southwestern_Nigeria_A_cross-sectional_study",
+        "https://files.eric.ed.gov/fulltext/ED679761.pdf#page=16",
+        "https://capitol.tn.gov/Archives/Senate/114GA/committees/Education/2026/Teacher%20Eval%20Report%20Final%20Version.pdf#page=16",
+        "https://repository.chuka.ac.ke/bitstreams/81a224ac-08e3-4c17-89ad-e18aa70ec692/download#page=5",
+        "https://www.pedagogicalresearch.com/download/a-socio-cognitive-conflict-integrated-challenge-based-learning-model-to-improve-scientific-17917.pdf#page=6"
+      ]
+    },
+    {
+      "queries": [
+        "Lagos Parkinson Nigeria \"Segi\" \"TraPCAf\" 193 WHO age standardised 2026 preprint 86 Lagos",
+        "\"leachate\" \"Solous\" calibration error 65.67 ND \"Adeyemo\" 2026 2.5 correction"
+      ],
+      "links": [
+        "https://www.researchgate.net/publication/405368093_Occurrence_and_Physicochemical_Characterisation_of_Analgesic_Pharmaceutical_Residues_in_Leachate_from_a_Municipal_Solid_Waste_Dumpsite_in_Lagos_Nigeria_A_Baseline_Environmental_Screening_Study",
+        "https://www.researchgate.net/publication/405332695_Occurrence_and_Physicochemical_Characterisation_of_Analgesic_Pharmaceutical_Residues_in_Leachate_from_a_Municipal_Solid_Waste_Dumpsite_in_Lagos_Nigeria_A_Baseline_Environmental_Screening_Study",
+        "https://journal.engineering.fuoye.edu.ng/index.php/engineer/article/view/942",
+        "https://ms.movementdisorders.org/podcast/Penerima-Anugerah-Junior-Prevalens-Parkinson-di-Kongres-Kenya-2026.htm",
+        "https://www.researchgate.net/publication/301509746_Quantification_of_pharmaceutical_residues_in_wastewater_impacted_surface_waters_and_sewage_sludge_from_Lagos_Nigeria",
+        "https://www.researchgate.net/figure/The-lifetime-of-a-landfill-showing-general-trends-in-gas-and-leachate-quality-development_fig1_238068310",
+        "https://www.academia.edu/115091993/Prediction_of_Heavy_Metals_Concentrations_Profiles_in_Groundwater_around_Soluos_Dumpsite_in_Lagos_State_Nigeria",
+        "https://www.grafiati.com/en/literature-selections/soluos-dumpsites/journal/",
+        "https://www.booksci.cn/literature_d15735_4.htm",
+        "https://ajgs.com.ng/Journal/index.php/AJGS/article/view/16",
+        "https://www.journal.engineering.fuoye.edu.ng/index.php/engineer/article/view/942",
+        "https://www.researchgate.net/figure/Occurrence-of-antibiotics-in-surface-waters_tbl3_47730082"
+      ]
+    },
+    {
+      "queries": [
+        "\"NaijaFacts\" site:neurips.cc workshop 2026 knowledge Nigeria paper \"Africa in AI\"",
+        "\"NaijaFacts\" site:openreview.net workshop \"Nigeria\" benchmark Disentangling 2026"
+      ],
+      "links": []
+    }
+  ]
+}

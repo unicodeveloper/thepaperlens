@@ -1,0 +1,142 @@
+{
+  "dental.xlsx": {
+    "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=info:doi/10.1371/journal.pone.0339771.s003",
+    "sha256": "db178c6990c4fecb95b00e94fe67e1a845fa7860ad05d1cb60a2558e694c526a",
+    "bytes": 50812
+  },
+  "dental.docx": {
+    "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=info:doi/10.1371/journal.pone.0339771.s002",
+    "sha256": "88dcab9eb103ed95b176cca86e3d39ed83f289edcc8bb7bdad4b29076c33e429",
+    "bytes": 917760
+  },
+  "tb.sav": {
+    "url": "https://journals.plos.org/mentalhealth/article/file?type=supplementary&id=info:doi/10.1371/journal.pmen.0000636.s001",
+    "sha256": "d49f4d2ab8f0570ecef7895dd0f3a7d0b74739afdfa902a2793a96182475cdb0",
+    "bytes": 16043
+  },
+  "tb.docx": {
+    "url": "https://journals.plos.org/mentalhealth/article/file?type=supplementary&id=info:doi/10.1371/journal.pmen.0000636.s003",
+    "sha256": "cc502ccdf7e63dd14e60bf7ab93533a0dd6a5e8c3200a76b2a171fb68c5e21e6",
+    "bytes": 34851
+  },
+  "stata.txt": {
+    "url": "https://raw.githubusercontent.com/dimplekondal/C-QIP/4f102293acae231f90ad16c55c423730c6858768/CQIP_Paper_dofile.do",
+    "sha256": "931a15dcafb476a58726a221586738e246dff03122fd16e8bbe0f10efbe5fb57",
+    "bytes": 40310
+  },
+  "cq.zip": {
+    "url": "https://zenodo.org/api/records/21899784/files/dimplekondal/C-QIP-CQIP-Codes.zip/content",
+    "sha256": "bb31094c2bdf7923978068fc413bd65d55dbaa4d2b3bc4f472989d21d4626519",
+    "bytes": 9018
+  },
+  "NCT04518293.json": {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT04518293",
+    "sha256": "46c05dee0f758a33c5cf4bdc14f364a05d580367a33b415159236fe93075ed59",
+    "bytes": 226933
+  },
+  "help3.docx": {
+    "url": "https://journals.plos.org/plosntds/article/file?type=supplementary&id=info:doi/10.1371/journal.pntd.0013454.s003",
+    "sha256": "a0163428a814f8307b65341def3af0a107fdd0923636ee58a74b33bd280130aa",
+    "bytes": 299382
+  },
+  "helpreg.out": {
+    "url": "https://www.isrctn.com/pdf/ISRCTN10093277",
+    "sha256": "b4e57692224bb983f09f695879f8c5111df0c6eba88c83c1d4fce3e6199a9917",
+    "bytes": 39330
+  },
+  "bfpub.pdf": {
+    "url": "https://ijhmr.com/wp-content/uploads/2026/03/2.pdf",
+    "sha256": "d538bad328a0f9aa3c2d858776f4d6d46b9e110d3a58fbdb85d05d9091160452",
+    "bytes": 475835
+  },
+  "bf.pdf": {
+    "url": "https://zenodo.org/api/records/18954327/files/2.pdf/content",
+    "sha256": "eecb165cb0a75b73776dd81ce514aea064b5cae32417ccd903dabab47211aa6a",
+    "bytes": 476722
+  },
+  "bf2.pdf": {
+    "url": "https://link.springer.com/content/pdf/10.1186/s12884-026-09376-8.pdf",
+    "sha256": "817965ec1d44476f91decafb70bc0c5fb6df8a6452b4593a289d0b22d188cf05",
+    "bytes": 1285267
+  },
+  "mobile.pdf": {
+    "url": "https://link.springer.com/content/pdf/10.1186/s12982-026-02497-7.pdf",
+    "sha256": "e61808a2c5a1927f33f7491b5fe2711f56a1d759c21bdd07cfbe7ce2575d7f2a",
+    "bytes": 1459762
+  },
+  "hyo.pdf": {
+    "url": "https://www.scirp.org/pdf/jbm_2153652.pdf",
+    "sha256": "d2c0ba9017633e9550887b480abd193c05f6cd77820bf2666ce449f64e1f9098",
+    "bytes": 385414
+  },
+  "dentpdf.out": {
+    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0339771&type=printable",
+    "sha256": "c9f86d8026a2f4b3519e6a28b07687716b70e09c29e01b6ddc5817f7d77648b2",
+    "bytes": 471583
+  },
+  "tbpdf.out": {
+    "url": "https://journals.plos.org/mentalhealth/article/file?id=10.1371/journal.pmen.0000636&type=printable",
+    "sha256": "9d19f221d96f785f1043ad3ac36a76e0dc1ab4c61dcbca7ddcd81e25e48a31a3",
+    "bytes": 642335
+  },
+  "audit.html": {
+    "url": "https://audit.science/",
+    "sha256": "639770188e7ae7837b59d226e887b29b61a31b894c172a95192c0b9fea86064c",
+    "bytes": 89831
+  },
+  "dentreg.out": {
+    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=PACTR202310877678533",
+    "sha256": "39674b05d39be24b8c878529f6ecc2dd51e09834806932170d158b09c0ce3abf",
+    "bytes": 63586
+  },
+  "mobilereg.out": {
+    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=PACTR202405808298188",
+    "sha256": "731f17bac638a8f94bf6f3b3fe44c3cd80108e3144a99839f7ebb809ba7c8899",
+    "bytes": 63078
+  },
+  "bfreg.out": {
+    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=PACTR202509662932971",
+    "sha256": "eeddea137d74ff761dbe1887c77e221ed3d9434d93af3f635547a508f2a36b5b",
+    "bytes": 63165
+  },
+  "tbreg.out": {
+    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=PACTR202501828312848",
+    "sha256": "4fbf80bc9d27a306f4a6245c488ecd41e1cf1de65e8aaccc5c6dbf61c7f53420",
+    "bytes": 60646
+  },
+  "12810845.xml": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810845/fullTextXML",
+    "sha256": "95c394ee217c65ab14851609625c7994caa5b871637d4e1f031b53ecead11143",
+    "bytes": 85435
+  },
+  "13592570.xml": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13592570/fullTextXML",
+    "sha256": "d7e9c8cf094c6e3afba09cc4babc351a2fbd9d8c7304c1efd557700b61508cd4",
+    "bytes": 113348
+  },
+  "12774343.xml": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12774343/fullTextXML",
+    "sha256": "62e729757179153a98714518402b62fed06ff9aab1350f14e524c185c40d7915",
+    "bytes": 143919
+  },
+  "13385170.xml": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13385170/fullTextXML",
+    "sha256": "8d6b02c0a412bb7ba95a883aa95d77feae42d38e97ee1e63d844153d0b0637ab",
+    "bytes": 162574
+  },
+  "13445884.xml": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13445884/fullTextXML",
+    "sha256": "2fa64f699cc3d52757d306376363ef82e1a7ee0e8417eee18d40581a6310078c",
+    "bytes": 79486
+  },
+  "13641716.xml": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13641716/fullTextXML",
+    "sha256": "5eed8fdde5301bba5dc039c612c4a38797d7d9bf761dcc1b2cf69df9387312c3",
+    "bytes": 219244
+  },
+  "13592818.xml": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13592818/fullTextXML",
+    "sha256": "90bb1a0a643c1758373c4a897d92d5a1487ba1ac9bf43d8da2fba6ed17942cab",
+    "bytes": 40562
+  }
+}

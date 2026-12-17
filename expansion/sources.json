@@ -1,0 +1,226 @@
+{
+  "students.pdf": {
+    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0347554&type=printable",
+    "sha256": "ea2fe2be97b61d1b66fed5bcc9389352c5ffe67d351797ccd6672a806959b2f4",
+    "bytes": 341765,
+    "core": true
+  },
+  "students.html": {
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0347554",
+    "sha256": "1e6d954dae3b60109940e283d499f12d1020fdab1e5906083ccb4d5f0792cfe3",
+    "bytes": 165805,
+    "core": false
+  },
+  "figshare.json": {
+    "url": "https://api.figshare.com/v2/articles/31346506",
+    "sha256": "d802adfcdbddf1fddba898d29cc1aa6d1ede86e1438f689508bdfe9794faa9a9",
+    "bytes": 4979,
+    "core": false
+  },
+  "naija.html": {
+    "url": "https://arxiv.org/abs/2611.06504",
+    "sha256": "99a27399e112fca976a28ad8dd4ee2bae433cd2456c5f621c63a01bf726ee8ee",
+    "bytes": 42678,
+    "core": false
+  },
+  "lagos.pdf": {
+    "url": "https://www.medrxiv.org/content/10.64898/2026.06.27.26356731v1.full.pdf",
+    "sha256": "6c02da62607ee22435e936531d881592001cc810177f7a2a5fbf83c99d5b5e30",
+    "bytes": 658286,
+    "core": true
+  },
+  "lagos.html": {
+    "url": "https://www.medrxiv.org/content/10.64898/2026.06.27.26356731v1.full",
+    "sha256": "e5c96546433b508b24bd1a3a10c5f61e5dbe9a68c0b860eb5bae1de4f9eced2f",
+    "bytes": 291926,
+    "core": false
+  },
+  "lagos.json": {
+    "url": "https://api.biorxiv.org/details/medrxiv/10.64898/2026.06.27.26356731",
+    "sha256": "444eb5193c4c4126368d07186528ad2b105a016ac3cf17f292d5da6283d575d5",
+    "bytes": 2811,
+    "core": false
+  },
+  "genetics.json": {
+    "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.04.30.721997",
+    "sha256": "17620b72bb0cb4b5fd9997cbf6e256a6a72c6b8d0015a32b1141d215a1f1116d",
+    "bytes": 9369,
+    "core": false
+  },
+  "g1.pdf": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.04.30.721997v1.full.pdf",
+    "sha256": "a0b91d98d70b2e8e01a2471fca14dc3fb42f1868df2332d8d10dafd8c4d68b78",
+    "bytes": 2251380,
+    "core": false,
+    "history": true
+  },
+  "g2.pdf": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.04.30.721997v2.full.pdf",
+    "sha256": "190db2d61cd236fd494df325f93abb1bb94ee23f64e7a28e1f6116c36b0103d9",
+    "bytes": 2401926,
+    "core": false,
+    "history": true
+  },
+  "genetics.pdf": {
+    "url": "https://journals.plos.org/plospathogens/article/file?id=10.1371/journal.ppat.1014625&type=printable",
+    "sha256": "a50f6f030c080d0b38a03fe905793fc4d5626e8b3e9ace5aab62e594ad672cf4",
+    "bytes": 1828214,
+    "core": true
+  },
+  "genetics.html": {
+    "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014625",
+    "sha256": "cea99ad52ca14a236e4fb9cfcaf5cd2712c4e4efe8d4c6c9838f2771c6d6616d",
+    "bytes": 385900,
+    "core": false
+  },
+  "chem.pdf": {
+    "url": "https://assets-eu.researchsquare.com/files/rs-9815889/v1/ad0f380c-61d2-4458-aca3-cb5e5d1c4073.pdf?c=1780391017",
+    "sha256": "e15e788e2d94cce89af1111f5a658362a92982aa5c8d97bde854032c85076e8e",
+    "bytes": 352170,
+    "core": true
+  },
+  "students.sav": {
+    "url": "https://ndownloader.figshare.com/files/61927672",
+    "sha256": "59b5b895fb9ae88e4f8bd8416447ec6ca3c103dce55f38b1641083f30bd53215",
+    "bytes": 33116,
+    "core": true
+  },
+  "questionnaire": {
+    "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0347554.s001",
+    "sha256": "d0bfe0a9aa1018a186f409843b36c641e5b497dc49eadc87b693f5aa39077633",
+    "bytes": 183822,
+    "core": true
+  },
+  "specimens.xlsx": {
+    "url": "https://journals.plos.org/plospathogens/article/file?type=supplementary&id=10.1371/journal.ppat.1014625.s003",
+    "sha256": "bba093c058f7433fd6b3239f6cec45121454133c30deea854250355041921dd7",
+    "bytes": 50436,
+    "core": true
+  },
+  "stats.ipynb": {
+    "url": "https://raw.githubusercontent.com/nealplatt/sch_hae_its/1aecf7728042e196c4d104e2b7e79c8595523a33/code/its-14-anova.ipynb",
+    "sha256": "d73f719fd42e1c3b9642dd56ac13da681d329ae2bac52ed74752236b6c87c40b",
+    "bytes": 20385,
+    "core": true
+  },
+  "figversions.json": {
+    "url": "https://api.figshare.com/v2/articles/31346506/versions",
+    "sha256": "ec3c1802ab0224eb372273bab124495264dc49a9cdd3d388cc12246ce37089fc",
+    "bytes": 83,
+    "core": false
+  },
+  "students-comments.html": {
+    "url": "https://journals.plos.org/plosone/article/comments?id=10.1371/journal.pone.0347554",
+    "sha256": "661347630fad378b95ae368a0ebc033c8aa7115759bc71c1bfe3c2590158a00d",
+    "bytes": 81426,
+    "core": false
+  },
+  "genetics-comments.html": {
+    "url": "https://journals.plos.org/plospathogens/article/comments?id=10.1371/journal.ppat.1014625",
+    "sha256": "d1a9034988cf68df356cdc3a89c524bc7a9340a48e1fa6bc4d1b799bfdbad326",
+    "bytes": 98997,
+    "core": false
+  },
+  "rs.json": {
+    "url": "https://api.crossref.org/works/10.21203/rs.3.rs-9815889/v1",
+    "sha256": "c91886721a86c276153ec9ec8fb4cb995fe13f0149b59a9e9c71013553981379",
+    "bytes": 13351,
+    "core": false
+  },
+  "chemrx.json": {
+    "url": "https://api.crossref.org/works/10.26434/chemrxiv.15003946/v1",
+    "sha256": "343acd3740f206c0d052113d73f89e262cd5edb76190f158e379111fddb75f18",
+    "bytes": 3755,
+    "core": false
+  },
+  "seer.html": {
+    "url": "https://seer.cancer.gov/stdpopulations/stdpop.19ages.html",
+    "sha256": "af19a4046bb5005c10f18d45e949e87407217bb8f01c804c430856c85b99a659",
+    "bytes": 51894,
+    "core": true
+  },
+  "ndhs.pdf": {
+    "url": "https://dhsprogram.com/pubs/pdf/SR294/SR294.pdf",
+    "sha256": "e4c7d5b505697e3720ec71f8293f3918be0a41cf5fb8207cee9ee15d5b7aa20d",
+    "bytes": 8721027,
+    "core": true
+  },
+  "naijadoi.json": {
+    "url": "https://api.datacite.org/dois/10.48550/arxiv.2611.06504",
+    "sha256": "900c8a70eded8fe206573ece53212a74a60a4680dae6b5e2111cd33f6d1c4df9",
+    "bytes": 11419,
+    "core": false
+  },
+  "naija-github.json": {
+    "url": "https://api.github.com/search/repositories?q=NaijaFacts",
+    "sha256": "08c082fdf7ca87ba911a2aabb0f0cf2d3e482a6feeaac9713e4578c20b2600b2",
+    "bytes": 73,
+    "core": false
+  },
+  "naija-hf.json": {
+    "url": "https://huggingface.co/api/datasets?search=naijafacts",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2,
+    "core": false
+  },
+  "students-cross.json": {
+    "url": "https://api.crossref.org/works/10.1371/journal.pone.0347554",
+    "sha256": "5e7a03702bb73b7bf539372784547f2c6092b1f1735707a503e27c78ec988741",
+    "bytes": 12369,
+    "core": false
+  },
+  "genetics-cross.json": {
+    "url": "https://api.crossref.org/works/10.1371/journal.ppat.1014625",
+    "sha256": "8d54842518ecec5cf3c6e1a0763e60928ef1e33d7d17edad01b8a3993bb82a60",
+    "bytes": 51106,
+    "core": false
+  },
+  "preprint-cross.json": {
+    "url": "https://api.crossref.org/works/10.64898/2026.04.30.721997",
+    "sha256": "34eeb7c2e472b55c9c57ceb62b9ba06de6a0e84cfdf12b11c405a931a48fb6f1",
+    "bytes": 40482,
+    "core": false
+  },
+  "lagos-cross.json": {
+    "url": "https://api.crossref.org/works/10.64898/2026.06.27.26356731",
+    "sha256": "974444c802aae866314838338ca6f85aa2d6eaa28c7085bad062c8a8ebf8b91a",
+    "bytes": 17757,
+    "core": false
+  },
+  "naija1.pdf": {
+    "url": "https://arxiv.org/pdf/2611.06504v1",
+    "sha256": "8cbbfb176eb29555b670da0ab65f3a0c541904300aeb01b5f02d786e57c48cc3",
+    "bytes": 1958039,
+    "core": true
+  },
+  "naija2.pdf": {
+    "url": "https://arxiv.org/pdf/2611.06504v2",
+    "sha256": "da9e042c1ce232e1e74e742619d3a0aa96e4764bbb1564c9e37020d91cced658",
+    "bytes": 1966355,
+    "core": true
+  },
+  "naija3.pdf": {
+    "url": "https://arxiv.org/pdf/2611.06504v3",
+    "sha256": "e514acbdad29997832a0797147a94bdbe5886a232eabebb267829ae7674e8d01",
+    "bytes": 1966494,
+    "core": true
+  },
+  "stress.pdf": {
+    "url": "https://ijsrm.net/index.php/ijsrm/article/download/3893/3683",
+    "sha256": "8a6817a67ebfda82eb8e9051e53f699e031da35ddcbb05477f06b8f423c21e65",
+    "bytes": 653705,
+    "core": true
+  },
+  "water.pdf": {
+    "url": "https://ijsrm.net/index.php/ijsrm/article/download/3936/2638",
+    "sha256": "b0e6b3150f08600c41de1b1cd55d3764e9f111004728f3f623f1062e80029790",
+    "bytes": 784254,
+    "core": true
+  },
+  "ref15.pdf": {
+    "url": "https://pdfs.semanticscholar.org/53da/8bbda21da71a59960619beb5ef658f0d0d19.pdf",
+    "sha256": "02a2ea1bd3f7bacc09a047c77eb5e54be5d56f1dd7b763a2438195e3a51c4c8c",
+    "bytes": 479033,
+    "core": true
+  }
+}

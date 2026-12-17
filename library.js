@@ -1,0 +1,184 @@
+"use strict";
+(() => {
+  const esc=escaped;
+  const clean=s=>s.toLowerCase().normalize("NFKD").replace(/\p{M}/gu,"").replace(/[^\p{L}\p{N}]+/gu," ").trim();
+  const reviewed=studies.flatMap((study,i)=>study.papers.map(p=>({...p,review:reviews[p.review],trial:i}))).concat(briefs);
+  const entries=Object.entries(AUDIT.directory).map(([key,[doi,name,field,category,universities,authors]],i)=>{
+    const p=reviewed[i];
+    return {...p,key,doi,name,field,category,universities,authors,
+      match:clean([p.title,p.journal,name,doi,field,category,...universities,authors].join(" "))};
+  }).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
+  const byKey=k=>entries.find(p=>p.key===k);
+  const query=$("#query"),suggest=$("#suggest"),live=$("#live"),results=$("#matches");
+  const online=location.protocol==="https:"&&location.hostname==="trial-lens.pages.dev";
+  if(!online){
+    $("#privacy").textContent="Search these 11 papers offline. Visit the live site for Valyu checks.";
+    $("#find-paper").textContent="Find";
+  }
+  function find(q){
+    const needle=q.trim().replace(/^(?:https?:\/\/(?:dx\.)?doi\.org\/|doi:\s*)/i,"");
+    if(/^10\.\d+\//i.test(needle))return entries.filter(p=>p.doi.toLowerCase()===needle.toLowerCase());
+    const parts=clean(needle).split(" ").filter(Boolean);
+    return parts.length?entries.filter(p=>parts.every(part=>p.match.includes(part))):[];
+  }
+  function reviewLink(p,label){
+    const text=esc(label)+icon("right");
+    return p.id?'<a class="review-link" href="#'+p.id+'">'+text+'</a>':'<button class="review-link" aria-haspopup="dialog" data-library-trial="'+p.trial+'">'+text+'</button>';
+  }
+  const refsFor=k=>AUDIT.registry.filter(r=>r.id[0]===k);
+  function card(p){
+    const affiliations=p.universities.length>2?p.universities.slice(0,2).join(" · ")+" +"+(p.universities.length-2):p.universities.join(" · ");
+    return '<article class="feed-item"><div class="kicker"><time>'+esc(p.date)+'</time> <span>·</span> '+esc(p.field)+' <span>·</span> '+esc(p.review)+'</div>'+
+      '<h3>'+reviewLink(p,p.name)+'</h3><p>'+esc(affiliations)+'</p><div class="card-actions">'+
+      external("Paper",p.url)+'<button class="cite-action" data-refs="'+p.key+'" aria-haspopup="dialog">'+refsFor(p.key).length+' references</button></div></article>';
+  }
+  let axis="field",selection="",expanded=false,allBars=false;
+  function render(){
+    const groups=new Map();
+    for(const p of entries)for(const g of [].concat(p[axis]))groups.set(g,(groups.get(g)||0)+1);
+    const ordered=[...groups].sort(([a,n],[b,m])=>m-n||a.localeCompare(b));
+    const subset=entries.filter(p=>!selection||[].concat(p[axis]).includes(selection));
+    $("#feed").innerHTML=subset.slice(0,expanded?11:3).map(card).join("");
+    $("#paper-count").textContent=subset.length+(subset.length===1?" paper":" papers");
+    $("#filtered").hidden=!selection;
+    $("#filtered span").textContent=selection;
+    $("#expand-feed").hidden=subset.length<=3;
+    $("#expand-feed").setAttribute("aria-expanded",expanded);
+    $("#expand-feed").textContent=expanded?"Show latest three":"Show all "+subset.length+" papers";
+    const bars=$("#bars"),focused=bars.contains(document.activeElement)?document.activeElement.dataset.group:null;
+    bars.innerHTML=ordered.slice(0,allBars?ordered.length:6).map(([name,n])=>
+      '<button data-group="'+esc(name)+'" aria-pressed="'+(selection===name)+'" aria-label="'+esc(name)+', '+n+(n>1?' papers':' paper')+'"><span>'+esc(name)+'</span><b>'+n+'</b><i><i style="width:'+n/ordered[0][1]*100+'%"></i></i></button>').join("");
+    if(focused)Array.from(bars.children).find(el=>el.dataset.group===focused)?.focus({preventScroll:true});
+    $("#expand-bars").hidden=ordered.length<=6;
+    $("#expand-bars").setAttribute("aria-expanded",allBars);
+    $("#expand-bars").textContent=allBars?"Show fewer":"View all "+ordered.length+" groups";
+    $("#bar-guide").textContent="Select a bar to filter the list. "+(axis==="universities"?"We count each paper once per listed Nigerian university. A paper can appear under several universities.":"We assigned one "+(axis==="field"?"field":"study category")+" per paper. Two papers cover one trial.")+" These counts describe only this collection.";
+    $$(".modes button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.axis===axis));
+  }
+  $(".modes").onclick=e=>{
+    const a=e.target.closest("[data-axis]");
+    if(!a)return;
+    axis=a.dataset.axis;selection="";expanded=allBars=false;render();
+  };
+  $("#bars").onclick=e=>{
+    const b=e.target.closest("button");
+    if(!b)return;
+    selection=b.dataset.group===selection?"":b.dataset.group;expanded=false;render();
+    if(innerWidth<=850)$("#library").scrollIntoView();
+  };
+  $("#filtered button").onclick=()=>{selection="";render();$(".modes [aria-pressed=true]").focus({preventScroll:true})};
+  $("#expand-feed").onclick=()=>{expanded=!expanded;render();if(!expanded)$("#library").scrollIntoView()};
+  $("#expand-bars").onclick=()=>{allBars=!allBars;render();if(!allBars)$(".coverage").scrollIntoView()};
+  render();
+
+  const dialog=$("#citations"), filter=$("#cite-filter"), selector=$("#cite-paper"), group=$("#cite-group");
+  selector.innerHTML='<option value="">All 11 papers</option>'+entries.map(p=>'<option value="'+p.key+'">'+esc(p.name)+'</option>').join("");
+  let limit=10;
+  const noticeLinks=s=>[...s.matchAll(/10\.\d+\/[^\s|]+/g)].map(m=>external(m[0],"https://doi.org/"+m[0])).join(" ");
+  function renderRefs(){
+    const g=group.value,q=clean(filter.value);
+    const rows=AUDIT.registry.filter(r=>(!selector.value||r.id[0]===selector.value)&&
+      (g==="all"||g==="notes"&&r.assessment||g==="notices"&&r.notice||g===r.scope||g===r.doi_check)&&
+      (!q||(/^\d+$/.test(q)?r.id.slice(1)===q:/^[a-z]\d+$/.test(q)?r.id.toLowerCase()===q:clean([r.id,r.printed_reference,r.assessment,r.record_title].join(" ")).includes(q))));
+    $("#cite-count").textContent=rows.length+" "+(rows.length===1?"entry":"entries")+" · "+rows.filter(r=>r.assessment).length+" with individual notes";
+    $("#cite-list").innerHTML=rows.slice(0,limit).map(r=>{
+      const paper=byKey(r.id[0]),id=r.id.slice(1);
+      const link=r.paper_pdf.split("#")[0]+"#page="+r.citation_pages.split(",")[0];
+      return '<article><div class="kicker">'+esc(paper.name)+' · Ref. '+id+'</div><h3>'+esc(r.scope)+'</h3>'+
+        (r.assessment?'<p>'+esc(r.assessment)+'</p>':'')+
+        '<p class="printed">'+esc(r.printed_reference)+'</p>'+
+        (r.doi?'<p class="micro">DOI · '+esc(r.doi_check)+'</p>':'')+
+        (r.notice?'<p class="micro">Notice on cited work · '+noticeLinks(r.notice)+'</p>':'')+
+        '<div class="card-actions">'+(r.citation_pages?external("Cited on p. "+r.citation_pages,link):"")+
+        external("Bibliography",r.paper_pdf)+external(r.doi?"Printed DOI":"Record or lead",r.record_or_lead)+
+        (r.additional_source?external("Additional source",r.additional_source):"")+'</div></article>';
+    }).join("")||'<p>No matches in this view. Try “All entries” or clear the text filter.</p>';
+    $("#more-refs").hidden=rows.length<=limit;
+  }
+  function openRefs(key,onlyNotes=false){
+    filter.value="";selector.value=key;group.value=key&&!onlyNotes?"all":"notes";limit=10;renderRefs();
+    dialog.showModal();dialog.scrollTop=0;
+  }
+  $("#citations .round").onclick=()=>dialog.close();
+  $("#see-refs").onclick=()=>openRefs("");
+  $("#more-refs").onclick=()=>{limit+=20;renderRefs()};
+  for(const el of [filter,selector,group])el.oninput=()=>{limit=10;renderRefs()};
+  document.addEventListener("click",event=>{
+    const t=event.target.closest("[data-library-trial]"),r=event.target.closest("[data-refs]");
+    if(t){showTrial(Number(t.dataset.libraryTrial));showDetail(Number(t.dataset.libraryTrial));}
+    if(r)openRefs(r.dataset.refs,!!r.dataset.notes);
+    if(!event.target.closest("#paper-search")||event.target.closest(".review-link"))suggest.hidden=true;
+  });
+  const doiLink=(d,title=d)=>external(title,"https://doi.org/"+d);
+  function analysis(p,i){
+    const reviewed=entries.find(x=>x.doi.toLowerCase()===p.doi);
+    const reviewedRefs=reviewed?refsFor(reviewed.key).filter(r=>r.assessment):[];
+    const label=key=>'<strong class="auto-label">'+esc(meanings[key].name)+'</strong> ';
+    const checks=p.ratios.map(r=>'<li>'+label(r.matches?"reproduced":"clarify")+r.a+' / '+r.b+' gives '+esc(r.calculated)+'%. Printed '+esc(r.printed)+'%.'+(r.matches?"":" Check weighting and the denominator.")+'</li>');
+    for(const [d,n] of p.duplicates)checks.push('<li>'+label("clarify")+doiLink(d)+' occurs '+n+' times in deposited references. Check for legitimate repeated citations.</li>');
+    for(const n of p.updates)checks.push('<li>'+label("clarify")+'Crossref links a notice ('+esc(n.type)+'). '+doiLink(n.doi,"Read the notice")+' before interpreting this version.</li>');
+    if(p.titleCheck)checks.push('<li>'+label("clarify")+'The DOI record title differs substantially. Check for a translated title or another version. '+esc(p.titleCheck)+'</li>');
+    for(const n of p.notices||[])checks.push('<li>'+label("clarify")+doiLink(n)+' is marked as retracted in OpenAlex. Check the publisher’s notice, its date and whether this citation discusses that notice.</li>');
+    for(const r of p.comparisons.filter(c=>c.check))checks.push('<li>'+label("clarify")+'Compare deposited entry '+r.n+' “'+esc(r.listed)+'” with '+doiLink(r.doi,r.registered)+'. A translation or a metadata error is possible.</li>');
+    const scope=[p.abstract?"abstract":"",p.segments?p.segments+" indexed excerpt"+(p.segments===1?"":"s"):""].filter(Boolean).join(" and ");
+    return '<details class="scan-paper" '+(!i?"open":"")+'><summary><span>'+esc(p.title)+'</span></summary><div>'+
+      '<p class="micro">'+esc([p.date,p.venue,p.source].filter(Boolean).join(" · "))+' · '+(p.preprint?"Preprint record":"Peer review unverified by this check")+'</p>'+
+      '<p>'+esc(p.authors.slice(0,4).join(", "))+(p.authors.length>4?" et al.":"")+'</p><p>'+esc(p.universities.join(" · "))+'</p>'+
+      '<div class="card-actions">'+doiLink(p.doi,"Open paper")+(reviewed?reviewLink(reviewed,"Read reviewed notes"):'')+'</div>'+
+      (reviewedRefs.length?'<div class="linked-note"><div class="kicker">From the reviewed collection</div><p>'+esc(reviewedRefs.find(r=>["S24","D9","T15","M18","H9","P24","L11","B1"].includes(r.id))?.assessment||reviewedRefs[0].assessment)+'</p><button class="quiet" data-refs="'+reviewed.key+'" data-notes="yes">Read '+reviewedRefs.length+' citation notes</button></div>':'')+
+      '<h3>Automated first check</h3>'+
+      '<p>'+(scope?"Checked "+esc(scope)+". ":"No abstract or excerpts available. ")+p.ratios.length+' explicit count and percentage pairs found.</p>'+
+      '<p>'+(p.record?"Crossref returned "+p.refs+" references, including "+p.identifiers+" with DOIs. Found "+p.located+" of "+p.attempted+" distinct DOIs checked in OpenAlex or Crossref. Compared "+p.compared+" entries with enough title words to check. Missing records are inconclusive.":label("unverified")+"Crossref metadata was unavailable.")+'</p>'+
+      (checks.length?'<ul>'+checks.join("")+'</ul>':'')+
+      (!p.ratios.length&&!p.comparisons.length?'<p>'+label("unverified")+'No suitable figures or paired reference titles were available for comparison.</p>':'')+
+      '<p class="micro">Checks cover simple counts and up to 120 deposited reference DOIs. Titles are flagged only if no longer words overlap. Missing metadata and alternative versions can affect results. Full text, source support, raw observations and peer review need separate checks. No overall verdict is assigned.</p>'+
+      (p.comparisons.length?'<details class="sample"><summary>Examples of title comparisons</summary>'+p.comparisons.map(c=>'<p>'+esc(c.listed)+' → '+doiLink(c.doi,c.registered)+'</p>').join("")+'</details>':'')+
+      '</div></details>';
+  }
+  let controller;
+  function stop(){
+    controller?.abort();controller=null;live.hidden=true;results.replaceChildren();
+    $("#find-paper").disabled=false;$("#paper-search").removeAttribute("aria-busy");
+  }
+  query.addEventListener("input",()=>{
+    stop();
+    const local=query.value.trim().length>1?find(query.value):[];
+    suggest.hidden=!local.length;
+    suggest.innerHTML='<div class="kicker">In the reviewed collection</div>'+local.slice(0,3).map(p=>reviewLink(p,p.name)).join("");
+  });
+  query.onkeydown=e=>{if(e.key==="Escape")suggest.hidden=true};
+  $("#reset-search").onclick=()=>{stop();query.value="";suggest.hidden=true;query.focus()};
+  $("#paper-search").onsubmit=async event=>{
+    event.preventDefault();
+    stop();suggest.hidden=true;
+    const q=query.value.trim(),matches=find(q);
+    live.hidden=false;
+    const status=$("#response");
+    results.innerHTML=matches.length?'<div class="reviewed-matches"><h3>Reviewed papers</h3>'+matches.map(card).join("")+'</div>':"";
+    $("#live h2").focus({preventScroll:true});live.scrollIntoView();
+    if(!online||q.length<3){
+      status.textContent=q.length<3?"Enter at least three characters for live search.":matches.length+" matches in this offline collection.";
+      return;
+    }
+    status.textContent="Searching Valyu and checking public records…";
+    $("#find-paper").disabled=true;$("#paper-search").setAttribute("aria-busy","true");
+    const current=controller=new AbortController();
+    const timeout=setTimeout(()=>current.abort(),38000);
+    try{
+      const response=await fetch("/api/search",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query:q}),signal:current.signal});
+      const data=await response.json();
+      if(current!==controller)return;
+      if(!response.ok){status.textContent=data.error||"Live checks unavailable.";return;}
+      const count=data.papers.length;
+      status.textContent=count?(data.papers[0].source==="OpenAlex"?"OpenAlex fallback · ":"Valyu · ")+count+" live "+(count===1?"match":"matches")+" with Nigerian academic affiliations. Preliminary checks only.":"No eligible live matches found. Search coverage is limited to indexed papers with a DOI and an identifiable Nigerian academic affiliation in the displayed dates. Try the DOI or a shorter title.";
+      if(data.unavailable)status.textContent="One of the indexes was unavailable. Live results may be incomplete. Try again with the DOI.";
+      if(data.resolved)status.textContent="Matched one reviewed title or author. Checked DOI "+data.resolved+". "+status.textContent;
+      results.insertAdjacentHTML("beforeend",data.papers.map(analysis).join(""));
+    }catch{
+      if(current===controller)status.textContent="Live checks are temporarily unavailable. You can still search the reviewed collection.";
+    }finally{
+      clearTimeout(timeout);
+      if(current===controller){$("#find-paper").disabled=false;$("#paper-search").removeAttribute("aria-busy")}
+    }
+  };
+})();

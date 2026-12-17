@@ -1,0 +1,209 @@
+{
+  "as_of": "2026-12-17",
+  "records": {
+    "students-cross.json": {
+      "DOI": "10.1371/journal.pone.0347554",
+      "title": [
+        "Gaps in knowledge and use of artemether-lumefantrine among university students in Southwestern Nigeria: A cross-sectional study"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            20
+          ]
+        ]
+      },
+      "relation": {},
+      "updated-by": [],
+      "update-to": []
+    },
+    "genetics-cross.json": {
+      "DOI": "10.1371/journal.ppat.1014625",
+      "title": [
+        "Misleading inference of schistosome epidemiology from ribosomal internal transcribed spacer (ITS) and mitochondrial DNA"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            1
+          ]
+        ]
+      },
+      "relation": {},
+      "updated-by": [
+        {
+          "DOI": "10.1371/journal.ppat.1014625",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                26
+              ]
+            ],
+            "date-time": "2026-10-26T00:00:00Z",
+            "timestamp": 1792972800000
+          }
+        }
+      ],
+      "update-to": [
+        {
+          "DOI": "10.1371/journal.ppat.1014625",
+          "type": "new_version",
+          "label": "New version",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                26
+              ]
+            ],
+            "date-time": "2026-10-26T00:00:00Z",
+            "timestamp": 1792972800000
+          }
+        }
+      ]
+    },
+    "preprint-cross.json": {
+      "DOI": "10.64898/2026.04.30.721997",
+      "title": [
+        "Misleading inference of schistosome epidemiology from ribosomal internal transcribed spacer (ITS) and mitochondrial DNA"
+      ],
+      "type": "posted-content",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            5
+          ]
+        ]
+      },
+      "relation": {
+        "is-preprint-of": [
+          {
+            "id-type": "doi",
+            "id": "10.1371/journal.ppat.1014625",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "updated-by": [],
+      "update-to": []
+    },
+    "lagos-cross.json": {
+      "DOI": "10.64898/2026.06.27.26356731",
+      "title": [
+        "Prevalence of Parkinson’s disease in Lagos, Southwestern Nigeria: a descriptive community-based study from the Transforming Parkinson’s Care in Africa (TraPCAf) project"
+      ],
+      "type": "posted-content",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            30
+          ]
+        ]
+      },
+      "relation": {},
+      "updated-by": [],
+      "update-to": []
+    },
+    "rs.json": {
+      "DOI": "10.21203/rs.3.rs-9815889/v1",
+      "title": [
+        "Occurrence and Physicochemical Characterisation of Analgesic Pharmaceutical Residues in Leachate from a Municipal Solid Waste Dumpsite in Lagos, Nigeria: A Baseline Environmental Screening Study"
+      ],
+      "type": "posted-content",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            27
+          ]
+        ]
+      },
+      "relation": {},
+      "updated-by": [],
+      "update-to": []
+    },
+    "chemrx.json": {
+      "DOI": "10.26434/chemrxiv.15003946/v1",
+      "title": [
+        "Occurrence and Physicochemical Characterisation of Analgesic Pharmaceutical Residues in Leachate from a Municipal Solid Waste Dumpsite in Lagos, Nigeria: A Baseline Environmental Screening Study"
+      ],
+      "type": "posted-content",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            27
+          ]
+        ]
+      },
+      "relation": {},
+      "updated-by": [],
+      "update-to": []
+    },
+    "lagos.json": [
+      {
+        "doi": "10.64898/2026.06.27.26356731",
+        "version": "1",
+        "date": "2026-06-30",
+        "published": "NA"
+      }
+    ],
+    "genetics.json": [
+      {
+        "doi": "10.64898/2026.04.30.721997",
+        "version": "1",
+        "date": "2026-05-05",
+        "published": "10.1371/journal.ppat.1014625"
+      },
+      {
+        "doi": "10.64898/2026.04.30.721997",
+        "version": "2",
+        "date": "2026-08-17",
+        "published": "10.1371/journal.ppat.1014625"
+      }
+    ],
+    "students": {
+      "article_label": "Peer-reviewed",
+      "comments": 0
+    },
+    "genetics": {
+      "article_label": "Peer-reviewed",
+      "comments": 0
+    },
+    "naija": {
+      "versions": [
+        1,
+        2,
+        3
+      ],
+      "arxiv_journal_ref": "Neural Information Processing Systems (NeurIPS 2026) Workshop: Africa in AI",
+      "github_name_search_count": 0,
+      "hugging_face_name_search_count": 0
+    },
+    "figshare_versions": [
+      {
+        "version": 1,
+        "url": "https://api.figshare.com/v2/articles/31346506/versions/1"
+      }
+    ]
+  }
+}

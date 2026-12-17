@@ -1,0 +1,1206 @@
+{
+  "handles": {
+    "M18": {
+      "url": "https://doi.org/api/handles/10.1037/edu0000187",
+      "http": "200",
+      "responseCode": 1
+    },
+    "M45": {
+      "url": "https://doi.org/api/handles/10.7448/ias.17.1.19293",
+      "http": "404",
+      "responseCode": 100
+    },
+    "M47": {
+      "url": "https://doi.org/api/handles/10.1108/jcre-01-2022-0003",
+      "http": "404",
+      "responseCode": 100
+    },
+    "M48": {
+      "url": "https://doi.org/api/handles/10.1016/j.jval.2024.11.009",
+      "http": "200",
+      "responseCode": 1
+    },
+    "M49": {
+      "url": "https://doi.org/api/handles/10.1016/j.jacc.2014.06.1186",
+      "http": "200",
+      "responseCode": 1
+    },
+    "M52": {
+      "url": "https://doi.org/api/handles/10.54483/jbri.2024.vol5.iss1.pp29-40",
+      "http": "404",
+      "responseCode": 100
+    },
+    "M53": {
+      "url": "https://doi.org/api/handles/10.1038/s41598-025-93756-5",
+      "http": "404",
+      "responseCode": 100
+    },
+    "B5": {
+      "url": "https://doi.org/api/handles/10.4103/npmj_166_18",
+      "http": "404",
+      "responseCode": 100
+    },
+    "L3": {
+      "url": "https://doi.org/api/handles/10.1016/s1047-6513(03)00141-6",
+      "http": "404",
+      "responseCode": 100
+    },
+    "L4": {
+      "url": "https://doi.org/api/handles/10.1016/j.scitotenv.2010.07.018",
+      "http": "200",
+      "responseCode": 1
+    },
+    "L5": {
+      "url": "https://doi.org/api/handles/10.4236/oalib.1105211",
+      "http": "404",
+      "responseCode": 100
+    },
+    "L11": {
+      "url": "https://doi.org/api/handles/10.18535/ijsrm/v10i5.ec02",
+      "http": "200",
+      "responseCode": 1
+    },
+    "L12": {
+      "url": "https://doi.org/api/handles/10.9790/2402-1609011727",
+      "http": "404",
+      "responseCode": 100
+    },
+    "H9": {
+      "url": "https://doi.org/api/handles/10.1080/14767058.2017.1359828",
+      "http": "200",
+      "responseCode": 1
+    }
+  },
+  "public_documents": {
+    "T1": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis",
+      "sha256": "6e98ef89bfe5bc4cfdd1eab2f25004035b684d5598f25261a35e2303fd657031",
+      "size": 216319,
+      "status": "fetched"
+    },
+    "T7": {
+      "url": "https://nairametrics.com/2024/11/28/nigeria-has-fewer-than-200-psychiatrists-for-over-200-million-people-apn/",
+      "sha256": "d9d436fef6ec8775883ab8a4656b4e54d863582b1924fde91d3347d533cf13b1",
+      "size": 139970,
+      "status": "fetched"
+    },
+    "T13": {
+      "url": "https://www.who.int/publications/i/item/9789241549790",
+      "sha256": "1793f22962a47ee4a63ef54882f6e937747a8605aac555572edc439e0c38afc9",
+      "size": 201784,
+      "status": "fetched"
+    },
+    "T22": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults",
+      "sha256": "d6f0c90bec927a0cd6cdd586118b7eb2d036b2c89d12b7ccad70f02bed160c93",
+      "size": 212766,
+      "status": "fetched"
+    },
+    "M50": {
+      "url": "https://www.who.int/publications/i/item/9789241514187",
+      "sha256": "75f6907f190c0165c3077aca478970f16cfe154fc4257b300f1827e7a065dc4d",
+      "size": 201578,
+      "status": "fetched"
+    },
+    "M55": {
+      "url": "https://www.ecdc.europa.eu/sites/default/files/documents/One-Health-preparedness-24-May-2018.pdf",
+      "sha256": "7deb0510ac3f5e183032b06d49a0c4f79b7623aafc9383bafdab8da36ed2c598",
+      "size": 1118027,
+      "status": "fetched"
+    },
+    "S1": {
+      "url": "https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2022",
+      "sha256": "ad14a4d8e5105502649b331248d3a169788e1994ef7917c32c46fa8b67450594",
+      "size": 209094,
+      "status": "fetched"
+    },
+    "S2": {
+      "url": "https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2022",
+      "sha256": "ad14a4d8e5105502649b331248d3a169788e1994ef7917c32c46fa8b67450594",
+      "size": 209094,
+      "status": "fetched"
+    },
+    "S5": {
+      "url": "https://www.afro.who.int/publications/guidelines-treatment-malaria-third-edition",
+      "sha256": "67af1536051dea07828ef5dae5e3a6a619ef8f7ca26a092d0046636ad9ff357a",
+      "size": 48726,
+      "status": "fetched"
+    },
+    "S20": {
+      "url": "https://www.malariaconsortium.org/resources/publications/1499/malaria-consortium-strategy-2021-2025",
+      "status": "unavailable"
+    },
+    "S21": {
+      "url": "https://www.who.int/news/item/18-11-2022-tackling-emerging-antimalarial-drug-resistance-in-africa",
+      "sha256": "ede529bfbcdfd575314a098e0fc3823670052b071126099726984d1df9c2b10f",
+      "size": 215587,
+      "status": "fetched"
+    },
+    "P10": {
+      "url": "https://Nationalpopulation.Gov.Ng/Publications",
+      "status": "unavailable"
+    },
+    "P11": {
+      "url": "https://www.citypopulation.de/en/nigeria/admin/lagos/",
+      "sha256": "3a529ece38fd929ab571695711d33d6f2472ed2404ae64012423aa23b7b42dcd",
+      "size": 90,
+      "status": "fetched"
+    },
+    "P19": {
+      "url": "https://fingertips.phe.org.uk/documents/PHE%20Tool%20for%20common%20PH%20Stats%20and%20CIs.xlsx",
+      "sha256": "3c67cc0a2d73d427dbe4ca75f9306de793ddd1f0dd820d94e67c6a3c5d6b68bc",
+      "size": 153911,
+      "status": "fetched"
+    },
+    "P20": {
+      "url": "https://fingertips.phe.org.uk/documents/APHO%20Tech%20Briefing%203%20Common%20PH%20Stats%20and%20CIs.pdf",
+      "sha256": "cd25c8433339d94db5e2f38d1569879f26c18e03c3f84fa97c73c27fc3081719",
+      "size": 584417,
+      "status": "fetched"
+    },
+    "N2": {
+      "url": "https://arxiv.org/abs/2502.17955",
+      "sha256": "8d0980ae80597c785c68948b3d84199cf66f5fc691b16e4cf8ebe009fdcaaefd",
+      "size": 41475,
+      "status": "fetched"
+    },
+    "N3": {
+      "url": "https://huggingface.co/NCAIR1/N-ATLaS",
+      "sha256": "2fbf21ba84f39a5bd283b450ab63ed31bfe0f2fea4522d683106bd0444aa6d7b",
+      "size": 240181,
+      "status": "fetched"
+    },
+    "N6": {
+      "url": "https://arxiv.org/abs/2602.14080",
+      "sha256": "bc511f3f041c92ebe8e6d70cd55bfb70351027c3c5c9b8526defea18af120746",
+      "size": 41531,
+      "status": "fetched"
+    },
+    "N7": {
+      "url": "https://www.ethnologue.com",
+      "status": "unavailable"
+    },
+    "N8": {
+      "url": "https://dhsprogram.com/publications/publication-FR395-DHS-Final-Reports.cfm",
+      "sha256": "f7bdc25ff48562d28a06a11c86d8fa4c8c530cb6f99c72674047a25cec7fd099",
+      "size": 34478,
+      "status": "fetched"
+    },
+    "N9": {
+      "url": "https://arxiv.org/abs/2511.10459",
+      "sha256": "02e45327cd39581a43e84dc3c7308aa9ffe1f64cef4e40f4b8c76be32f2e8535",
+      "size": 42599,
+      "status": "fetched"
+    },
+    "N10": {
+      "url": "https://huggingface.co/Jacaranda/AfroLlama_V1",
+      "sha256": "4bf7f9928d39c54b79490905b3e99fecc80448c0bf77e48bbf540bdf7b6a220b",
+      "size": 182715,
+      "status": "fetched"
+    },
+    "N18": {
+      "url": "https://www.nigerianstat.gov.ng",
+      "sha256": "f62a84baa8e104ed9615a16278958010d415c00e91e03b72795cd1829290ac80",
+      "size": 161491,
+      "status": "fetched"
+    },
+    "N19": {
+      "url": "https://www.cdc.gov/nchs",
+      "sha256": "4f8aee8ba27c0f322a3b1b44cda21f795474f3bcf9b0f5ef2df6d3ace0eb2a30",
+      "size": 55781,
+      "status": "fetched"
+    },
+    "N20": {
+      "url": "https://nationalpopulation.gov.ng",
+      "sha256": "d08d5f695795f81013416deb8377a7352ce463c8f75ce88f8672b5ef2c71bb0a",
+      "size": 56776,
+      "status": "fetched"
+    },
+    "N21": {
+      "url": "https://www.ons.gov.uk",
+      "sha256": "3a04b56b970b311830a3d39332c4fcc3cdd5b196def9e69fc21e608c7e0a3a54",
+      "size": 81186,
+      "status": "fetched"
+    },
+    "N24": {
+      "url": "https://arxiv.org/abs/2303.08774",
+      "sha256": "64462031e914474fd13672e77c7d138423230db6988da0002aa5b7b11894abdb",
+      "size": 87841,
+      "status": "fetched"
+    },
+    "N28": {
+      "url": "https://www.census.gov",
+      "sha256": "cbae626bedb63b468b659e52bd4a7f1a70822186c370378ae659f0e02f90e435",
+      "size": 388520,
+      "status": "fetched"
+    },
+    "N30": {
+      "url": "https://meta.wikimedia.org/wiki/List_of_Wikipedias",
+      "sha256": "2a8ebe60b5eda6c3eb21b9c1e8a3d6ce9428b7841d879de2c8b51aac4ba8828e",
+      "size": 604842,
+      "status": "fetched"
+    },
+    "N31": {
+      "url": "https://washdata.org",
+      "sha256": "890f45ff8f8812d505bfe1b6a2f86bce87bacca83c1b937a8606056a48794fd2",
+      "size": 93144,
+      "status": "fetched"
+    },
+    "D": {
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0339771",
+      "sha256": "2493e144c4843819c193c6a156aef9db69f38951ce92964c1693a03b2942a033",
+      "size": 182163,
+      "status": "fetched"
+    },
+    "T": {
+      "url": "https://journals.plos.org/mentalhealth/article?id=10.1371/journal.pmen.0000636",
+      "sha256": "ee92de3525efe5e9d6ae779a1407c7ce9e0e3be3e46b22f46d9c3b0df81faf1f",
+      "size": 195327,
+      "status": "fetched"
+    },
+    "S": {
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0347554",
+      "sha256": "1e6d954dae3b60109940e283d499f12d1020fdab1e5906083ccb4d5f0792cfe3",
+      "size": 165805,
+      "status": "fetched"
+    },
+    "H": {
+      "url": "https://www.scirp.org/journal/paperinformation?paperid=149490",
+      "sha256": "937ec5d31fe24397e6434d1207aa2f10e5a568d224be0eaf6f1bcefa80efff87",
+      "size": 193041,
+      "status": "fetched"
+    },
+    "P": {
+      "url": "https://www.medrxiv.org/content/10.64898/2026.06.27.26356731v1.full",
+      "sha256": "f6b6c105eb42f24a5cc80f70cc9d9196456254c55ef6130329541a497b65a734",
+      "size": 291926,
+      "status": "fetched"
+    },
+    "L5": {
+      "url": "https://www.scirp.org/pdf/OALibJ_2019103016445047.pdf",
+      "sha256": "0eeebe66f5fe8b885e6c72647482d149b485229bcab371ee2956e9190d6099be",
+      "size": 213751,
+      "status": "fetched"
+    },
+    "L11": {
+      "url": "https://ijsrm.net/index.php/ijsrm/article/download/3936/2638",
+      "sha256": "b0e6b3150f08600c41de1b1cd55d3764e9f111004728f3f623f1062e80029790",
+      "size": 784254,
+      "status": "fetched"
+    },
+    "L12": {
+      "url": "https://www.iosrjournals.org/iosr-jestft/papers/Vol16-Issue9/Ser-1/D1609011727.pdf",
+      "sha256": "7b570d4aeffe7ed1a229fb042b3abd2b6f462ff93916e533bd2366d1f78d066f",
+      "size": 926120,
+      "status": "fetched"
+    },
+    "L15": {
+      "url": "https://academicjournals.org/journal/JECE/article-full-text-pdf/083D7EF57805",
+      "sha256": "02a2ea1bd3f7bacc09a047c77eb5e54be5d56f1dd7b763a2438195e3a51c4c8c",
+      "size": 479033,
+      "status": "fetched"
+    },
+    "L17": {
+      "url": "https://www.who.int/publications/i/item/9789241502085",
+      "sha256": "96b15148f61cc99eb0ec3ccba20244fb9a4d9724dcd069b70d8c9d6a1b3f9b7a",
+      "size": 190971,
+      "status": "fetched"
+    },
+    "H26": {
+      "url": "https://www.dovepress.com/article/download/8828",
+      "sha256": "7dd0a95406545cfb9c0211bf2075ab83972b562349123d8c6c7e3ce7e73f36ec",
+      "size": 286815,
+      "status": "fetched"
+    },
+    "H17a": {
+      "url": "https://pdfs.semanticscholar.org/66e8/8e915f61dbf5e33280c1da8d4d30770c43d4.pdf",
+      "sha256": "0623991026cbebac5df0434484dfe913d1efbefeba19c3d0144c46e69b1e0161",
+      "size": 110635,
+      "status": "fetched"
+    },
+    "D19": {
+      "url": "https://academicjournals.org/journal/AJMR/article-full-text-pdf/C1D129313351.pdf",
+      "sha256": "7187ff327e14319514bf389be5d537bf5c71b1405d596d8724566400d7e99f16",
+      "size": 516461,
+      "status": "fetched"
+    },
+    "N29": {
+      "url": "https://arxiv.org/abs/2411.04368",
+      "sha256": "3044484499a730c360e38f6646be87e02104fdda00e52c1734c35aeed56411e6",
+      "size": 41641,
+      "status": "fetched"
+    },
+    "N3-card": {
+      "url": "https://huggingface.co/NCAIR1/N-ATLaS/raw/main/README.md",
+      "status": "unavailable"
+    },
+    "N10-card": {
+      "url": "https://huggingface.co/Jacaranda/AfroLlama_V1/raw/main/README.md",
+      "status": "unavailable"
+    },
+    "D3-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4963103/fullTextXML",
+      "status": "unavailable"
+    },
+    "D14-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2857832/fullTextXML",
+      "status": "unavailable"
+    },
+    "D15-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4770467/fullTextXML",
+      "status": "unavailable"
+    },
+    "D18-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4472864/fullTextXML",
+      "status": "unavailable"
+    },
+    "D25-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3636841/fullTextXML",
+      "status": "unavailable"
+    },
+    "D27-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4126827/fullTextXML",
+      "status": "unavailable"
+    },
+    "D29-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11653365/fullTextXML",
+      "status": "unavailable"
+    },
+    "D30-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9281217/fullTextXML",
+      "status": "unavailable"
+    },
+    "T2-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4219079/fullTextXML",
+      "status": "unavailable"
+    },
+    "T3-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7561176/fullTextXML",
+      "status": "unavailable"
+    },
+    "T4-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12255643/fullTextXML",
+      "status": "unavailable"
+    },
+    "T8-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10391993/fullTextXML",
+      "status": "unavailable"
+    },
+    "T11-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6837310/fullTextXML",
+      "status": "unavailable"
+    },
+    "T12-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12369666/fullTextXML",
+      "status": "unavailable"
+    },
+    "T14-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1495268/fullTextXML",
+      "status": "unavailable"
+    },
+    "T15-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6050647/fullTextXML",
+      "status": "unavailable"
+    },
+    "T19-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8637130/fullTextXML",
+      "status": "unavailable"
+    },
+    "T21-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9185189/fullTextXML",
+      "status": "unavailable"
+    },
+    "T23-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6476127/fullTextXML",
+      "status": "unavailable"
+    },
+    "T26-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8637130/fullTextXML",
+      "status": "unavailable"
+    },
+    "M1-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4557490/fullTextXML",
+      "status": "unavailable"
+    },
+    "M2-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10888190/fullTextXML",
+      "status": "unavailable"
+    },
+    "M4-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9632849/fullTextXML",
+      "status": "unavailable"
+    },
+    "M5-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8117282/fullTextXML",
+      "status": "unavailable"
+    },
+    "M7-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12085059/fullTextXML",
+      "sha256": "46919931731b13506a5ca1f32211c8343a920401c84966a40c47a4f84afecbb2",
+      "size": 410428,
+      "status": "fetched"
+    },
+    "M8-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11892298/fullTextXML",
+      "status": "unavailable"
+    },
+    "M10-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12164069/fullTextXML",
+      "sha256": "6ff304a48e0e87f6fb5ded7b586eab3e12a2cd4e558c24b4fcdaf3b7713a6a1f",
+      "size": 125211,
+      "status": "fetched"
+    },
+    "M13-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11618011/fullTextXML",
+      "sha256": "4e06e269a68e0b55c7d42b33dfaa9f4d25a959d34ae1f86a6b706626cfb8fd50",
+      "size": 171535,
+      "status": "fetched"
+    },
+    "M14-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9133983/fullTextXML",
+      "sha256": "423facb10839eadb70d1c77e7b69dc3e86de12c825bd0746cb58aa1678a38f74",
+      "size": 217185,
+      "status": "fetched"
+    },
+    "M15-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9638484/fullTextXML",
+      "sha256": "7ed128e6391371ffd5ca30fe5728b9c9647b00dc48862f0ac17b385378be9cab",
+      "size": 122483,
+      "status": "fetched"
+    },
+    "M16-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3145159/fullTextXML",
+      "sha256": "ad76f9054adbc6acf5e31dc7921939c0780be378e56e23d8672ce32ef4a5f2a1",
+      "size": 82378,
+      "status": "fetched"
+    },
+    "M22-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9459775/fullTextXML",
+      "status": "unavailable"
+    },
+    "M24-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12234585/fullTextXML",
+      "sha256": "a03b1476383ed11289dca725aaf6eb28751b16389ed86d7f0637056fc475de51",
+      "size": 84890,
+      "status": "fetched"
+    },
+    "M25-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9289978/fullTextXML",
+      "status": "unavailable"
+    },
+    "M31-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7057176/fullTextXML",
+      "status": "unavailable"
+    },
+    "M32-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12080536/fullTextXML",
+      "status": "unavailable"
+    },
+    "M33-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7310804/fullTextXML",
+      "status": "unavailable"
+    },
+    "M34-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11202552/fullTextXML",
+      "status": "unavailable"
+    },
+    "M35-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10910017/fullTextXML",
+      "status": "unavailable"
+    },
+    "M36-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6727950/fullTextXML",
+      "status": "unavailable"
+    },
+    "M37-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6494626/fullTextXML",
+      "status": "unavailable"
+    },
+    "M38-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8990341/fullTextXML",
+      "sha256": "d382c8cb8492df38d569ee6ee9752900dafe30d6cfb3b06a17853535f6969d18",
+      "size": 146683,
+      "status": "fetched"
+    },
+    "M40-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10625093/fullTextXML",
+      "status": "unavailable"
+    },
+    "M41-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11138032/fullTextXML",
+      "status": "unavailable"
+    },
+    "M42-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8022420/fullTextXML",
+      "status": "unavailable"
+    },
+    "M43-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10003711/fullTextXML",
+      "status": "unavailable"
+    },
+    "M44-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7381017/fullTextXML",
+      "status": "unavailable"
+    },
+    "M46-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11441725/fullTextXML",
+      "status": "unavailable"
+    },
+    "M51-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12178272/fullTextXML",
+      "sha256": "5d7e30290c85cf2b8bd4afc37c4b898230cb99d9091dfbf548ac53b843b04646",
+      "size": 103087,
+      "status": "fetched"
+    },
+    "M54-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8122296/fullTextXML",
+      "sha256": "6817ef9edbae2aa6dd84174170ec3567d9a2c66fa4407973ca8f29dcdba327e8",
+      "size": 309941,
+      "status": "fetched"
+    },
+    "M57-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5690563/fullTextXML",
+      "status": "unavailable"
+    },
+    "M58-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5312531/fullTextXML",
+      "status": "unavailable"
+    },
+    "B4-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8208001/fullTextXML",
+      "status": "unavailable"
+    },
+    "B7-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10318965/fullTextXML",
+      "status": "unavailable"
+    },
+    "B10-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3041648/fullTextXML",
+      "status": "unavailable"
+    },
+    "B11-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6398298/fullTextXML",
+      "status": "unavailable"
+    },
+    "B14-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8010441/fullTextXML",
+      "status": "unavailable"
+    },
+    "B16-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10701761/fullTextXML",
+      "sha256": "856b2284efdb629fd058824b63588e7865981990bec291df19bc34aacad34eff",
+      "size": 76134,
+      "status": "fetched"
+    },
+    "B17-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8243545/fullTextXML",
+      "sha256": "f2d0c139d7f42a78c3902dd3aafa9a441cc1c024ab0d4e195e75a5ed851b6b6e",
+      "size": 59182,
+      "status": "fetched"
+    },
+    "C4-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8243545/fullTextXML",
+      "status": "unavailable"
+    },
+    "C5-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11134562/fullTextXML",
+      "status": "unavailable"
+    },
+    "C15-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3041648/fullTextXML",
+      "status": "unavailable"
+    },
+    "C16-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6398298/fullTextXML",
+      "sha256": "ee55dd584a6c4cd8795a2d4fb37069a1ef83c7a496fa576c6f3b8a2cbdc7b368",
+      "size": 32748,
+      "status": "fetched"
+    },
+    "H1-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6033015/fullTextXML",
+      "status": "unavailable"
+    },
+    "H2-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5884320/fullTextXML",
+      "sha256": "0fdd8feb371d3653f3604f077449fbf94fa29837efe84ced4eae2f6cb366b9f4",
+      "size": 158855,
+      "status": "fetched"
+    },
+    "H5-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7542692/fullTextXML",
+      "sha256": "4505a54d5dcfbc64faddffd8ac0a71e74744a3f30a062bd7c3f262676384efa7",
+      "size": 104064,
+      "status": "fetched"
+    },
+    "H7-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1586344/fullTextXML",
+      "status": "unavailable"
+    },
+    "H8-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3598277/fullTextXML",
+      "status": "unavailable"
+    },
+    "H11-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6823273/fullTextXML",
+      "status": "unavailable"
+    },
+    "H18-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3659907/fullTextXML",
+      "sha256": "7e284a8d70f6d0851fbfa674bfbb26aae91acdff5209e4a5b7f1805e57f0fdf1",
+      "size": 136123,
+      "status": "fetched"
+    },
+    "H25-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6839002/fullTextXML",
+      "status": "unavailable"
+    },
+    "H26-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4818892/fullTextXML",
+      "status": "unavailable"
+    },
+    "S4-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2493087/fullTextXML",
+      "status": "unavailable"
+    },
+    "S7-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10202849/fullTextXML",
+      "status": "unavailable"
+    },
+    "S8-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2988812/fullTextXML",
+      "status": "unavailable"
+    },
+    "S9-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3735414/fullTextXML",
+      "status": "unavailable"
+    },
+    "S10-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4349050/fullTextXML",
+      "status": "unavailable"
+    },
+    "S11-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4376338/fullTextXML",
+      "status": "unavailable"
+    },
+    "S12-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4768623/fullTextXML",
+      "status": "unavailable"
+    },
+    "S14-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5575457/fullTextXML",
+      "status": "unavailable"
+    },
+    "S15-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10669252/fullTextXML",
+      "status": "unavailable"
+    },
+    "S16-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6076912/fullTextXML",
+      "status": "unavailable"
+    },
+    "S18-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8905868/fullTextXML",
+      "status": "unavailable"
+    },
+    "S22-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7457820/fullTextXML",
+      "status": "unavailable"
+    },
+    "S23-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8194216/fullTextXML",
+      "status": "unavailable"
+    },
+    "S25-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4342176/fullTextXML",
+      "status": "unavailable"
+    },
+    "S26-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6532733/fullTextXML",
+      "status": "unavailable"
+    },
+    "P1-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5885159/fullTextXML",
+      "status": "unavailable"
+    },
+    "P3-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10949203/fullTextXML",
+      "status": "unavailable"
+    },
+    "P7-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10585779/fullTextXML",
+      "status": "unavailable"
+    },
+    "P14-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1014720/fullTextXML",
+      "status": "unavailable"
+    },
+    "P23-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3253331/fullTextXML",
+      "status": "unavailable"
+    },
+    "P25-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8245325/fullTextXML",
+      "status": "unavailable"
+    },
+    "P26-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7612920/fullTextXML",
+      "status": "unavailable"
+    },
+    "P27-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10883402/fullTextXML",
+      "status": "unavailable"
+    },
+    "P28-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9918014/fullTextXML",
+      "status": "unavailable"
+    },
+    "P29-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11654716/fullTextXML",
+      "status": "unavailable"
+    },
+    "P30-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1736543/fullTextXML",
+      "status": "unavailable"
+    },
+    "P33-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11145112/fullTextXML",
+      "status": "unavailable"
+    },
+    "P35-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8442509/fullTextXML",
+      "status": "unavailable"
+    },
+    "P38-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9671491/fullTextXML",
+      "status": "unavailable"
+    },
+    "G84-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10440173/fullTextXML",
+      "status": "unavailable"
+    },
+    "G85-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9427098/fullTextXML",
+      "status": "unavailable"
+    },
+    "G86-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3710859/fullTextXML",
+      "status": "unavailable"
+    },
+    "G88-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8428123/fullTextXML",
+      "status": "unavailable"
+    },
+    "G89-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6193844/fullTextXML",
+      "status": "unavailable"
+    },
+    "G90-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6349046/fullTextXML",
+      "status": "unavailable"
+    },
+    "G91-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4103590/fullTextXML",
+      "status": "unavailable"
+    },
+    "G92-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8846543/fullTextXML",
+      "status": "unavailable"
+    },
+    "G94-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7320602/fullTextXML",
+      "status": "unavailable"
+    },
+    "G95-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2723002/fullTextXML",
+      "status": "unavailable"
+    },
+    "G96-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2928508/fullTextXML",
+      "status": "unavailable"
+    },
+    "G97-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3137218/fullTextXML",
+      "status": "unavailable"
+    },
+    "G98-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5734385/fullTextXML",
+      "status": "unavailable"
+    },
+    "G99-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7488116/fullTextXML",
+      "status": "unavailable"
+    },
+    "G100-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9753292/fullTextXML",
+      "status": "unavailable"
+    },
+    "G101-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2712344/fullTextXML",
+      "status": "unavailable"
+    },
+    "G102-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6821337/fullTextXML",
+      "status": "unavailable"
+    },
+    "G103-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2887050/fullTextXML",
+      "status": "unavailable"
+    },
+    "G106-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7071639/fullTextXML",
+      "status": "unavailable"
+    },
+    "G107-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1950838/fullTextXML",
+      "status": "unavailable"
+    },
+    "G108-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2752134/fullTextXML",
+      "status": "unavailable"
+    },
+    "G110-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7918261/fullTextXML",
+      "status": "unavailable"
+    },
+    "G111-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8803156/fullTextXML",
+      "status": "unavailable"
+    },
+    "G112-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6195592/fullTextXML",
+      "status": "unavailable"
+    },
+    "G113-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3303130/fullTextXML",
+      "status": "unavailable"
+    },
+    "G115-oa": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9321907/fullTextXML",
+      "status": "unavailable"
+    },
+    "N1": {
+      "url": "https://aclanthology.org/2025.naacl-long.139/",
+      "sha256": "5a3ebd2cb96ca985de49ac68898313566af4248eafaaab2b9b5f92d81063b212",
+      "size": 62097,
+      "status": "fetched"
+    },
+    "N4": {
+      "url": "https://aclanthology.org/2024.acl-long.44/",
+      "sha256": "edfa1f39e79ffd3dd2834e9100bd6d4cbfd2efb2721133c4b59cd846df4bf6e7",
+      "size": 48397,
+      "status": "fetched"
+    },
+    "N11": {
+      "url": "https://aclanthology.org/2020.emnlp-main.479/",
+      "sha256": "9e1666caa7ef182bd6515e0b1c77433ab17ee7e067b9f65bc66eb31477be6e64",
+      "size": 45163,
+      "status": "fetched"
+    },
+    "N12": {
+      "url": "https://aclanthology.org/2020.acl-main.560/",
+      "sha256": "ca6ac23e3170c897f8799074b9794fbd1ccb734dbe1c6f3be944a784b7d6f17f",
+      "size": 43254,
+      "status": "fetched"
+    },
+    "N13": {
+      "url": "https://aclanthology.org/2021.eacl-main.284/",
+      "sha256": "7959845c68cb537752cc0fd10d1b179a63dcfb0a8939f0816ce9b9ae42709ca7",
+      "size": 42937,
+      "status": "fetched"
+    },
+    "N15": {
+      "url": "https://aclanthology.org/2023.acl-long.546/",
+      "sha256": "606c98acaaa46c8f63ca8fce3a7edd7604b7f7498824f32abb5c64ae7e7640fd",
+      "size": 45108,
+      "status": "fetched"
+    },
+    "N22": {
+      "url": "https://aclanthology.org/2023.findings-emnlp.997/",
+      "sha256": "424664305a86b06ee036e753c5924782c570a34bc60c2a7f5b0cebf427eb94d1",
+      "size": 75743,
+      "status": "fetched"
+    },
+    "N23": {
+      "url": "https://aclanthology.org/2025.findings-acl.976/",
+      "sha256": "63c383ceaf2c88b48bea772c64d6c1c8a3223df556f09e8f9b21a2131e8c7430",
+      "size": 46811,
+      "status": "fetched"
+    },
+    "N25": {
+      "url": "https://aclanthology.org/2023.emnlp-main.658/",
+      "sha256": "ed92d5e53fe15b15a929cf6eb755b254502445cde9068d99f81dd7aca77b1b4d",
+      "size": 44667,
+      "status": "fetched"
+    },
+    "N26": {
+      "url": "https://aclanthology.org/2024.naacl-long.18/",
+      "sha256": "a38c683f4551a7aee7a32d8e871ed53a402667113e29ad2f01d88d06e17fbb5b",
+      "size": 44777,
+      "status": "fetched"
+    },
+    "N27": {
+      "url": "https://aclanthology.org/2026.acl-long.1869/",
+      "sha256": "914cad757dbcf675169fb677b9ddeb5a9200cd5e4f793f294df50cffb03094c0",
+      "size": 56438,
+      "status": "fetched"
+    },
+    "N32": {
+      "url": "https://aclanthology.org/2022.emnlp-main.132/",
+      "sha256": "a09add0164732d3c332299e3211f239c157c9e61246e15c6d06455ff624835ae",
+      "size": 45501,
+      "status": "fetched"
+    },
+    "S24": {
+      "url": "https://oarjbp.com/sites/default/files/OARJBP-2022-0045.pdf",
+      "sha256": "52f0150dbdc63792c8e8872895ef5e877c595c35f4ace54b9deb6be7ac69cf37",
+      "size": 1265488,
+      "status": "fetched"
+    },
+    "P23": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3253331/",
+      "sha256": "54d3e8af63359a8dfa46217900183db5d6472fddf39dc1a2cc7d238effa17cec",
+      "size": 223886,
+      "status": "fetched"
+    },
+    "P17": {
+      "url": "https://cdn.who.int/media/docs/default-source/gho-documents/global-health-estimates/gpe_discussion_paper_series_paper31_2001_age_standardization_rates.pdf",
+      "sha256": "9eccbc24e4771e2b161233ca3a190f0fb3400437eaa0b19b98371de037b2caa7",
+      "size": 78029,
+      "status": "fetched"
+    },
+    "D10": {
+      "url": "https://global-ie.com/wp-content/uploads/2022/02/comparativo-brix-vs-fresas-inteligentes.pdf",
+      "sha256": "88a35f8ee4e5554419b0809e0f5edf3be625ab4a02b5462e81769948f5393fc6",
+      "size": 924187,
+      "status": "fetched"
+    },
+    "D7": {
+      "url": "https://academicjournals.org/article/article1379416670_Ganesh%20and%20Parikh.pdf",
+      "sha256": "c63292703a2561c11e947c66c7e660717e4892518e7e2741e837b6549d8b8bc1",
+      "size": 2284635,
+      "status": "fetched"
+    },
+    "B2": {
+      "url": "https://www.paho.org/sites/default/files/Early%20initiation%20of%20breastfeeding.pdf",
+      "sha256": "8bbb43b02f884f743531b0a129a0188106c88deceb7cff6dba857e70b9ad1eb4",
+      "size": 574631,
+      "status": "fetched"
+    },
+    "B1": {
+      "url": "https://data.unicef.org/topic/nutrition/breastfeeding/",
+      "status": "unavailable"
+    },
+    "B3": {
+      "url": "https://www.unicef.org/reports/capture-moment",
+      "sha256": "e6d1f24afe33274fa9a1d666194932b9ad94d44c014b2db4edd27876761913b4",
+      "size": 223774,
+      "status": "fetched"
+    },
+    "B9": {
+      "url": "https://repository.unescap.org/items/45943162-acff-445a-b14f-8ddf178c9ae8",
+      "sha256": "82687ed010a94731da78b8282d52cca832efca2d3d77bbff7ca228ae0a64d128",
+      "size": 502035,
+      "status": "fetched"
+    },
+    "H13": {
+      "url": "https://yenagoamedicaljournal.net/wp-content/uploads/2021/02/Yen-Med-J.-Vol.-2-No.-1-Jan-2020...pdf",
+      "status": "unavailable"
+    },
+    "H15": {
+      "url": "https://www.wjahr.com/admin/assets/article_issue/40092022/1664533401.pdf",
+      "sha256": "5016d19b94cd5761406d97812e7bce62da248428c66637b1a9308fe55b341ef9",
+      "size": 588102,
+      "status": "fetched"
+    },
+    "H12": {
+      "url": "https://www.ajol.info/index.php/tjog/article/view/135955",
+      "status": "unavailable"
+    },
+    "C2": {
+      "url": "https://ndjmmr.org/issue/Jul-Sep-2025/135/",
+      "sha256": "3443a00d2384982cfc8df30ba4b4fb77fcbe4e5c82d86deb7aeeb717e61ee607",
+      "size": 21884,
+      "status": "fetched"
+    },
+    "T17": {
+      "url": "https://www.policyvault.africa/wp-content/uploads/policy/NGA104.pdf",
+      "status": "unavailable"
+    },
+    "S20a": {
+      "url": "https://www.malariaconsortium.org/media-library/media-files/20211028015220212025orgstrategyfinal.pdf",
+      "sha256": "2a53c475047a8e428f230a91249ceac4b538a8d20dbce001eb5780a922d3a26a",
+      "size": 10283808,
+      "status": "fetched"
+    },
+    "L13": {
+      "url": "https://integrityresjournals.org/journal/AJCR/article-full-text-pdf/1A261FE52",
+      "status": "unavailable"
+    },
+    "M18": {
+      "url": "https://www.garrisoninstitute.org/wp-content/uploads/2017/02/Jennings-et-al-2017-CARE-NYC-Impact.pdf",
+      "sha256": "30585ce58440d26b3e04318bf6f8de7c6e6cbad9f1a5ad4536d653755dfbbabc",
+      "size": 334490,
+      "status": "fetched"
+    },
+    "M52": {
+      "url": "https://probiologists.com/Uploads/Articles/4_638496245813355475.pdf",
+      "sha256": "69714ba1d244f196b2795ad948fb4b9d3d27d066a4660a2bbc084173967f4040",
+      "size": 651780,
+      "status": "fetched"
+    },
+    "M12": {
+      "url": "https://www.ajol.info/index.php/jjm/article/view/293883",
+      "status": "unavailable"
+    },
+    "D21": {
+      "url": "https://periodicos.sbu.unicamp.br/ojs/index.php/bjos/article/view/8641630",
+      "sha256": "07bae6be6d60e51d67092842f582ec5c316add39b81f4d97e8731bf196f61e8f",
+      "size": 54679,
+      "status": "fetched"
+    },
+    "M": {
+      "url": "https://link.springer.com/article/10.1186/s12982-026-02497-7",
+      "sha256": "10fa00c1f9c2232803526309627fd72a14c13f32792c1513824d4e5cfde406eb",
+      "size": 529995,
+      "status": "fetched"
+    },
+    "C": {
+      "url": "https://link.springer.com/article/10.1186/s12884-026-09376-8",
+      "sha256": "1021b4cf50f9f1740fb207810d1d68e775dbed823568d641083dd5845a31f904",
+      "size": 354582,
+      "status": "fetched"
+    },
+    "G": {
+      "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014625",
+      "sha256": "cea99ad52ca14a236e4fb9cfcaf5cd2712c4e4efe8d4c6c9838f2771c6d6616d",
+      "size": 385900,
+      "status": "fetched"
+    },
+    "P10a": {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/180/download/1354/Annual_Abstract_2023.pdf",
+      "sha256": "e033cb20cc2da29916384855b768347fba578d708fd5d98e1f2ef128ccc253be",
+      "size": 16356851,
+      "status": "fetched"
+    },
+    "D18-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4472864/",
+      "sha256": "d25973e8b95f0f97c21161d85588a0624f9b701751565025362d449afe14e12b",
+      "size": 187568,
+      "status": "fetched"
+    },
+    "D27-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4126827/",
+      "sha256": "9dbfda513600afd1293ffa608549c7dc68537af8ab4d83d595b459f4ec24df43",
+      "size": 21450,
+      "status": "fetched"
+    },
+    "T11-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6837310/",
+      "sha256": "8d498cced3646aed4f7e827651c0e76ad283f9ab715e48f32f665348fac6ba43",
+      "size": 21452,
+      "status": "fetched"
+    },
+    "T19-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8637130/",
+      "sha256": "b70d2433e4b34c7c3973686a3c164dd507d9d8a3b7683f0851abdc1fbf801739",
+      "size": 21452,
+      "status": "fetched"
+    },
+    "T21-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9185189/",
+      "sha256": "b7ca44eeefdd9d41e8bc83ae156414a494dba7cb68f4c3b10b88138095e0311e",
+      "size": 21452,
+      "status": "fetched"
+    },
+    "M22-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9459775/",
+      "sha256": "193b59c10b1acd930f084d0ba2720267aedf0ca646c7dff1a98afecd4aefda0d",
+      "size": 21449,
+      "status": "fetched"
+    },
+    "M36-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6727950/",
+      "sha256": "8268c205c24524689530a3a399edcb39d375e6b8f07128662453e38deaf93383",
+      "size": 21451,
+      "status": "fetched"
+    },
+    "M40-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10625093/",
+      "sha256": "fee484827346b96fbba2879a0fcebeb2d35d7a6d04d81e2a5a06426d9591346d",
+      "size": 276241,
+      "status": "fetched"
+    },
+    "M44-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7381017/",
+      "sha256": "9813f680983d81f8637adfc22d4d0afbe034e7b90be52838d730f19f30fae191",
+      "size": 258947,
+      "status": "fetched"
+    },
+    "M54-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8122296/",
+      "sha256": "ae18a43a56a9cc6e079aa46d75eb018215b70984c0e4ae250100effcde69a5d8",
+      "size": 409104,
+      "status": "fetched"
+    },
+    "B14-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8010441/",
+      "sha256": "ccda746af0a8fe12fe47a44963ece211e96104509c47662763ff5ac7487fbc8b",
+      "size": 215137,
+      "status": "fetched"
+    },
+    "B16-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10701761/",
+      "sha256": "2d4788b971d26fc5e07d29198995cc0abda9c7788b66819a1f625d2cc74a5f59",
+      "size": 177891,
+      "status": "fetched"
+    },
+    "H18-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3659907/",
+      "sha256": "4f6a37c3b599e8c57fe92f45f9fe9b66f7675e3f8636884377b10b5a4e0f4eb4",
+      "size": 244872,
+      "status": "fetched"
+    },
+    "H25-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6839002/",
+      "sha256": "4bdf999ef809438b352ad5934b11b2f6a12ad977c4574583e3d9d98ceecfdb14",
+      "size": 235662,
+      "status": "fetched"
+    },
+    "S16-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6076912/",
+      "sha256": "a5d545b754227b09eeebf94780d49f2cb7dc2611d891ae13f57ab69c6aa5ac9c",
+      "size": 21471,
+      "status": "fetched"
+    },
+    "S22-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7457820/",
+      "sha256": "b1ce5906e40be1ac58b9554d6ae611eb9907d1d7ea09d5afe02b32a8113cb3c1",
+      "size": 21452,
+      "status": "fetched"
+    },
+    "S23-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8194216/",
+      "sha256": "d1419221f37db18f3f86ee0644206170b04a462aef554d451092c2c28799f52c",
+      "size": 21450,
+      "status": "fetched"
+    },
+    "S25-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4342176/",
+      "sha256": "4c1bf4eb03506d7f036b82f27309c68d2b33791d451bfde7143b82c1a0807803",
+      "size": 21452,
+      "status": "fetched"
+    },
+    "S26-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6532733/",
+      "sha256": "7f856bbdbab768937a7c4af8ecd3f711e029c987ae466bd0a50811104444f38b",
+      "size": 21451,
+      "status": "fetched"
+    },
+    "P23-pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3253331/",
+      "sha256": "54d3e8af63359a8dfa46217900183db5d6472fddf39dc1a2cc7d238effa17cec",
+      "size": 223886,
+      "status": "fetched"
+    }
+  }
+}

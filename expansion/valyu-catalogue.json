@@ -1,0 +1,615 @@
+{
+  "checked": "2026-12-17",
+  "method": "Both connected Valyu catalogues returned the same list. Only Research & Academic datasets were searched for example publications. These are discovery probes. Most hits have not been screened for affiliation or eligibility. Records can repeat across queries or servers, metadata dates can differ from first posting, and a hit can be unrelated. No study data or code were read for these probes.",
+  "catalogue": [
+    {
+      "category": "Company Data",
+      "id": "valyu/valyu-balance-sheet-US",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Company Data",
+      "id": "valyu/valyu-cash-flow-US",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Company Data",
+      "id": "valyu/valyu-companies",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Company Data",
+      "id": "valyu/valyu-dividends-US",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Company Data",
+      "id": "valyu/valyu-earnings-US",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Company Data",
+      "id": "valyu/valyu-income-statement-US",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Company Data",
+      "id": "valyu/valyu-insider-transactions-US",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Company Data",
+      "id": "valyu/valyu-people",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Company Data",
+      "id": "valyu/valyu-sec-filings",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Company Data",
+      "id": "valyu/valyu-statistics-US",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Cybersecurity",
+      "id": "valyu/valyu-cisa-kev",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Cybersecurity",
+      "id": "valyu/valyu-epss",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Cybersecurity",
+      "id": "valyu/valyu-mitre-attack",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Cybersecurity",
+      "id": "valyu/valyu-nvd-cve",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Economic Indicators",
+      "id": "valyu/valyu-bls",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Economic Indicators",
+      "id": "valyu/valyu-destatis-labor",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Economic Indicators",
+      "id": "valyu/valyu-fred",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Economic Indicators",
+      "id": "valyu/valyu-imf",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Economic Indicators",
+      "id": "valyu/valyu-usaspending",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Economic Indicators",
+      "id": "valyu/valyu-worldbank-indicators",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Healthcare & Medical",
+      "id": "valyu/valyu-chembl",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Healthcare & Medical",
+      "id": "valyu/valyu-clinical-trials",
+      "coverage": "covered",
+      "role": "trial registry, excluded"
+    },
+    {
+      "category": "Healthcare & Medical",
+      "id": "valyu/valyu-drug-labels",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Healthcare & Medical",
+      "id": "valyu/valyu-openfda-drug-events",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Healthcare & Medical",
+      "id": "valyu/valyu-fda-food-reports",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Healthcare & Medical",
+      "id": "valyu/valyu-nih-reporter",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Healthcare & Medical",
+      "id": "valyu/valyu-open-targets",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Healthcare & Medical",
+      "id": "valyu/valyu-pubchem",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Healthcare & Medical",
+      "id": "valyu/valyu-who-gho",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Legal",
+      "id": "valyu/valyu-mica-eu",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Legal",
+      "id": "valyu/valyu-uk-case-law",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Legal",
+      "id": "valyu/valyu-uk-legislation",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Financial Markets",
+      "id": "valyu/valyu-commodities",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Financial Markets",
+      "id": "valyu/valyu-crypto",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Financial Markets",
+      "id": "valyu/valyu-etfs",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Financial Markets",
+      "id": "valyu/valyu-forex",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Financial Markets",
+      "id": "valyu/valyu-funds",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Financial Markets",
+      "id": "valyu/valyu-market-movers-US",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Financial Markets",
+      "id": "valyu/valyu-stocks",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "News",
+      "id": "ap/news",
+      "coverage": "covered",
+      "role": "news articles"
+    },
+    {
+      "category": "Patents & IP",
+      "id": "valyu/valyu-patents-epo",
+      "coverage": "covered",
+      "role": "patent publications"
+    },
+    {
+      "category": "Patents & IP",
+      "id": "valyu/valyu-patents",
+      "coverage": "covered",
+      "role": "patent publications"
+    },
+    {
+      "category": "Patents & IP",
+      "id": "valyu/valyu-uspto-trademarks",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Politics & Government",
+      "id": "valyu/valyu-uk-parliament",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Prediction Markets",
+      "id": "valyu/valyu-kalshi",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Prediction Markets",
+      "id": "valyu/valyu-polymarket",
+      "coverage": "covered",
+      "role": "other evidence or nonacademic source"
+    },
+    {
+      "category": "Research & Academic",
+      "id": "valyu/valyu-arxiv",
+      "coverage": "covered",
+      "role": "papers or preprints"
+    },
+    {
+      "category": "Research & Academic",
+      "id": "valyu/valyu-chemrxiv",
+      "coverage": "covered",
+      "role": "papers or preprints"
+    },
+    {
+      "category": "Research & Academic",
+      "id": "valyu/valyu-pubmed",
+      "coverage": "covered",
+      "role": "papers or preprints"
+    },
+    {
+      "category": "Research & Academic",
+      "id": "wiley/wiley-finance-books",
+      "coverage": "covered",
+      "role": "books"
+    },
+    {
+      "category": "Research & Academic",
+      "id": "wiley/wiley-finance-papers",
+      "coverage": "covered",
+      "role": "papers or preprints"
+    },
+    {
+      "category": "Research & Academic",
+      "id": "wiley/wiley-hls",
+      "coverage": "unconfirmed",
+      "role": "papers or preprints"
+    },
+    {
+      "category": "Research & Academic",
+      "id": "valyu/valyu-biorxiv",
+      "coverage": "covered",
+      "role": "papers or preprints"
+    },
+    {
+      "category": "Research & Academic",
+      "id": "valyu/valyu-medrxiv",
+      "coverage": "covered",
+      "role": "papers or preprints"
+    }
+  ],
+  "probes": [
+    {
+      "args": {
+        "included_sources": [
+          "valyu/valyu-arxiv"
+        ],
+        "query": "Nigeria Nigerian university machine learning Nigerian languages dataset code",
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17",
+        "max_num_results": 4,
+        "response_length": 900
+      },
+      "status": "returned",
+      "returned_passages": 4,
+      "distinct_records_per_query": [
+        {
+          "title": "Sometin Beta Pass Notin (SBPN): Improving Multilingual ASR for Nigerian Languages via Knowledge Distillation",
+          "url": "https://arxiv.org/abs/2605.17710",
+          "source": "valyu/valyu-arxiv",
+          "indexed_date": "2026-05-18",
+          "doi": "10.48550/arxiv.2605.17710"
+        },
+        {
+          "title": "NaijaFacts: A Framework for Disentangling Language from Knowledge in Facts about Nigeria",
+          "url": "https://arxiv.org/abs/2611.06504",
+          "source": "valyu/valyu-arxiv",
+          "indexed_date": "2026-11-04",
+          "doi": "10.48550/arxiv.2611.06504"
+        }
+      ]
+    },
+    {
+      "args": {
+        "included_sources": [
+          "valyu/valyu-chemrxiv"
+        ],
+        "query": "Nigeria university Nigeria synthesis chemistry adsorption Nigeria",
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17",
+        "max_num_results": 4,
+        "response_length": 900
+      },
+      "status": "returned",
+      "returned_passages": 1,
+      "distinct_records_per_query": [
+        {
+          "title": "Rapid mechanochemical dinitrogen fixation for single-atom skeletal editing",
+          "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15010321/v1",
+          "source": "valyu/valyu-chemrxiv",
+          "indexed_date": "2026-10-12",
+          "doi": "10.26434/chemrxiv.15010321/v1"
+        }
+      ]
+    },
+    {
+      "args": {
+        "included_sources": [
+          "valyu/valyu-pubmed"
+        ],
+        "query": "Nigeria university cross-sectional survey data availability Nigeria",
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17",
+        "max_num_results": 4,
+        "response_length": 900
+      },
+      "status": "returned",
+      "returned_passages": 4,
+      "distinct_records_per_query": [
+        {
+          "title": "Gaps in knowledge and use of artemether-lumefantrine among university students in Southwestern Nigeria: A cross-sectional study",
+          "url": "https://doi.org/10.1371/journal.pone.0347554",
+          "source": "valyu/valyu-pubmed",
+          "indexed_date": "2026-04-20",
+          "doi": "10.1371/journal.pone.0347554"
+        },
+        {
+          "title": "The relationship between adverse childhood experience, resilience, and psychosocial well-being among undergraduates in Osun State, Nigeria",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13188633",
+          "source": "valyu/valyu-pubmed",
+          "indexed_date": "2026-04-14",
+          "doi": "10.1186/s40359-026-04530-5"
+        },
+        {
+          "title": "Knowledge, awareness, and perceptions of meningioma epidemiology among undergraduate medical students in Enugu, Nigeria: a cross-sectional mixed-methods study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13235110",
+          "source": "valyu/valyu-pubmed",
+          "indexed_date": "2026-04-22",
+          "doi": "10.1186/s12909-026-09269-6"
+        },
+        {
+          "title": "How ready are private sector outlets for malaria case management? Results from ACTwatch Lite studies in Benin, Cameroon and Nigeria.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13873928/",
+          "source": "valyu/valyu-pubmed",
+          "indexed_date": "2026-12-15",
+          "doi": "10.12688/gatesopenres.16404.1"
+        }
+      ]
+    },
+    {
+      "args": {
+        "included_sources": [
+          "wiley/wiley-finance-books"
+        ],
+        "query": "Nigeria banking Nigerian finance financial markets",
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17",
+        "max_num_results": 4,
+        "response_length": 900
+      },
+      "status": "no hits for this query",
+      "returned_passages": 0,
+      "distinct_records_per_query": []
+    },
+    {
+      "args": {
+        "included_sources": [
+          "wiley/wiley-finance-papers"
+        ],
+        "query": "Nigeria Nigerian University banking stock market Nigeria",
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17",
+        "max_num_results": 4,
+        "response_length": 900
+      },
+      "status": "no hits for this query",
+      "returned_passages": 0,
+      "distinct_records_per_query": []
+    },
+    {
+      "args": {
+        "included_sources": [
+          "wiley/wiley-hls"
+        ],
+        "query": "Nigeria University of Lagos survey public health Nigeria",
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17",
+        "max_num_results": 4,
+        "response_length": 900
+      },
+      "status": "Search failed: the requested dataset (wiley/wiley-hls) is licensed separately or not a valid dataset id, so switching plans does not unlock it.",
+      "returned_passages": 0,
+      "distinct_records_per_query": []
+    },
+    {
+      "args": {
+        "included_sources": [
+          "valyu/valyu-biorxiv"
+        ],
+        "query": "Nigeria University of Ibadan Nigeria genomics sequencing",
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17",
+        "max_num_results": 4,
+        "response_length": 900
+      },
+      "status": "returned",
+      "returned_passages": 3,
+      "distinct_records_per_query": [
+        {
+          "title": "Misleading inference of schistosome epidemiology from ribosomal internal transcribed spacer (ITS) and mitochondrial DNA",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/PMC13174516",
+          "source": "valyu/valyu-biorxiv",
+          "indexed_date": "2026-05-05",
+          "doi": "10.64898/2026.04.30.721997"
+        },
+        {
+          "title": "Genomic signatures of selection in *Anopheles funestus* reveal shared and population-specific adaptive variation across African populations",
+          "url": "https://doi.org/10.64898/2026.05.07.723524",
+          "source": "valyu/valyu-biorxiv",
+          "indexed_date": "2026-05-12",
+          "doi": "10.64898/2026.05.07.723524"
+        }
+      ]
+    },
+    {
+      "args": {
+        "included_sources": [
+          "valyu/valyu-medrxiv"
+        ],
+        "query": "Nigeria Lagos Nigeria university prevalence community survey",
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17",
+        "max_num_results": 4,
+        "response_length": 900
+      },
+      "status": "returned",
+      "returned_passages": 4,
+      "distinct_records_per_query": [
+        {
+          "title": "Prevalence of Parkinson’s disease in Lagos, Southwestern Nigeria: a descriptive community-based study from the Transforming Parkinson’s Care in Africa (TraPCAf) project",
+          "url": "https://doi.org/10.64898/2026.06.27.26356731",
+          "source": "valyu/valyu-medrxiv",
+          "indexed_date": "2026-06-30",
+          "doi": "10.64898/2026.06.27.26356731"
+        },
+        {
+          "title": "Understanding how spatial interactions of built environment features shape substance-use risk among youth in a rapidly urbanizing Nigerian city",
+          "url": "https://doi.org/10.64898/2026.08.14.26360469",
+          "source": "valyu/valyu-medrxiv",
+          "indexed_date": "2026-08-19",
+          "doi": "10.64898/2026.08.14.26360469"
+        },
+        {
+          "title": "Pre-TAS Evaluation of mass drug administration effectiveness on lymphatic filariasis elimination and study of Immunological response in elephantiasis patients in Osun State, Nigeria",
+          "url": "https://doi.org/10.64898/2026.09.14.26363010",
+          "source": "valyu/valyu-medrxiv",
+          "indexed_date": "2026-09-15",
+          "doi": "10.64898/2026.09.14.26363010"
+        }
+      ]
+    },
+    {
+      "args": {
+        "included_sources": [
+          "valyu/valyu-chemrxiv"
+        ],
+        "query": "Nigeria",
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17",
+        "max_num_results": 6,
+        "response_length": 500
+      },
+      "status": "returned",
+      "returned_passages": 6,
+      "distinct_records_per_query": [
+        {
+          "title": "Evaluation and Health Risk Analysis of Residual Pesticides in Some Cereal Crops in Mangu Market, Plateau State, Nigeria",
+          "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15010312/v1",
+          "source": "valyu/valyu-chemrxiv",
+          "indexed_date": "2026-10-12",
+          "doi": "10.26434/chemrxiv.15010312/v1"
+        },
+        {
+          "title": "Occurrence and Physicochemical Characterisation of Analgesic Pharmaceutical Residues in Leachate from a Municipal Solid Waste Dumpsite in Lagos, Nigeria: A Baseline Environmental Screening Study",
+          "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15003946/v1",
+          "source": "valyu/valyu-chemrxiv",
+          "indexed_date": "2026-05-27",
+          "doi": "10.26434/chemrxiv.15003946/v1"
+        },
+        {
+          "title": "Environmentally-Acquired Microplastics in Edible Tissues of Broiler and Free-Range Local Chickens (Gallus gallus domesticus) in Nigeria: ATR-FTIR and SEM Characterization Comparing Alkaline (KOH) and Fenton Oxidative Digestion Mercy O. Boyi1*Adetutu O. Aliyu2 Saidu Garba2 Abdulafeez O. Akorede",
+          "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15002606/v1",
+          "source": "valyu/valyu-chemrxiv",
+          "indexed_date": "2026-04-30",
+          "doi": "10.26434/chemrxiv.15002606/v1"
+        },
+        {
+          "title": "Low-Cost Nanostructured ZnO and SnO2 Thin-Film Gas Sensors for Indoor Air Quality Monitoring in Nigerian Households: A Review",
+          "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15013546/v1",
+          "source": "valyu/valyu-chemrxiv",
+          "indexed_date": "2026-12-08",
+          "doi": "10.26434/chemrxiv.15013546/v1"
+        }
+      ]
+    },
+    {
+      "args": {
+        "included_sources": [
+          "wiley/wiley-finance-books"
+        ],
+        "query": "Nigeria",
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17",
+        "max_num_results": 6,
+        "response_length": 500
+      },
+      "status": "no hits for this query",
+      "returned_passages": 0,
+      "distinct_records_per_query": []
+    },
+    {
+      "args": {
+        "included_sources": [
+          "wiley/wiley-finance-papers"
+        ],
+        "query": "Nigeria",
+        "start_date": "2025-12-17",
+        "end_date": "2026-12-17",
+        "max_num_results": 6,
+        "response_length": 500
+      },
+      "status": "no hits for this query",
+      "returned_passages": 0,
+      "distinct_records_per_query": []
+    }
+  ]
+}

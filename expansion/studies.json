@@ -1,0 +1,326 @@
+[
+  {
+    "id": "survey",
+    "name": "Student antimalarial survey",
+    "title": "Gaps in knowledge and use of artemether-lumefantrine among university students in Southwestern Nigeria: A cross-sectional study",
+    "journal": "PLOS One",
+    "date": "20 Apr 2026",
+    "university": "Afe Babalola University, Ado-Ekiti",
+    "type": "Cross-sectional survey",
+    "review": "Publisher confirmed",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0347554",
+    "headline": "How was the survey scored?",
+    "summary": "The public file reproduces the knowledge categories for all 392 students. The group means in Table 4 imply a different total score.",
+    "head": [
+      "Score source",
+      "Level of study",
+      "Prior use"
+    ],
+    "rows": [
+      [
+        "Table 4",
+        "<0.001",
+        "0.040"
+      ],
+      [
+        "Public file",
+        "0.362800",
+        "0.119828"
+      ],
+      [
+        "Alternative",
+        "0.001318",
+        "0.039157"
+      ]
+    ],
+    "note": "Two-sided p-values. Both recalculations use pooled independent t tests. The alternative is a reconstruction.",
+    "checks": [
+      {
+        "question": "Knowledge categories",
+        "answer": "Adding the eight scored items gives the same category counts as Table 3. The three groups contain 175, 200 and 17 students.",
+        "label": "reproduced"
+      },
+      {
+        "question": "Study level percentages",
+        "answer": "The 211 and 181 students make up 53.83% and 46.17% of 392. Table 4 prints 70.80% and 29.20%. Table 2 agrees with the counts to one decimal place.",
+        "label": "correct"
+      },
+      {
+        "question": "How many points do the means imply?",
+        "answer": "The two groups have 211 and 181 students. With means of 3.69 and 4.08, their scores must total 1,516–1,518 points after allowing for rounding. The public file totals 1,396.",
+        "label": "clarify"
+      },
+      {
+        "question": "Could another scoring rule fit?",
+        "answer": "Counting a ninth item about tablets and crediting open space instead of cupboard for storage gives 1,518 points. This was the only one of 1,280 rules tested to match 16 of 17 means and all 17 standard deviations. We reconstructed it after reading the table."
+      },
+      {
+        "question": "Why the distinction matters",
+        "answer": "Both comparisons highlighted in the abstract fall above 0.05 with the saved score and below it with the alternative pooled tests. The alternative level result rounds to 0.001 but exceeds the table’s strict bound. For prior use, allowing unequal variances gives 0.0521 even with the alternative. We cannot tell which scoring rule the authors used."
+      }
+    ],
+    "sources": {
+      "Table 3": "https://doi.org/10.1371/journal.pone.0347554.t003",
+      "Table 4": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0347554&type=printable#page=8",
+      "Public data": "https://doi.org/10.6084/m9.figshare.31346506.v1",
+      "Questionnaire": "https://doi.org/10.1371/journal.pone.0347554.s001"
+    },
+    "focus": "clarify",
+    "reviewPrompt": "Could the scoring key specify which eight items counted and which storage answer earned a point? Comparing the analysis instructions with the public file could explain the two totals."
+  },
+  {
+    "id": "leachate",
+    "name": "Lagos dumpsite study",
+    "title": "Occurrence and Physicochemical Characterisation of Analgesic Pharmaceutical Residues in Leachate from a Municipal Solid Waste Dumpsite in Lagos, Nigeria: A Baseline Environmental Screening Study",
+    "journal": "Research Square v1",
+    "date": "27 May 2026",
+    "university": "Lagos State University",
+    "type": "Environmental chemistry",
+    "review": "Preprint",
+    "url": "https://doi.org/10.21203/rs.3.rs-9815889/v1",
+    "headline": "Which units does the water study use?",
+    "summary": "The preprint attributes 0.9 µg/L to an earlier water study. That converts to 900 ng/L. The highest site value in the cited study is 5.035 ng/L.",
+    "head": [
+      "Ibuprofen",
+      "As stated",
+      "In ng/L"
+    ],
+    "rows": [
+      [
+        "Preprint’s citation",
+        "0.9 µg/L",
+        "900"
+      ],
+      [
+        "Source mean",
+        "2.20 ng/L",
+        "2.20"
+      ],
+      [
+        "Source maximum",
+        "5.035 ng/L",
+        "5.035"
+      ]
+    ],
+    "note": "The first row is the preprint’s description of earlier research. It is separate from the preprint’s own measurements.",
+    "checks": [
+      {
+        "question": "Compound means in Table 2",
+        "answer": "All three means agree when we follow the table’s stated rule of counting non-detections as zero. Table 1 uses a different definition of ND.",
+        "label": "reproduced"
+      },
+      {
+        "question": "Reference 11",
+        "answer": "The printed DOI opens a machine-learning paper about stress. The water study with the cited title and authors has a DOI ending in .c1. Its mean is 2.20 ng/L in Table 2 and 2.24 ng/L in the text. A citation or unit mix-up could explain the comparison.",
+        "label": "correct"
+      },
+      {
+        "question": "What happens to the missing reading?",
+        "answer": "Table 1 lists turbidity of 99.9, 97.1 and one undetermined value. The two readings average 98.50 NTU. Counting the third as zero gives the printed 65.67. Neither treatment explains the reported standard deviation of 49.51.",
+        "label": "clarify"
+      },
+      {
+        "question": "Can the figure establish detection?",
+        "answer": "Figure 3 labels a peak as diclofenac while the caption says it was below detection. Instrument software may add labels automatically. The plot alone cannot confirm detection.",
+        "label": "unverified"
+      }
+    ],
+    "sources": {
+      "Page 9": "https://assets-eu.researchsquare.com/files/rs-9815889/v1/ad0f380c-61d2-4458-aca3-cb5e5d1c4073.pdf?c=1780391017#page=9",
+      "Printed DOI": "https://doi.org/10.18535/ijsrm/v10i5.ec02",
+      "Water study": "https://ijsrm.net/index.php/ijsrm/article/download/3936/2638#page=6",
+      "Table 1": "https://assets-eu.researchsquare.com/files/rs-9815889/v1/ad0f380c-61d2-4458-aca3-cb5e5d1c4073.pdf?c=1780391017#page=6",
+      "Figure 3": "https://assets-eu.researchsquare.com/files/rs-9815889/v1/ad0f380c-61d2-4458-aca3-cb5e5d1c4073.pdf?c=1780391017#page=15",
+      "ChemRxiv": "https://doi.org/10.26434/chemrxiv.15003946/v1",
+      "Water study DOI": "https://doi.org/10.18535/ijsrm/v10i5.c1",
+      "Table 2": "https://assets-eu.researchsquare.com/files/rs-9815889/v1/ad0f380c-61d2-4458-aca3-cb5e5d1c4073.pdf?c=1780391017#page=7"
+    },
+    "focus": "clarify",
+    "reviewPrompt": "Could reference 11 link to the water study and page 9 identify the source and unit for the comparison? This would let readers check the comparison separately from the new measurements.",
+    "versionNote": "The checks refer to Research Square v1. We could not confirm that the ChemRxiv PDF is identical or verify peer review."
+  },
+  {
+    "id": "parkinsons",
+    "name": "Parkinson’s in Lagos",
+    "title": "Prevalence of Parkinson’s disease in Lagos, Southwestern Nigeria: a descriptive community-based study from the Transforming Parkinson’s Care in Africa (TraPCAf) project",
+    "journal": "medRxiv v1",
+    "date": "30 Jun 2026",
+    "university": "College of Medicine, University of Lagos",
+    "type": "Population survey",
+    "review": "Preprint",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.06.27.26356731v1",
+    "headline": "Which age standard was used?",
+    "summary": "Both tables reproduce using their own weights. The sex-specific table matches an older age standard than the one described in the methods.",
+    "head": [
+      "Rate per 100,000",
+      "Women",
+      "Men"
+    ],
+    "rows": [
+      [
+        "Crude",
+        "103.97",
+        "361.58"
+      ],
+      [
+        "Table 3 weights",
+        "85.62",
+        "276.52"
+      ],
+      [
+        "Table 2 weights",
+        "96.10",
+        "288.44"
+      ]
+    ],
+    "note": "The final row reuses Table 2’s world weights to illustrate the effect of that choice. It leaves the underlying counts unchanged.",
+    "checks": [
+      {
+        "question": "Counts and combined rates",
+        "answer": "All 14 age bands add up across the two tables. The 70 cases among 31,009 participants give 225.74 per 100,000. The world and European weights in Table 2 reproduce the reported combined rates of 193 and 329.",
+        "label": "reproduced"
+      },
+      {
+        "question": "Why the label matters",
+        "answer": "Table 3 identifies its weights as WHO. Every band from age 25 upwards matches the US National Cancer Institute’s Segi 1960 weights when expressed per 100,000. For ages 30–34, Table 3 uses 6,000 and Table 2 uses 7,607. The difference changes both estimates and leaves their ordering intact. We cannot infer the intended standard.",
+        "label": "clarify"
+      },
+      {
+        "question": "Review status",
+        "answer": "The medRxiv PDF states that this version has not been certified by peer review. Its version record did not link a later journal article when checked."
+      }
+    ],
+    "sources": {
+      "Table 2": "https://www.medrxiv.org/content/10.64898/2026.06.27.26356731v1.full.pdf#page=16",
+      "Table 3": "https://www.medrxiv.org/content/10.64898/2026.06.27.26356731v1.full.pdf#page=17",
+      "Age standards": "https://seer.cancer.gov/stdpopulations/stdpop.19ages.html",
+      "Version record": "https://api.biorxiv.org/details/medrxiv/10.64898/2026.06.27.26356731"
+    },
+    "focus": "clarify",
+    "reviewPrompt": "Could the Table 3 footnote name the exact reference population and explain whether the two tables were intended to use different age weights?"
+  },
+  {
+    "id": "genetics",
+    "name": "Schistosome genetics",
+    "title": "Misleading inference of schistosome epidemiology from ribosomal internal transcribed spacer (ITS) and mitochondrial DNA",
+    "journal": "PLOS Pathogens",
+    "date": "1 Oct 2026",
+    "university": "University of Benin, University of Ilorin and partners",
+    "type": "Genetics",
+    "review": "Publisher confirmed",
+    "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014625",
+    "headline": "How were four samples counted?",
+    "summary": "The paper reports 37 of 132 as 25%. The supplement shows how a different definition gives exactly that percentage.",
+    "head": [
+      "Classification",
+      "Count",
+      "Share"
+    ],
+    "rows": [
+      [
+        "Paper, page 9",
+        "37 of 132",
+        "25%"
+      ],
+      [
+        "Broad group",
+        "37 of 132",
+        "28.03%"
+      ],
+      [
+        "Excluding “Other”",
+        "33 of 132",
+        "25.00%"
+      ]
+    ],
+    "note": "The supplement places four samples marked “Other” within the broader group. Treating those categories as disjoint would count them twice.",
+    "checks": [
+      {
+        "question": "The narrower group in Table 1",
+        "answer": "Adding the two relevant rows gives 14 + 19 = 33. That reproduces the reported 25% of 132 under the narrower definition.",
+        "label": "reproduced"
+      },
+      {
+        "question": "Count and percentage on page 9",
+        "answer": "Page 9 pairs 37 with 25% of 132. The supplement includes four samples marked “Other” in the group of 37. Both preprint versions show the same pairing.",
+        "label": "correct"
+      },
+      {
+        "question": "Coverage range and sample count",
+        "answer": "Page 8 puts a median of 43.7× above the reported maximum of 43×. The supplement has a wider range. It contains 202 data rows, including 169 from this study. The paper describes 203 after filtering. A different measure or an unlisted comparator could explain the differences.",
+        "label": "clarify"
+      },
+      {
+        "question": "What the code shows",
+        "answer": "The linked notebook’s saved output agrees with the full model in Table 2 on R² and the model p-value. We inspected it as text without running it. Crossref records an October update under the same DOI. The current journal PDF still contains the discrepancies."
+      }
+    ],
+    "sources": {
+      "Page 8": "https://journals.plos.org/plospathogens/article/file?id=10.1371/journal.ppat.1014625&type=printable#page=8",
+      "Page 9": "https://journals.plos.org/plospathogens/article/file?id=10.1371/journal.ppat.1014625&type=printable#page=9",
+      "Table 1": "https://journals.plos.org/plospathogens/article/file?id=10.1371/journal.ppat.1014625&type=printable#page=5",
+      "S2 workbook": "https://doi.org/10.1371/journal.ppat.1014625.s003",
+      "Notebook": "https://github.com/nealplatt/sch_hae_its/blob/1aecf7728042e196c4d104e2b7e79c8595523a33/code/its-14-anova.ipynb",
+      "Versions": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.04.30.721997"
+    },
+    "focus": "correct",
+    "reviewPrompt": "Which definition belongs on page 9? If the four “Other” samples are included, 37/132 is 28.03%. If they are excluded from that category, 33/132 is 25%."
+  },
+  {
+    "id": "naijafacts",
+    "name": "NaijaFacts",
+    "title": "NaijaFacts: A Framework for Disentangling Language from Knowledge in Facts about Nigeria",
+    "journal": "arXiv v3 · Africa in AI workshop listed",
+    "date": "13 Nov 2026",
+    "university": "Obafemi Awolowo University",
+    "type": "AI benchmark",
+    "review": "Review unverified",
+    "url": "https://arxiv.org/abs/2611.06504v3",
+    "headline": "How do the 54 country results add up?",
+    "summary": "Each percentage yields one possible count of correct answers. Together they reproduce the benchmark’s reported accuracy.",
+    "head": [
+      "Scope",
+      "Implied correct",
+      "Accuracy"
+    ],
+    "rows": [
+      [
+        "Nigeria",
+        "45 / 125",
+        "36.0%"
+      ],
+      [
+        "54 countries",
+        "2,681 / 6,689",
+        "40.1%"
+      ]
+    ],
+    "note": "These counts follow from the rounded percentages in Table 9. We could not verify item-level model responses or grading.",
+    "checks": [
+      {
+        "question": "Language averages",
+        "answer": "The eight model rows give average accuracy of 20.125% in English and 11.25% in Yorùbá on Nigerian questions. The 8.875 percentage point difference supports the abstract’s nine points. Two survey examples agree with the cited Nigerian demographic report.",
+        "label": "reproduced"
+      },
+      {
+        "question": "Individual responses and grading",
+        "answer": "Appendix H describes the release of model outputs. We could not locate a working link in the paper or records we checked. The files may be available elsewhere.",
+        "label": "unverified"
+      },
+      {
+        "question": "Which version qualifies?",
+        "answer": "The first version lists industry affiliations only. Versions 2 and 3 list Obafemi Awolowo University. The country figures agree across all three versions. The arXiv record names a NeurIPS workshop. We could not confirm the submission’s review status."
+      }
+    ],
+    "sources": {
+      "Table 1": "https://arxiv.org/pdf/2611.06504v3#page=5",
+      "Table 9": "https://arxiv.org/pdf/2611.06504v3#page=16",
+      "Survey source": "https://dhsprogram.com/pubs/pdf/SR294/SR294.pdf#page=3",
+      "Version 1": "https://arxiv.org/pdf/2611.06504v1#page=1",
+      "Version 2": "https://arxiv.org/pdf/2611.06504v2#page=1",
+      "Appendix H": "https://arxiv.org/pdf/2611.06504v3#page=15"
+    },
+    "focus": "reproduced",
+    "reviewPrompt": "Is there a public link to the model responses and grading decisions for this version? It would let reviewers check how each answer contributed to the reported totals."
+  }
+]

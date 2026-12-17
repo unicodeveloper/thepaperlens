@@ -1,0 +1,369 @@
+{
+  "C2": {
+    "args": {
+      "query": "\"Are patients more satisfied\" Oyeneyin short-stay Niger Delta J Med 2025 patient satisfaction Lagos",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://tjog.org/index.php/tjog/article/view/660",
+      "https://www.medrxiv.org/content/10.1101/2023.07.12.23292492",
+      "https://doi.org/10.1177/1178632920934499",
+      "https://www.iosrjournals.org/iosr-jnhs/papers/vol14-issue1/Ser-5/D1401051826.pdf",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC7534107"
+    ]
+  },
+  "D10": {
+    "args": {
+      "query": "Ismail Al Haidar 2019 evaluation efficacy caries removal smart preparation bur Brix 3000 444",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://www.researchgate.net/publication/332112739_Evaluation_of_the_Efficacy_of_Caries_Removal_Using_Papain_Gel_Brix_3000_and_Smart_Preparation_Burin_vivo_Comparative_Study",
+      "https://global-ie.com/wp-content/uploads/2022/02/comparativo-brix-vs-fresas-inteligentes.pdf",
+      "https://pubmed.ncbi.nlm.nih.gov/33384489/",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC10796250",
+      "https://journals.lww.com/jcde/fulltext/2020/23020/comparative_evaluation_of_brix3000,_carie_care,.11.aspx"
+    ]
+  },
+  "D13": {
+    "args": {
+      "query": "enumeration of microorganisms Bassiri 275 microbiology Biol 275 penn laboratory",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://www.sas.upenn.edu/LabManuals/biol275/Table_of_Contents_files/26-AnsToDilutions.pdf",
+      "https://notes.edubirdie.com/docs/university-of-pennsylvania/biol-2701-elements-of-microbiology/108663-enumeration-of-microorganisms",
+      "https://www.sas.upenn.edu/LabManuals/biol275/Table_of_Contents_files/6-BacterialGrowthCurve.pdf",
+      "https://www.sas.upenn.edu/LabManuals/biol275/Table_of_Contents.html",
+      "https://doi.org/10.1101/2024.11.28.625891",
+      "https://www.biorxiv.org/content/10.1101/356261"
+    ]
+  },
+  "D19": {
+    "args": {
+      "query": "Harry Turner Madhusudhan collection elution performance clinical swabs 2013",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://academicjournals.org/journal/AJMR/article-abstract/C1D129313351",
+      "https://academicjournals.org/journal/AJMR/article-xml/C1D129313351",
+      "https://europepmc.org/article/MED/25181250",
+      "https://journals.plos.org/plosone/article",
+      "https://europepmc.org/article/MED/33984398",
+      "https://www.medrxiv.org/content/10.1101/2020.10.21.20206078"
+    ]
+  },
+  "D21": {
+    "args": {
+      "query": "Singh Jaidka mechanical papacarie rural population 193 brazilian journal 2011",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://pubmed.ncbi.nlm.nih.gov/PMC3040205",
+      "https://www.ipsnews.net/2011/03/brazil-women-workers-determined-to-ride-the-wave-of-mechanisation/",
+      "https://pubmed.ncbi.nlm.nih.gov/21208414/"
+    ]
+  },
+  "D31": {
+    "args": {
+      "query": "Pathivada Kalra Clinical evaluation of a papain based gel in children 145 2016",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://www.semanticscholar.org/paper/Clinical-Evaluation-of-a-Papain-Based-Gel-for-the-Pathivada-Krishna/a2fc48499ff07eb4e3ceb4c9deb57367d4019f8a",
+      "https://pubmed.ncbi.nlm.nih.gov/39987050/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6218393/",
+      "https://www.researchgate.net/publication/332112739_Evaluation_of_the_Efficacy_of_Caries_Removal_Using_Papain_Gel_Brix_3000_and_Smart_Preparation_Burin_vivo_Comparative_Study",
+      "https://www.centerwatch.com/clinical-trials/listings/NCT05983900/clinical-evaluation-and-antimicrobial-effect-of-papain-based-chemo-mechanical-caries-removal-agents",
+      "https://www.semanticscholar.org/paper/A-Comparative-in-vitro-Study-of-GK-101-and-GK-101E-Schutzrank-Galaini/f1be43d1c38e2fbcfeefd00c58648356c668fb01"
+    ]
+  },
+  "D7": {
+    "args": {
+      "query": "Ganesh Parikh Chemomechanical caries removal agents Review clinical application primary teeth 2011",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://academicjournals.org/article/article1379416670_Ganesh%20and%20Parikh.pdf",
+      "https://discovery.researcher.life/article/chemomechanical-caries-removal-cmcr-agents-review-and-clinical-application-in-primary-teeth/ab20e6ff18a73441ab68063095991296",
+      "https://www.researchgate.net/publication/265927235_Chemomechanical_caries_removal_CMCR_agents_Review_and_clinical_application_in_primary_teeth",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC10657635",
+      "https://internationalscholarsjournals.org/articles/5949185507042019",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC8412812"
+    ]
+  },
+  "D9": {
+    "args": {
+      "query": "\"King of charcoal\" Neilson inwood dying industry formula caries sample 0339771 Kano Nigeria correction",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://journals.plos.org/plosone/article/file",
+      "https://europepmc.org/article/MED/41544050",
+      "https://doi.org/10.1371/journal.pone.0339771",
+      "https://www.researchsquare.com/article/rs-9057715/latest.pdf",
+      "https://pubmed.ncbi.nlm.nih.gov/43073961",
+      "https://pubmed.ncbi.nlm.nih.gov/41544050"
+    ]
+  },
+  "H12": {
+    "args": {
+      "query": "Akintan Oluwasola 2016 Hyoscine shortening case series 32 36 obstetrics tropical",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://pubmed.ncbi.nlm.nih.gov/PMC7218842",
+      "https://www.researchgate.net/publication/321729113_Effect_of_hyoscine_butyl-bromide_on_the_duration_of_active_phase_of_labor_A_randomized-controlled_trial",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC11215242",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3598277/",
+      "https://www.academia.edu/53272161/Effect_of_Hyoscine_Butyl_Bromide_on_the_Course_of_Labour",
+      "https://journals.lww.com/ijmh/fulltext/2025/04000/efficacy_of_hyoscine_butyl_bromide_in_shortening.4.aspx"
+    ]
+  },
+  "H13": {
+    "args": {
+      "query": "Okoye Omietimi Jeremiah Yenagoa hyoscine duration Yemen study",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://clinicaltrials.gov/study/NCT00409890",
+      "https://clinicaltrials.gov/study/NCT04349722",
+      "https://clinicaltrials.gov/study/NCT02824679",
+      "https://clinicaltrials.gov/study/NCT06056869",
+      "https://pubmed.ncbi.nlm.nih.gov/29241909/",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC11008832"
+    ]
+  },
+  "H15": {
+    "args": {
+      "query": "\"hyoscine\" Aldali Alaa first stage labor 2022 world journal healthcare advance",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://www.wjahr.com/admin/assets/article_issue/40092022/1664533401.pdf",
+      "https://pubmed.ncbi.nlm.nih.gov/28738708/",
+      "https://he02.tci-thaijo.org/index.php/tjog/article/view/265593",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3598277/",
+      "https://www.tandfonline.com/doi/abs/10.2147/TCRM.S16415",
+      "https://jsogp.net/index.php/jsogp/article/view/408"
+    ]
+  },
+  "H17": {
+    "args": {
+      "query": "hyoscine labour Aldahhan Iraq duration maternal tachycardia hyoscine labour Aldali",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://pdfs.semanticscholar.org/66e8/8e915f61dbf5e33280c1da8d4d30770c43d4.pdf",
+      "https://doaj.org/article/8dc33ebb50d3495189eb6bcb34609428",
+      "https://www.researchgate.net/publication/332713908_THE_EVALUATION_OF_THE_EFFECT_OF_BUSCOPAN_HYOSCINE-N-BUTYL_BROMIDE_ON_THE_DURATION_OF_LABOUR",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC11008832",
+      "https://amj.journals.ekb.eg/article_178264.html",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC7218842"
+    ]
+  },
+  "H26": {
+    "args": {
+      "query": "\"Qahtani\" hyoscine butyl bromide Saudi labour primigravidae caesarean delivery rate al qahtani randomized",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://www.dovepress.com/article/download/8828",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3253756/",
+      "https://www.semanticscholar.org/paper/The-effect-of-hyoscine-butylbromide-in-shortening-A-Qahtani-Hajeri/011e5b65fb0eedd43dd9c1ce2c41e0d599950e76",
+      "https://www.tandfonline.com/doi/abs/10.2147/TCRM.S16415",
+      "https://www.dovepress.com/the-effect-of-hyoscine-butylbromide-in-shortening-the-first-stage-of-l-peer-reviewed-fulltext-article-TCRM",
+      "https://www.academia.edu/21996248/Effect_of_intravenous_hyoscine_N_butyl_bromide_on_active_phase_of_labor_progress_a_randomized_double_blind_placebo_controlled_trial"
+    ]
+  },
+  "L1": {
+    "args": {
+      "query": "Adeyi Majolagbe groundwater contamination leachate Solous Lagos Nigeria dumpsite 2014",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://www.researchgate.net/publication/303336383_Hydrochemical_characterisation_and_quality_assessment_of_groundwater_in_the_vicinities_of_a_major_active_dumpsite_in_Lagos_Nigeria_The_use_of_multivariate_analytical_technique_and_water_quality_indice",
+      "https://scirp.org/(S(351jmbntvnsjt1aadkozje))/reference/referencespapers.aspx",
+      "https://ir.unilag.edu.ng/handle/123456789/4143",
+      "https://link.springer.com/article/10.1007/s13201-018-0775-x",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC5852294",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC8178407"
+    ]
+  },
+  "L12": {
+    "args": {
+      "query": "Nnodum Yusuf 2022 Evaluation of pharmaceutical residues wastewater IOSR Lagos",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://ijsrm.net/index.php/ijsrm/article/view/3936",
+      "https://www.ijsrm.net/index.php/ijsrm/article/download/3936/2638",
+      "https://www.researchgate.net/publication/367673183_Ecological_Risk_Assessment_of_Pharmaceutical_Residues_in_Surface_Water",
+      "https://pubmed.ncbi.nlm.nih.gov/32955757/",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC7916394",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC9602914"
+    ]
+  },
+  "L15": {
+    "args": {
+      "query": "Oluwatosin Bakare Hein wastewater impacted surface waters sewage sludge Lagos pharmaceuticals residues",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://academicjournals.org/journal/JECE/article-full-text-pdf/083D7EF57805",
+      "https://www.researchgate.net/publication/301509746_Quantification_of_pharmaceutical_residues_in_wastewater_impacted_surface_waters_and_sewage_sludge_from_Lagos_Nigeria",
+      "https://academicjournals.org/journal/JECE/article-abstract/083D7EF57805",
+      "https://www.academia.edu/26949671/Quantification_of_pharmaceutical_residues_in_wastewater_impacted_surface_waters_and_sewage_sludge_from_Lagos_Nigeria",
+      "https://doi.org/10.1101/2025.11.05.686723",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC13413978"
+    ]
+  },
+  "L17": {
+    "args": {
+      "query": "WHO Pharmaceuticals in drinking water technical report World Health Organization 2012",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://apps.who.int/iris/handle/10665/44630",
+      "https://saicmknowledge.org/library/pharmaceuticals-drinking-water",
+      "https://www.who.int/publications/i/item/9789241502085",
+      "https://iris.who.int/server/api/core/bitstreams/484c2eae-2b81-49f3-9be3-c6e297a52eeb/content",
+      "https://www.science.org/content/article/only-trace-evidence-go-experts-discuss-drugs-water",
+      "https://code-authorities.ul.com/wp-content/uploads/sites/40/2015/02/UL_WP_Final_Pharmaceuticals-and-Personal-Care-Products-in-Drinking-Water_v2_HR1.pdf"
+    ]
+  },
+  "L5": {
+    "args": {
+      "query": "Ejeikwu paracetamol use risk perception undergraduate students University Jos OALib",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://www.scirp.org/pdf/OALibJ_2019103016445047.pdf",
+      "https://www.mendeley.com/catalogue/a9b18de7-ab5a-30a1-af9b-bb3ee6828849/",
+      "https://www.oalib.com/articles/5422296",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC4974922",
+      "https://www.researchgate.net/publication/317386411_A_population-based_study_of_risk_perceptions_of_paracetamol_use_among_Swedes-with_a_special_focus_on_young_adults"
+    ]
+  },
+  "M12": {
+    "args": {
+      "query": "Adeoye mobile health role control non communicable diseases Jos J Med 2024",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://doi.org/10.64898/2026.04.22.26351443",
+      "https://pubmed.ncbi.nlm.nih.gov/40435669/",
+      "https://link.springer.com/article/10.1186/s12982-026-02497-7",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13377181/",
+      "https://iris.who.int/server/api/core/bitstreams/c37cd1ca-f02d-4d75-a940-8474ac57735d/content",
+      "https://www.consensus.app/search/how-can-mobile-health-interventions-improve-non-co/ZpDO2ry4QlORvfQKThh70Q/"
+    ]
+  },
+  "M18": {
+    "args": {
+      "query": "\"Workplace stress and its impact on teaching quality and student outcomes\" Eddy Herman Reinke 2017",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://eric.ed.gov/",
+      "https://doi.org/10.1177/0014402917690729",
+      "https://journals.sagepub.com/doi/10.1177/0014402917690729",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6294446",
+      "https://cehd.missouri.edu/2018/04/more-than-9-in-10-elementary-school-teachers-feel-highly-stressed-mu-study-finds"
+    ]
+  },
+  "M45": {
+    "args": {
+      "query": "Odeny Texting improves testing Yuhas postpartum prevention kenya doi",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://www.ovid.com/jnls/aidsonline/abstract/10.1097/qad.0000000000000409~texting-improves-testing-a-randomized-trial-of-two-way-sms",
+      "https://escholarship.org/content/qt5fj4045j/qt5fj4045j.pdf",
+      "https://pubmed.ncbi.nlm.nih.gov/25313586/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4834137/",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC8609032",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC5789594"
+    ]
+  },
+  "M48": {
+    "args": {
+      "query": "\"Cost savings and improved clinical outcomes\" \"Roberts\" cardiovascular \"Lyson\" 2025 Value Health",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://pubmed.ncbi.nlm.nih.gov/39954854/",
+      "https://www.valueinhealthjournal.com/article/S1098-3015(25)00068-3/fulltext",
+      "https://www.medrxiv.org/content/10.1101/2025.05.28.25328522",
+      "https://www.medrxiv.org/content/10.1101/2025.05.28.25328522v1.full",
+      "https://www.medrxiv.org/content/10.1101/19008185",
+      "https://www.medicaleconomics.com/view/32-less-hospitalizations-11-billion-saved-from-value-based-care"
+    ]
+  },
+  "M52": {
+    "args": {
+      "query": "Addissouky cardiovascular diseases 2024 diagnosis management innovative approaches JBRI 29",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://www.researchgate.net/publication/377178215_Shaping_the_Future_of_Cardiac_Wellness_Exploring_Revolutionary_Approaches_in_Disease_Management_and_Prevention",
+      "https://www.scientificarchives.com/article/shaping-the-future-of-cardiac-wellness-exploring-revolutionary-approaches-in-disease-management-and-prevention",
+      "https://www.researchgate.net/publication/380939976_Recent_developments_in_the_diagnosis_treatment_and_management_of_cardiovascular_diseases_through_artificial_intelligence_and_other_innovative_approaches",
+      "https://www.probiologists.com/article/recent-developments-in-the-diagnosis-treatment-and-management-of-cardiovascular-diseases-through-artificial-intelligence-and-other-innovative-approaches",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC13241952",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC11354672"
+    ]
+  },
+  "M53": {
+    "args": {
+      "query": "Andargeery El-Rafey lifestyle nursing students mHealth 2025 randomized controlled trial",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://www.nature.com/articles/s41598-024-80982-2",
+      "https://www.researchgate.net/publication/390070980_A_randomized_controlled_trial_of_the_effectiveness_of_the_mHealth_program_in_improving_the_lifestyle_of_nursing_students",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC11928617",
+      "https://scholar.google.com/citations",
+      "https://pubmed.ncbi.nlm.nih.gov/PMC9782965"
+    ]
+  },
+  "P24": {
+    "args": {
+      "query": "Pringsheim 41 females 134 men ages 50 59 world prevalence Parkinson systematic review 2014",
+      "max_num_results": 6,
+      "response_length": 550
+    },
+    "leads": [
+      "https://movementdisorders.onlinelibrary.wiley.com/doi/10.1002/mds.25945",
+      "https://www.researchgate.net/publication/263547338_The_Prevalence_of_Parkinson's_Disease_A_Systematic_Review_and_Meta-analysis",
+      "https://www.researchgate.net/publication/267729601_Global_perspectives_The_international_incidence_and_prevalence_of_neurologic_conditions_How_common_are_they",
+      "https://onlinelibrary.wiley.com/doi/10.1111/ene.12592",
+      "https://link.springer.com/article/10.1007/s10072-014-1988-x",
+      "https://www.elsevier.es/es-revista-clinics-22-articulo-clinical-profile-parkinson-s-disease-in-S1807593222008870"
+    ]
+  }
+}

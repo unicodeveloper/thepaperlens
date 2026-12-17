@@ -1,0 +1,32 @@
+# Research downloads, local tooling and hosting metadata
+/work/
+/sites/
+.venv/
+__pycache__/
+.ruff_cache/
+*.py[cod]
+.DS_Store
+node_modules/
+.wrangler/
+.env
+.env.*
+.dev.vars*
+*.log
+*.pem
+*.key
+*.sav
+*.xlsx
+*.docx
+*.pdf
+# Local verification and generated builds
+/publication-check.json
+/search-check.json
+/rechecked.json
+/pdf-checks-latest.json
+/notices-latest.json
+/Trial-Lens.html
+/_worker.js
+/audit-data.js
+/*.zip
+/assets/preview.png
+/assets/microscope.png

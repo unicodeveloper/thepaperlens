@@ -1,0 +1,229 @@
+[
+  {
+    "source": "Kano article",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0339771",
+    "sha256": "2493e144c4843819c193c6a156aef9db69f38951ce92964c1693a03b2942a033",
+    "checks": {
+      "peer-reviewed research article": true,
+      "without displaying negative behaviour": true
+    }
+  },
+  {
+    "source": "TB article",
+    "url": "https://journals.plos.org/mentalhealth/article?id=10.1371/journal.pmen.0000636",
+    "sha256": "ee92de3525efe5e9d6ae779a1407c7ce9e0e3be3e46b22f46d9c3b0df81faf1f",
+    "checks": {
+      "peer-reviewed research article": true,
+      "persons with HIV": true,
+      "Rouf and colleagues": true
+    }
+  },
+  {
+    "source": "TB reference 11",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0224724",
+    "sha256": "91490e4d0d74f239874ed3d53e26033ff0fb3c46eb8eed1ff4daaf2c69488d92",
+    "checks": {
+      "adult primary care patients": true,
+      "GHQ-12": true,
+      "Indonesia": true
+    }
+  },
+  {
+    "source": "Staff article",
+    "url": "https://link.springer.com/article/10.1186/s12982-026-02497-7",
+    "sha256": "da0d6be5fe97d3363b2ed4dc264b336968b986eb2015a5b4716c22925c34d92a",
+    "checks": {
+      "Workplace stress and its impact": true,
+      "10.1037/edu0000187": true,
+      "daily target of 10,000 steps": true,
+      "150 min of moderate": true
+    }
+  },
+  {
+    "source": "Reference 18 DOI",
+    "url": "https://api.crossref.org/works/10.1037/edu0000187",
+    "sha256": "1ad953b89da147c02811435826434ff857ec539e0f7aab8bfa3f7230ed8b4503",
+    "checks": {
+      "Impacts of the CARE for Teachers program": true,
+      "Jennings": true,
+      "1010-1028": true
+    }
+  },
+  {
+    "source": "Reference 18 title page",
+    "url": "https://files.eric.ed.gov/fulltext/ED641497.pdf",
+    "sha256": "30585ce58440d26b3e04318bf6f8de7c6e6cbad9f1a5ad4536d653755dfbbabc",
+    "checks": {
+      "Impacts of the CARE for Teachers program": true,
+      "Patricia A. Jennings": true,
+      "10.1037/edu0000187": true
+    }
+  },
+  {
+    "source": "Discover Public Health",
+    "url": "https://link.springer.com/journal/12982/submission-guidelines",
+    "sha256": "f3cfbc8a33648c2dd78831c46e88f79eaf2f3a53fcdc61f692596bc779c07378",
+    "checks": {
+      "single-anonymous peer review": true
+    }
+  },
+  {
+    "source": "Bayelsa breastfeeding journal",
+    "url": "https://ijhmr.com/about/",
+    "sha256": "d0562e48efa3213c0bb80a7e735abad9f697004f16360e15234583d828637afb",
+    "checks": {
+      "peer reviewed international journal": true
+    }
+  },
+  {
+    "source": "Bayelsa recovery history",
+    "url": "https://link.springer.com/article/10.1186/s12884-026-09376-8/peer-review",
+    "sha256": "7518ed75d03a081fe38a8df0b84a6ecba88f9dd6a367d2627e91ac9d5a2c0d7a",
+    "checks": {
+      "Author comments": true,
+      "20 May 2026": true,
+      "Reviewer Report": true
+    }
+  },
+  {
+    "source": "Hyoscine journal",
+    "url": "https://www.scirp.org/journal/FAQ?JournalID=2435",
+    "sha256": "1404ebacd38d81eb4b493cc974123d06503d3bbf7055b79db801d0a851b41cfb",
+    "checks": {
+      "peer-review process": true,
+      "Journal of Biosciences and Medicines": true
+    }
+  },
+  {
+    "source": "Hyoscine trial",
+    "url": "https://www.scirp.org/pdf/jbm_2153652.pdf",
+    "sha256": "d2c0ba9017633e9550887b480abd193c05f6cd77820bf2666ce449f64e1f9098",
+    "checks": {
+      "equivalence randomized clinical trial": true,
+      "labour in nulliparous women was unaffected": true,
+      "295.1": true,
+      "293.6": true,
+      "fetal heart rate": true
+    }
+  },
+  {
+    "source": "Bayelsa March paper",
+    "url": "https://ijhmr.com/wp-content/uploads/2026/03/2.pdf",
+    "sha256": "d538bad328a0f9aa3c2d858776f4d6d46b9e110d3a58fbdb85d05d9091160452",
+    "checks": {
+      "within the first hour": true,
+      "PACTR202509662932971": true,
+      "<1 day": true,
+      "chewing gums": true
+    }
+  },
+  {
+    "source": "Bayelsa June paper",
+    "url": "https://link.springer.com/article/10.1186/s12884-026-09376-8",
+    "sha256": "74c34d29079d0895b65facb0d53148f6da986771157de0d9c79d5a8c85524a64",
+    "checks": {
+      "PACTR202509662932971": true,
+      "household": true,
+      "chewing gums": true
+    }
+  },
+  {
+    "source": "ReviewerReport_V3_R1",
+    "url": "https://static-content.springer.com/openpeerreview/art%3A10.1186%2Fs12884-026-09376-8/12884_2026_9376_ReviewerReport_V3_R1.pdf",
+    "sha256": "ae1ae4a12f69a6b42f3120675c9bf311a5b6a7fa4ac7a1ec88ddf8815fda42b6",
+    "checks": {
+      "Reviewer": true,
+      "report": true
+    }
+  },
+  {
+    "source": "ReviewerReport_V3_R3",
+    "url": "https://static-content.springer.com/openpeerreview/art%3A10.1186%2Fs12884-026-09376-8/12884_2026_9376_ReviewerReport_V3_R3.pdf",
+    "sha256": "48f28c7c0ce02d76b90f09356b40f4a6dbcb0d448ecc9f5c693096a2f6f77478",
+    "checks": {
+      "Reviewer": true,
+      "report": true
+    }
+  },
+  {
+    "source": "ReviewerReport_V3_R6",
+    "url": "https://static-content.springer.com/openpeerreview/art%3A10.1186%2Fs12884-026-09376-8/12884_2026_9376_ReviewerReport_V3_R6.pdf",
+    "sha256": "93f97e369d61f73e241307dad87d702c557ca703c452d8576c424fb9ea88fe9c",
+    "checks": {
+      "chewing gums": true,
+      "06 Apr 2026": true
+    }
+  },
+  {
+    "source": "ReviewerReport_V3_R5",
+    "url": "https://static-content.springer.com/openpeerreview/art%3A10.1186%2Fs12884-026-09376-8/12884_2026_9376_ReviewerReport_V3_R5.pdf",
+    "sha256": "9fc1e24b50de4209665a6881491565ce3d34017a31c75801ceea9fb8507135a0",
+    "checks": {
+      "Reviewer": true,
+      "report": true
+    }
+  },
+  {
+    "source": "ReviewerReport_V3_R4",
+    "url": "https://static-content.springer.com/openpeerreview/art%3A10.1186%2Fs12884-026-09376-8/12884_2026_9376_ReviewerReport_V3_R4.pdf",
+    "sha256": "b061dbcc0320f8501afab1d70ae950e6e9eaa182bd51d89b291a1bf33affee35",
+    "checks": {
+      "Reviewer": true,
+      "report": true
+    }
+  },
+  {
+    "source": "AuthorComment_V4",
+    "url": "https://static-content.springer.com/openpeerreview/art%3A10.1186%2Fs12884-026-09376-8/12884_2026_9376_AuthorComment_V4.pdf",
+    "sha256": "b5552c27dddb3a7adb44815d0bf43e8b7ca01a5122aa0a3481137eb013adeb19",
+    "checks": {
+      "protocol": true
+    }
+  },
+  {
+    "source": "AuthorComment_V5",
+    "url": "https://static-content.springer.com/openpeerreview/art%3A10.1186%2Fs12884-026-09376-8/12884_2026_9376_AuthorComment_V5.pdf",
+    "sha256": "b5552c27dddb3a7adb44815d0bf43e8b7ca01a5122aa0a3481137eb013adeb19",
+    "checks": {
+      "at least one of the functions": true,
+      "part of the ultra-short stay protocol": true
+    }
+  },
+  {
+    "source": "ReviewerReport_V5_R1",
+    "url": "https://static-content.springer.com/openpeerreview/art%3A10.1186%2Fs12884-026-09376-8/12884_2026_9376_ReviewerReport_V5_R1.pdf",
+    "sha256": "f359590165ed12db667a04c197a835b38812c378de9fc2aab7ab5dce22658dee",
+    "checks": {
+      "clarity of the information": true,
+      "17 May 2026": true
+    }
+  },
+  {
+    "source": "ReviewerReport_V5_R6",
+    "url": "https://static-content.springer.com/openpeerreview/art%3A10.1186%2Fs12884-026-09376-8/12884_2026_9376_ReviewerReport_V5_R6.pdf",
+    "sha256": "33d40aba093f8821008fa4c7fcbdf3aacf2c2ee7c1e661d1b1ce21ac4a1f8c33",
+    "checks": {
+      "recommend rejection": true,
+      "study design and execution": true,
+      "20 May 2026": true
+    }
+  },
+  {
+    "source": "ReviewerReport_V5_R5",
+    "url": "https://static-content.springer.com/openpeerreview/art%3A10.1186%2Fs12884-026-09376-8/12884_2026_9376_ReviewerReport_V5_R5.pdf",
+    "sha256": "f7aab2b5fc9743302ce4aa1c19b6c2883cd0843ae33ce2f4ee381334cf030693",
+    "checks": {
+      "addressed all my comments": true,
+      "23 May 2026": true
+    }
+  },
+  {
+    "source": "ReviewerReport_V5_R4",
+    "url": "https://static-content.springer.com/openpeerreview/art%3A10.1186%2Fs12884-026-09376-8/12884_2026_9376_ReviewerReport_V5_R4.pdf",
+    "sha256": "5b6df5f578cf83e493c563e2512c77b201e82f50816660708885a6d34e7a3747",
+    "checks": {
+      "Reviewer": true,
+      "report": true
+    }
+  }
+]

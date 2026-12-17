@@ -1,0 +1,73 @@
+[
+  {
+    "source": "dentpdf.out",
+    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0339771&type=printable",
+    "sha256": "c9f86d8026a2f4b3519e6a28b07687716b70e09c29e01b6ddc5817f7d77648b2",
+    "pages": [
+      5,
+      7,
+      8
+    ],
+    "anchors": 5,
+    "passed": true
+  },
+  {
+    "source": "tbpdf.out",
+    "url": "https://journals.plos.org/mentalhealth/article/file?id=10.1371/journal.pmen.0000636&type=printable",
+    "sha256": "9d19f221d96f785f1043ad3ac36a76e0dc1ab4c61dcbca7ddcd81e25e48a31a3",
+    "pages": [
+      8,
+      10
+    ],
+    "anchors": 5,
+    "passed": true
+  },
+  {
+    "source": "mobile.pdf",
+    "url": "https://link.springer.com/content/pdf/10.1186/s12982-026-02497-7.pdf",
+    "sha256": "e61808a2c5a1927f33f7491b5fe2711f56a1d759c21bdd07cfbe7ce2575d7f2a",
+    "pages": [
+      1,
+      4,
+      8,
+      10,
+      11
+    ],
+    "anchors": 14,
+    "passed": true
+  },
+  {
+    "source": "bfpub.pdf",
+    "url": "https://ijhmr.com/wp-content/uploads/2026/03/2.pdf",
+    "sha256": "d538bad328a0f9aa3c2d858776f4d6d46b9e110d3a58fbdb85d05d9091160452",
+    "pages": [
+      1,
+      3,
+      5
+    ],
+    "anchors": 5,
+    "passed": true
+  },
+  {
+    "source": "bf2.pdf",
+    "url": "https://link.springer.com/content/pdf/10.1186/s12884-026-09376-8.pdf",
+    "sha256": "817965ec1d44476f91decafb70bc0c5fb6df8a6452b4593a289d0b22d188cf05",
+    "pages": [
+      1,
+      5
+    ],
+    "anchors": 5,
+    "passed": true
+  },
+  {
+    "source": "hyo.pdf",
+    "url": "https://www.scirp.org/pdf/jbm_2153652.pdf",
+    "sha256": "d2c0ba9017633e9550887b480abd193c05f6cd77820bf2666ce449f64e1f9098",
+    "pages": [
+      8,
+      9
+    ],
+    "anchors": 7,
+    "passed": true
+  }
+]

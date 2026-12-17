@@ -1,0 +1,79 @@
+{
+  "checked": "2026-12-17T12:24:29.485550+00:00",
+  "records": [
+    {
+      "doi": "10.1186/s12884-026-09376-8",
+      "url": "https://api.crossref.org/works/10.1186/s12884-026-09376-8",
+      "published": [
+        2026,
+        6,
+        3
+      ],
+      "updates": [],
+      "updates_to": [],
+      "relations": []
+    },
+    {
+      "doi": "10.58806/ijhmr.2026.v5i3n02",
+      "url": "https://api.crossref.org/works/10.58806/ijhmr.2026.v5i3n02",
+      "published": [
+        2026,
+        3,
+        6
+      ],
+      "updates": [],
+      "updates_to": [],
+      "relations": []
+    },
+    {
+      "doi": "10.1371/journal.pone.0339771",
+      "url": "https://api.crossref.org/works/10.1371/journal.pone.0339771",
+      "published": [
+        2026,
+        1,
+        16
+      ],
+      "updates": [],
+      "updates_to": [],
+      "relations": [],
+      "comments_url": "https://journals.plos.org/plosone/article/comments?id=10.1371/journal.pone.0339771",
+      "plos_comments": "Reader Comments (0)"
+    },
+    {
+      "doi": "10.4236/jbm.2026.142020",
+      "url": "https://api.crossref.org/works/10.4236/jbm.2026.142020",
+      "published": [
+        2026
+      ],
+      "updates": [],
+      "updates_to": [],
+      "relations": []
+    },
+    {
+      "doi": "10.1186/s12982-026-02497-7",
+      "url": "https://api.crossref.org/works/10.1186/s12982-026-02497-7",
+      "published": [
+        2026,
+        7,
+        20
+      ],
+      "updates": [],
+      "updates_to": [],
+      "relations": []
+    },
+    {
+      "doi": "10.1371/journal.pmen.0000636",
+      "url": "https://api.crossref.org/works/10.1371/journal.pmen.0000636",
+      "published": [
+        2026,
+        9,
+        21
+      ],
+      "updates": [],
+      "updates_to": [],
+      "relations": [],
+      "comments_url": "https://journals.plos.org/mentalhealth/article/comments?id=10.1371/journal.pmen.0000636",
+      "plos_comments": "Reader Comments (0)"
+    }
+  ]
+}
