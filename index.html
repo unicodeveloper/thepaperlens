@@ -19,11 +19,11 @@
     <meta property="og:image:alt" content="Illustrated microscope and research notes" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="assets/lens.svg" />
-    <link rel="stylesheet" href="styles.css?v=640051ec7973" />
+    <link rel="stylesheet" href="styles.css?v=7d6b2d54d5c3" />
     <script src="audit-data.js?v=b68ddcd9c7bf" defer></script>
-    <script src="app.js?v=371d49bcf35d" defer></script>
-    <script src="library.js?v=38feccc1922b" defer></script>
-    <script src="countries.js?v=eec6e2f1ebb1" defer></script>
+    <script src="app.js?v=b972ecddbf75" defer></script>
+    <script src="library.js?v=932449555da0" defer></script>
+    <script src="countries.js?v=540fa87d0c4d" defer></script>
   </head>
   <body>
     <a class="skip" href="#library">Skip to the library</a>
@@ -62,13 +62,13 @@
           <div class="copy">
             <div class="eyebrow"><span></span>Independent research review</div>
             <h1 id="h1">
-              A closer look at<br /><em class="country-line"><button id="country-trigger" type="button" aria-label="Change country, Nigeria" aria-haspopup="dialog" aria-controls="country-picker" aria-expanded="false"><span id="country-word">Nigerian</span><svg class="swash" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M1 11 Q109 -1 299 6 Q131 3 1 13Z"/></svg><svg class="country-indicator" viewBox="0 0 28 28" aria-hidden="true"><path d="m8 11 6 6 6-6"/></svg></button> research<span>.</span></em>
+              A closer look at<br /><em class="country-line"><button id="country-trigger" type="button" aria-label="Nigerian, change country" aria-haspopup="dialog" aria-controls="country-picker" aria-expanded="false"><span id="country-word">Nigerian</span><svg class="swash" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M1 11 Q109 -1 299 6 Q131 3 1 13Z"/></svg><svg class="country-indicator" viewBox="0 0 28 28" aria-hidden="true"><path d="m8 11 6 6 6-6"/></svg></button> research<span>.</span></em>
             </h1>
             <p id="country-intro">Find a paper with a Nigerian university affiliation. Run a first check or read one of our 11 detailed reviews.</p>
             <form role="search" id="paper-search">
               <label for="query" class="sr">Search by paper title, author or DOI</label>
               <div class="search-box"><i data-icon="search"></i>
-                <input id="query" type="search" placeholder="Paper title, author or DOI" maxlength="300" autocomplete="off" aria-describedby="privacy" required />
+                <input id="query" type="search" placeholder="Title, author or DOI" maxlength="300" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" aria-controls="suggest" aria-describedby="privacy" required />
                 <button id="find-paper" type="submit">Search</button>
               </div>
               <small id="privacy">Use public terms only. Valyu and OpenAlex handle searches. Results aren’t posted.</small>
@@ -122,9 +122,10 @@
         <div class="shelf">
           <div>
             <div class="eyebrow"><span></span><b id="collection-label">Reviewed collection</b></div>
-            <div class="lib-head">
-              <h2 id="library-heading">Latest papers</h2>
-              <span class="paper-count" id="paper-count"></span>
+            <div class="lib-head list-heading">
+              <h2 id="library-heading" tabindex="-1">Latest papers</h2>
+              <span class="paper-count" id="paper-count" role="status"></span>
+              <button id="jump-filters" aria-controls="coverage"><i data-icon="filters"></i>Filters</button>
             </div>
             <div id="filtered" hidden><span></span> <button type="button" class="quiet">Clear filter</button></div>
             <div id="feed"></div>
@@ -491,7 +492,7 @@
       </div>
       <div class="country-search">
         <i data-icon="search"></i>
-        <input type="search" autocomplete="off" spellcheck="false" aria-label="Filter countries" placeholder="Find a country" id="country-filter" aria-controls="country-list"/>
+        <input type="search" autocomplete="off" spellcheck="false" enterkeyhint="go" aria-label="Filter countries" placeholder="Find a country" id="country-filter" aria-controls="country-list"/>
       </div>
       <div id="country-list" role="group" aria-label="Research collections"></div>
       <div class="country-foot"><span id="country-count" role="status"></span><span>By university affiliation</span></div>
@@ -514,7 +515,7 @@
           </select></label>
         </div>
         <label class="sr" for="cite-filter">Find a reference by number, title, author or DOI</label>
-        <input id="cite-filter" type="search" placeholder="Reference, title, author or DOI" />
+        <input id="cite-filter" type="search" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="done" placeholder="Reference, title, author or DOI" />
         <p id="cite-count" role="status"></p><div id="cite-list"></div>
         <button class="quiet" id="more-refs">Show more references</button>
       </div>

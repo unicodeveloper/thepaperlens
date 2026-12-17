@@ -95,7 +95,7 @@
           if (id === "leachate") await $("#leachate summary").click();
         }
         await $("#impact summary").click();
-        if (width <= 810) {
+        if (await $("#menu").isVisible()) {
           await $("#menu").click();
           assert(await $("#nav").isVisible());
           await $('#nav a[href="#research"]').click();

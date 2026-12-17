@@ -236,6 +236,8 @@ if Path("index.html").exists():
             "countries.js",
             "citations/register.csv",
             "scripts/test-site.cjs",
+            "scripts/test-mobile.cjs",
+            "MOBILE.md",
             "scripts/test-worker.mjs",
             "scripts/test-library.cjs",
             "scripts/test-countries.cjs",

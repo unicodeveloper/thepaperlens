@@ -172,6 +172,7 @@ node scripts/test-worker.mjs
 node scripts/test-library.cjs
 node scripts/test-countries.cjs
 node scripts/test-site.cjs
+node scripts/test-mobile.cjs
 ```
 
-The tests use fixtures and simulated search responses. They check request limits, filters, review controls, GitHub links, motion settings and the downloaded ZIP across multiple viewport widths. No live Valyu key is needed.
+The tests use fixtures and simulated search responses. They check request limits, filters, review controls, GitHub links, motion settings and the downloaded ZIP across multiple viewport widths. No live Valyu key is needed. The [mobile test report](https://github.com/unicodeveloper/thepaperlens/blob/main/MOBILE.md) includes instructions for WebKit, Firefox and axe accessibility checks.

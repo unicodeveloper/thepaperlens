@@ -10,7 +10,7 @@ fs.mkdirSync("work",{recursive:true});
 (async()=>{
   const b=await chromium.launch({executablePath:process.env.CHROME_BIN||"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"});
   try{
-    for(const [width,height] of [[1440,850],[390,844],[320,568],[768,900],[820,410],[1024,768]]){
+    for(const [width,height] of [[1440,850],[390,844],[320,568],[280,653],[768,900],[820,410],[1024,768]]){
       const p=await b.newPage({viewport:{width,height},reducedMotion:width===1440?"no-preference":"reduce"});
       const errors=[],requests=[];
       p.on("pageerror",e=>errors.push(e.message));
@@ -88,6 +88,10 @@ fs.mkdirSync("work",{recursive:true});
           const audits=Array.from(document.querySelectorAll("#feed .paper-audit"));
           if(audits.length!==12||audits.some((a,i)=>AUDIT.international[a.dataset.audit].doi!==collection[i].doi))failed.push([cc,"audit"]);
           for(const a of audits){a.open=true;for(const d of a.querySelectorAll("details"))d.open=true}
+          // Switching the grouping rebuilds and collapses the cards. Measure them first.
+          for(const a of audits) {
+            if(a.scrollWidth>a.clientWidth+2)failed.push([cc,a.dataset.audit,"expanded width"]);
+          }
           const links=Array.from(document.querySelectorAll("#feed h3 a"),a=>a.getAttribute("href"));
           if(JSON.stringify(links)!==JSON.stringify(collection.map(p=>"https://doi.org/"+p.doi)))failed.push([cc,"links"]);
           el("[data-axis=universities]").click();

@@ -92,7 +92,7 @@
     $("#expand-feed").textContent=expanded?"Show latest three":"Show all "+subset.length+" papers";
     const bars=$("#bars"),focused=bars.contains(document.activeElement)?document.activeElement.dataset.group:null;
     bars.innerHTML=ordered.slice(0,allBars?ordered.length:6).map(([name,n])=>
-      '<button data-group="'+esc(name)+'" aria-pressed="'+(selection===name)+'" aria-label="'+esc(name)+', '+n+(n>1?' papers':' paper')+'"><span>'+esc(name)+'</span><b>'+n+'</b><i><i style="width:'+n/ordered[0][1]*100+'%"></i></i></button>').join("");
+      '<button data-group="'+esc(name)+'" aria-pressed="'+(selection===name)+'"><span>'+esc(name)+'</span> <b>'+n+'</b><span class="sr">'+(n>1?' papers':' paper')+'</span><i><i style="width:'+n/ordered[0][1]*100+'%"></i></i></button>').join("");
     if(focused)Array.from(bars.children).find(el=>el.dataset.group===focused)?.focus({preventScroll:true});
     $("#expand-bars").hidden=ordered.length<=6;
     $("#expand-bars").setAttribute("aria-expanded",allBars);
@@ -106,13 +106,25 @@
     if(!a)return;
     axis=a.dataset.axis;selection="";expanded=allBars=false;render();
   };
+  const activeMode=()=>$(".modes [aria-pressed=true]");
+  const stacked=()=>$("#jump-filters").offsetWidth>0;
+  $("#jump-filters").onclick=()=>{
+    activeMode().focus({preventScroll:true});
+    $("#coverage").scrollIntoView();
+  };
   $("#bars").onclick=e=>{
     const b=e.target.closest("button");
     if(!b)return;
     selection=b.dataset.group===selection?"":b.dataset.group;expanded=false;render();
-    if(innerWidth<=850)$("#library").scrollIntoView();
+    if(stacked()){
+      $("#library-heading").focus({preventScroll:true});
+      $("#library").scrollIntoView();
+    }
   };
-  $("#filtered button").onclick=()=>{selection="";render();$(".modes [aria-pressed=true]").focus({preventScroll:true})};
+  $("#filtered button").onclick=()=>{
+    selection="";render();
+    (stacked()?$("#library-heading"):activeMode()).focus({preventScroll:true});
+  };
   $("#expand-feed").onclick=()=>{expanded=!expanded;render();if(!expanded)$("#library").scrollIntoView()};
   $("#expand-bars").onclick=()=>{allBars=!allBars;render();if(!allBars)$(".coverage").scrollIntoView()};
   render();
@@ -148,6 +160,7 @@
   $("#citations .round").onclick=()=>dialog.close();
   $("#see-refs").onclick=()=>openRefs("");
   $("#more-refs").onclick=()=>{limit+=20;renderRefs()};
+  filter.onkeydown=e=>{if(e.key==="Enter"&&!e.isComposing)filter.blur()};
   for(const el of [filter,selector,group])el.oninput=()=>{limit=10;renderRefs()};
   document.addEventListener("click",event=>{
     const t=event.target.closest("[data-library-trial]"),r=event.target.closest("[data-refs]");

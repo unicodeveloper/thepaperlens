@@ -29,7 +29,7 @@
     active=cc;
     const [name,adjective]=regions[cc];
     word.textContent=adjective;
-    trigger.setAttribute("aria-label","Change country, "+name);
+    trigger.setAttribute("aria-label",adjective+", change country ("+name+")");
     trigger.title="Explore another country";
     if(user) {
       const next=new URL(location.href);
@@ -52,11 +52,15 @@
     if(!picker.open)return;
     const b=trigger.getBoundingClientRect(), v=window.visualViewport;
     const w=v?.width||innerWidth, h=v?.height||innerHeight, top=v?.offsetTop||0;
-    const room=top+h-b.bottom-24;
-    const height=Math.min(406,h-24);
-    const y=room>=Math.min(height,290)?b.bottom+13:Math.max(top+12,top+(h-height)/2);
-    picker.style.maxHeight=Math.min(height,top+h-y-12)+"px";
-    picker.style.left=Math.max(12,Math.min(b.left,w-picker.offsetWidth-12))+"px";
+    // A software keyboard can pan and shrink the visible area independently of CSS media queries.
+    const left=v?.offsetLeft||0, pad=h<250?6:12;
+    picker.classList.toggle("compact",h<=345);
+    picker.classList.toggle("short",h<=225);
+    const height=Math.min(406,h-2*pad);
+    const fits=b.bottom>=top && top+h-b.bottom-24>=Math.min(height,290);
+    const y=fits?b.bottom+12:top+(h-height)/2;
+    picker.style.maxHeight=Math.max(0,Math.min(height,top+h-y-pad))+"px";
+    picker.style.left=Math.max(left+12,Math.min(b.left,left+w-picker.offsetWidth-12))+"px";
     picker.style.top=y+"px";
   }
   function draw() {
@@ -138,6 +142,7 @@
   };
   addEventListener("resize",()=>{fit();position()});
   window.visualViewport?.addEventListener("resize",position);
+  window.visualViewport?.addEventListener("scroll",position);
   addEventListener("popstate",()=>{if(picker.open)hide();selectCountry(countryFromURL())});
   selectCountry(countryFromURL());
   document.fonts.ready.then(fit);

@@ -3,6 +3,7 @@ const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const { studies, results: r, reviews, links } = AUDIT;
 const icons = {
+  filters: "M3 6h4m4 0h10M3 18h10m4 0h4M7 4h4v4H7zM13 16h4v4h-4z",
   repeat: "M3 11a9 9 0 1 1 2 7M3 5v6h6m-1 1 3 3 5-6",
   question: "M3 12a9 9 0 1 1 18 0 9 9 0 1 1-18 0M9 9a3 3 0 1 1 4.5 2.6Q12 12.5 12 14m0 3v.1",
   edit: "m15 5 4 4M4 16 17 3q1-1 2 0l2 2q1 1 0 2L8 20l-5 1zM13 21h8",
@@ -412,7 +413,18 @@ function setMenu(on) {
   menu.setAttribute("aria-expanded", on);
   menu.innerHTML = icon(on ? "close" : "menu");
 }
-menu.onclick = () => setMenu(!nav.classList.contains("open"));
+menu.onclick = (e) => {
+  setMenu(!nav.classList.contains("open"));
+  if (nav.classList.contains("open")) {
+    nav.scrollTop = 0;
+    if (!e.detail) nav.querySelector("a:not([hidden])").focus({preventScroll:true});
+  }
+};
+document.addEventListener("focusin", e => {
+  if (nav.classList.contains("open") && !nav.contains(e.target) && e.target !== menu)
+    setMenu(false);
+});
+matchMedia("(max-width: 900px)").addEventListener("change", () => setMenu(false));
 document.addEventListener("click", (e) => {
   if (!e.composedPath().includes(menu) && nav.classList.contains("open"))
     setMenu(false);
