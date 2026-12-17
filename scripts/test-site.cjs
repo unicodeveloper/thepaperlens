@@ -18,7 +18,7 @@
     await Promise.all(
       [320, 390, 768, 1024, 1440].map(async (width) => {
         const filename =
-          width < 500 || width > 1200 ? "The-Paper-Lens.html" : "index.html";
+          width < 500 || width > 1200 ? "ThePaperLens.html" : "index.html";
         const page = await browser.newPage({
           viewport: { width, height: 900 },
           reducedMotion: "reduce",
@@ -169,7 +169,7 @@
         assert.equal(await $("#publication-key dt").count(),5);
         await checkWidth("review terminology");
         for (const repo of [$(".repo-header"), $(".repo-methods")]) {
-          assert.equal(await repo.getAttribute("href"),"https://github.com/unicodeveloper/the-paper-lens");
+          assert.equal(await repo.getAttribute("href"),"https://github.com/unicodeveloper/thepaperlens");
           assert.equal(await repo.getAttribute("target"),"_blank");
           assert.equal(await repo.getAttribute("download"),null);
           assert(await repo.locator("img").evaluate(el=>el.complete && el.naturalWidth>0));
@@ -183,11 +183,11 @@
           page.waitForEvent("download"),
           $(".offline-audit a[download]").click(),
         ]);
-        assert.equal(dl.suggestedFilename(), "the-paper-lens-audit.zip");
+        assert.equal(dl.suggestedFilename(), "audit.zip");
         assert(
           fs
             .readFileSync(await dl.path())
-            .equals(fs.readFileSync("the-paper-lens-audit.zip")),
+            .equals(fs.readFileSync("audit.zip")),
         );
         await $("#motion").click();
         assert.equal(

@@ -63,7 +63,7 @@ def batches(seq, k):
         yield seq[n : n + k]
 
 
-agent = {"User-Agent": "ThePaperLens/1.0 (+https://the-paper-lens.pages.dev/)"}
+agent = {"User-Agent": "ThePaperLens/1.0 (+https://thepaperlens.pages.dev/)"}
 
 
 def getjson(url, params, attempts=3, timeout=30):

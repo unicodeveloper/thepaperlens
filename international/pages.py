@@ -51,7 +51,7 @@ def render():
         if "url" in evidence:
             label = f"[{label}]({evidence['url']})"
         title = md(p["title"])
-        href = f"https://the-paper-lens.pages.dev/?country={cc}&paper={i}"
+        href = f"https://thepaperlens.pages.dev/?country={cc}&paper={i}"
         schools = md(" · ".join(p["institutions"].values()))
         lines.append(
             f"| [{i}]({href}) | [{title}](https://doi.org/{p['doi']}) <br>{schools} | [{v['version']}]({v['source']}) | {label} | {v['references']['entries'] or '—'} |"

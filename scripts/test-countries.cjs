@@ -5,7 +5,7 @@ const path=require("node:path");
 const fs=require("node:fs");
 const regions=JSON.parse(fs.readFileSync("evidence/regions.json"));
 const papers=JSON.parse(fs.readFileSync("evidence/catalogue.json"));
-const base="https://the-paper-lens.pages.dev/";
+const base="https://thepaperlens.pages.dev/";
 fs.mkdirSync("work",{recursive:true});
 (async()=>{
   const b=await chromium.launch({executablePath:process.env.CHROME_BIN||"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"});
@@ -20,10 +20,10 @@ fs.mkdirSync("work",{recursive:true});
         const req=route.request(),u=new URL(req.url());
         if(u.origin+"/"!==base&&u.href!=="https://trial-lens.pages.dev/api/search")return route.abort();
         if(u.pathname==="/api/search"){
-          if(req.method()==="OPTIONS")return route.fulfill({status:204,headers:{"access-control-allow-origin":"https://the-paper-lens.pages.dev","access-control-allow-headers":"Content-Type","access-control-allow-methods":"POST"}});
+          if(req.method()==="OPTIONS")return route.fulfill({status:204,headers:{"access-control-allow-origin":"https://thepaperlens.pages.dev","access-control-allow-headers":"Content-Type","access-control-allow-methods":"POST"}});
           requests.push(req.postDataJSON());
           const selected=papers.GH[0];
-          return route.fulfill({headers:{"access-control-allow-origin":"https://the-paper-lens.pages.dev"},json:{country:"GH",papers:[{
+          return route.fulfill({headers:{"access-control-allow-origin":"https://thepaperlens.pages.dev"},json:{country:"GH",papers:[{
             ...selected,source:"Collection",abstract:true,segments:0,venue:selected.journal,
             universities:Object.values(selected.institutions),ratios:[],duplicates:[],updates:[],
             comparisons:[],record:true,refs:50,identifiers:44,attempted:44,located:3,compared:3,

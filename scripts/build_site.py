@@ -159,7 +159,7 @@ def bundle(name, files, aliases=None):
 
 
 bundle(
-    "the-paper-lens-audit.zip",
+    "audit.zip",
     [
         "REPORT.md",
         *[str(f) for f in Path("international").glob("*.*") if f.suffix in (".py",".json",".csv",".md")],
@@ -206,7 +206,7 @@ if Path("index.html").exists():
         compiled=compiled.replace(key,json.dumps(data,ensure_ascii=False,separators=(",",":")))
     Path("_worker.js").write_text(compiled)
     bundle(
-        "the-paper-lens-public-upload.zip",
+        "thepaperlensupload.zip",
         [
             "index.html",
             "_routes.json",
@@ -217,7 +217,7 @@ if Path("index.html").exists():
             "countries.js",
             "citations/register.csv",
             "audit-data.js",
-            "the-paper-lens-audit.zip",
+            "audit.zip",
             "assets/microscope.webp",
             "assets/lens.svg",
             "assets/github.svg",
@@ -227,7 +227,7 @@ if Path("index.html").exists():
         ],
     )
     bundle(
-        "the-paper-lens-site.zip",
+        "thepaperlenssite.zip",
         [
             "index.html",
             "styles.css",
@@ -244,7 +244,7 @@ if Path("index.html").exists():
             "DEPLOY.md",
             "_routes.json",
             "audit-data.js",
-            "the-paper-lens-audit.zip",
+            "audit.zip",
             "assets/microscope.webp",
             "assets/artwork.md",
             "assets/lens.svg",
@@ -291,4 +291,4 @@ if Path("index.html").exists():
         p.read_text() for p in [*sorted(Path("assets/fonts").glob("*-OFL.txt")),Path("assets/github-license.txt")]
     )
     html.body.append(licenses)
-    Path("The-Paper-Lens.html").write_text(str(html))
+    Path("ThePaperLens.html").write_text(str(html))

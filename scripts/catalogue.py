@@ -36,7 +36,7 @@ def read(path, url, params=None):
     for attempt in range(3):
         try:
             r = requests.get(url, params=params, timeout=22,
-                headers={"User-Agent": "ThePaperLens/1.0 (+https://the-paper-lens.pages.dev/)"})
+                headers={"User-Agent": "ThePaperLens/1.0 (+https://thepaperlens.pages.dev/)"})
             if r.status_code == 404:
                 return {}
             r.raise_for_status()

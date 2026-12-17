@@ -1,6 +1,6 @@
 # Reproduce the international checks
 
-[Report](REPORT.md) · [Paper register](PAPERS.md) · [18 printed links](LINKS.md) · [Website](https://the-paper-lens.pages.dev/)
+[Report](REPORT.md) · [Paper register](PAPERS.md) · [18 printed links](LINKS.md) · [Website](https://thepaperlens.pages.dev/)
 
 Work from the repository root or the extracted evidence ZIP. Python 3.11, the pinned [requirements](../requirements.txt) and enabled assertions are needed. Poppler’s `pdftotext` is needed for PDF retrieval and comparison. Never run code or macros from a research download. The scripts read documents, notebook text and public aggregate or software-event data only.
 

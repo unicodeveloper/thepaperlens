@@ -127,7 +127,7 @@ for(const [cc,[p]] of Object.entries(catalogue)){
 Date.now=realNow;
 console.log("Worker tests passed. Country selection, affiliation, dates, DOI deduplication, arithmetic, metadata, origin, all three budgets and rollover.");
 
-const client="https://the-paper-lens.pages.dev";
+const client="https://thepaperlens.pages.dev";
 for(const origin of [client,"https://example.org"]){
   const preflight=await worker.fetch(new Request(base+"/api/search",{method:"OPTIONS",headers:{Origin:origin,"Access-Control-Request-Method":"POST"}}),env);
   assert.equal(preflight.status,origin===client?204:405);

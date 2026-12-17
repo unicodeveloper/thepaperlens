@@ -3,7 +3,7 @@ const rors = /* ROR_INDEX */ {};
 const archiveNames = /* NAME_INDEX */ {};
 const countries = /* COUNTRIES */ {};
 const start="2025-12-17", end="2026-12-17";
-const siteOrigin="https://the-paper-lens.pages.dev";
+const siteOrigin="https://thepaperlens.pages.dev";
 const headers={"content-type":"application/json; charset=utf-8","cache-control":"private, no-store","x-content-type-options":"nosniff","cross-origin-resource-policy":"same-origin"};
 const reply=(data,status=200)=>new Response(JSON.stringify(data),{headers,status});
 const failure=(message,status)=>reply({error:message},status);
@@ -15,7 +15,7 @@ export function identifier(s){
   return /^10\.\d{4,9}\/[-._;()/a-z0-9:+]{2,160}$/.test(d) && !d.includes("..")?d:"";
 }
 async function json(url,opts={}){
-  const r=await fetch(url,{...opts,headers:{"Accept":"application/json","User-Agent":"ThePaperLens/1.0 (+https://the-paper-lens.pages.dev/)",...opts.headers},signal:AbortSignal.timeout(10000),redirect:"manual"});
+  const r=await fetch(url,{...opts,headers:{"Accept":"application/json","User-Agent":"ThePaperLens/1.0 (+https://thepaperlens.pages.dev/)",...opts.headers},signal:AbortSignal.timeout(10000),redirect:"manual"});
   if(!r.ok)throw Error("provider");
   return r.json();
 }

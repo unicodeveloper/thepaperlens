@@ -22,7 +22,7 @@
       match:clean([p.title,p.journal,p.doi,p.field,p.category,...universities,...p.authors].join(" "))};
   }
   const query=$("#query"),suggest=$("#suggest"),live=$("#live"),results=$("#matches");
-  const online=location.protocol==="https:"&&location.hostname==="the-paper-lens.pages.dev";
+  const online=location.protocol==="https:"&&location.hostname==="thepaperlens.pages.dev";
   if(!online){
     $("#privacy").textContent="Search these 11 papers offline. Visit the live site for Valyu checks.";
     $("#find-paper").textContent="Find";
@@ -61,7 +61,7 @@
       (a.files!=null?'<p>'+a.files+' source files screened for random draws. No study code was run.</p>':'')+
       (a.timeline?'<p>Accepted '+esc(a.timeline[0])+'. Published online '+esc(a.timeline[1])+'.</p>':'')+
       '<p>Valyu title search · '+esc(a.valyu)+'. We also checked Crossref and OpenAlex for updates to this paper.</p>'+notices+
-      '<div class="card-actions">'+Object.entries(a.links).map(([k,v])=>external(k,v)).join("")+external("Audit method","https://github.com/unicodeveloper/the-paper-lens/blob/main/international/README.md")+'</div>'+
+      '<div class="card-actions">'+Object.entries(a.links).map(([k,v])=>external(k,v)).join("")+external("Audit method","https://github.com/unicodeveloper/thepaperlens/blob/main/international/README.md")+'</div>'+
       '<p class="micro">These checks cover selected details. Missing records are inconclusive. We give no overall grade.</p></div></div></details>';
   }
   function card(p){

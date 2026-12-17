@@ -8,15 +8,15 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://the-paper-lens.pages.dev/">Open The Paper Lens ↗</a></strong>
+  <strong><a href="https://thepaperlens.pages.dev/">Open The Paper Lens ↗</a></strong>
   &nbsp; · &nbsp; <a href="REVIEW-NOTES.md">Read the reviews</a>
   &nbsp; · &nbsp; <a href="REPRODUCING.md">Reproduce the audit</a>
-  &nbsp; · &nbsp; <a href="https://the-paper-lens.pages.dev/the-paper-lens-audit.zip">Download the audit ZIP</a>
+  &nbsp; · &nbsp; <a href="https://thepaperlens.pages.dev/audit.zip">Download the audit ZIP</a>
 </p>
 
 <p align="center">
-  <a href="https://the-paper-lens.pages.dev/"><img src="docs/media/the-paper-lens.png" width="77%" alt="The Paper Lens on desktop, showing paper search and the reviewed library" /></a>
-  <a href="https://the-paper-lens.pages.dev/"><img src="docs/media/mobile.png" width="21%" alt="The Paper Lens on a phone with the searchable country menu open" /></a>
+  <a href="https://thepaperlens.pages.dev/"><img src="docs/media/thepaperlens.png" width="77%" alt="The Paper Lens on desktop, showing paper search and the reviewed library" /></a>
+  <a href="https://thepaperlens.pages.dev/"><img src="docs/media/mobile.png" width="21%" alt="The Paper Lens on a phone with the searchable country menu open" /></a>
 </p>
 
 <p align="center">
@@ -28,15 +28,15 @@
 Click **Nigerian** in the headline to choose another country. The library, university filters, charts and live search follow your selection. Share a collection by copying its URL.
 
 <p align="center">
-  <a href="https://the-paper-lens.pages.dev/#library">Nigeria</a> &nbsp; · &nbsp;
-  <a href="https://the-paper-lens.pages.dev/?country=GH#library">Ghana</a> &nbsp; · &nbsp;
-  <a href="https://the-paper-lens.pages.dev/?country=KE#library">Kenya</a> &nbsp; · &nbsp;
-  <a href="https://the-paper-lens.pages.dev/?country=IN#library">India</a> &nbsp; · &nbsp;
-  <a href="https://the-paper-lens.pages.dev/?country=BR#library">Brazil</a> &nbsp; · &nbsp;
-  <a href="https://the-paper-lens.pages.dev/?country=GB#library">United Kingdom</a>
+  <a href="https://thepaperlens.pages.dev/#library">Nigeria</a> &nbsp; · &nbsp;
+  <a href="https://thepaperlens.pages.dev/?country=GH#library">Ghana</a> &nbsp; · &nbsp;
+  <a href="https://thepaperlens.pages.dev/?country=KE#library">Kenya</a> &nbsp; · &nbsp;
+  <a href="https://thepaperlens.pages.dev/?country=IN#library">India</a> &nbsp; · &nbsp;
+  <a href="https://thepaperlens.pages.dev/?country=BR#library">Brazil</a> &nbsp; · &nbsp;
+  <a href="https://thepaperlens.pages.dev/?country=GB#library">United Kingdom</a>
 </p>
 
-[**Nigeria**](https://the-paper-lens.pages.dev/) opens 11 detailed reviews across 20 universities and 7 fields. **Each of the other 29 countries** opens 12 papers selected by first-author affiliation. Open **Read audit notes** or **See checks and sources** to inspect the version, calculations, citations and evidence of peer review. [How we selected the papers](REPRODUCING.md#international-catalogue).
+[**Nigeria**](https://thepaperlens.pages.dev/) opens 11 detailed reviews across 20 universities and 7 fields. **Each of the other 29 countries** opens 12 papers selected by first-author affiliation. Open **Read audit notes** or **See checks and sources** to inspect the version, calculations, citations and evidence of peer review. [How we selected the papers](REPRODUCING.md#international-catalogue).
 
 <details>
 <summary><strong>Watch how to find papers from the University of Ghana</strong></summary>
@@ -51,21 +51,21 @@ We obtained text beyond the abstract for **310 of 348 papers**. The other 38 had
 
 | Open an audit | What to check |
 | --- | --- |
-| [Japan · Agent READMEs](https://the-paper-lens.pages.dev/?country=JP&paper=JP02) | Three medians and three effect sizes reproduce from the public CSVs. One p-value needs clarification in the linked manuscript. |
-| [Uganda · Health worker interviews](https://the-paper-lens.pages.dev/?country=UG&paper=UG06) | Do the reported percentages match the two counts out of 36? |
-| [Germany · Medical imaging](https://the-paper-lens.pages.dev/?country=DE&paper=DE11) | Which DOI takes a reader to the study named in the reference? |
+| [Japan · Agent READMEs](https://thepaperlens.pages.dev/?country=JP&paper=JP02) | Three medians and three effect sizes reproduce from the public CSVs. One p-value needs clarification in the linked manuscript. |
+| [Uganda · Health worker interviews](https://thepaperlens.pages.dev/?country=UG&paper=UG06) | Do the reported percentages match the two counts out of 36? |
+| [Germany · Medical imaging](https://thepaperlens.pages.dev/?country=DE&paper=DE11) | Which DOI takes a reader to the study named in the reference? |
 
 [**Read the international report**](international/REPORT.md) · [All 348 records](international/PAPERS.md) · [Run the checks](international/README.md)
 
 ## Find a paper
 
-Try `10.1371/journal.pone.0347554` in the [live search](https://the-paper-lens.pages.dev/), or type a title or author name. Typing searches the selected collection locally. Press **Search** to look beyond it with [Valyu](https://www.valyu.ai/).
+Try `10.1371/journal.pone.0347554` in the [live search](https://thepaperlens.pages.dev/), or type a title or author name. Typing searches the selected collection locally. Press **Search** to look beyond it with [Valyu](https://www.valyu.ai/).
 
 The first check compares available counts and percentages, looks for repeated DOIs and checks reference titles and publication notices against Crossref and OpenAlex. Choose **Run live check** on an international record to run the same check by DOI. Results show how much material was available. Searches never add papers or findings to the public collection.
 
 ## Follow a citation
 
-In the [library](https://the-paper-lens.pages.dev/#library), choose **University**, **Field** or **Category** and select a bar. Open a paper’s references to compare the passage, the bibliography entry and the source it points to.
+In the [library](https://thepaperlens.pages.dev/#library), choose **University**, **Field** or **Category** and select a bar. Open a paper’s references to compare the passage, the bibliography entry and the source it points to.
 
 ![Filtering the library by university and opening a paper’s citation notes](docs/media/explore.gif)
 
@@ -75,7 +75,7 @@ The [Nigerian citation register](citations/register.csv) covers all 409 entries,
 
 ## Repeat a calculation
 
-Open [Clinical trials](https://the-paper-lens.pages.dev/#findings), switch between **Chart** and **Table**, then choose **Read full analysis** to see the evidence and the question for reviewers.
+Open [Clinical trials](https://thepaperlens.pages.dev/#findings), switch between **Chart** and **Table**, then choose **Read full analysis** to see the evidence and the question for reviewers.
 
 ![Switching a clinical trial from chart to table and opening the detailed review](docs/media/review.gif)
 
@@ -100,7 +100,7 @@ Each label applies to one calculation, passage or citation. The Paper Lens gives
 | **Correction suggested** | A specific detail conflicts with the evidence. The suggestion carries no official editorial status. |
 | **Could not verify** | The available public material could not settle the question. |
 
-[Peer-review evidence](https://the-paper-lens.pages.dev/#peer-review) is recorded separately for the Nigerian reviews and on [each international record](international/PAPERS.md). The Paper Lens itself has not undergone external peer review.
+[Peer-review evidence](https://thepaperlens.pages.dev/#peer-review) is recorded separately for the Nigerian reviews and on [each international record](international/PAPERS.md). The Paper Lens itself has not undergone external peer review.
 
 ## Requirements
 
@@ -114,8 +114,8 @@ Each label applies to one calculation, passage or citation. The Paper Lens gives
 ### Quick start
 
 ```sh
-git clone https://github.com/unicodeveloper/the-paper-lens.git
-cd the-paper-lens
+git clone https://github.com/unicodeveloper/thepaperlens.git
+cd thepaperlens
 python3.11 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python citations/verify.py
@@ -125,7 +125,7 @@ python3.11 -m venv .venv
 .venv/bin/python scripts/build_site.py
 ```
 
-Open **`The-Paper-Lens.html`** in your browser. It contains all 30 collections, the charts and the Nigerian citation register. To find the example above, look for `Gel, age` under `table5` in the calculation output.
+Open **`ThePaperLens.html`** in your browser. It contains all 30 collections, the charts and the Nigerian citation register. To find the example above, look for `Gel, age` under `table5` in the calculation output.
 
 ### Live search with Valyu
 

@@ -1,8 +1,8 @@
 # The Paper Lens · Reproduce the audit
 
-[Review notes](REVIEW-NOTES.md) · [Clinical trials](REPORT.md) · [Other studies](expansion/REPORT.md) · [Citation report](citations/REPORT.md) · [Full repository](https://github.com/unicodeveloper/the-paper-lens)
+[Review notes](REVIEW-NOTES.md) · [Clinical trials](REPORT.md) · [Other studies](expansion/REPORT.md) · [Citation report](citations/REPORT.md) · [Full repository](https://github.com/unicodeveloper/thepaperlens)
 
-This guide covers the calculations and public records behind the 17 December 2026 review. It works from a repository checkout or an extracted audit ZIP. The website build and tests require the [full repository](https://github.com/unicodeveloper/the-paper-lens).
+This guide covers the calculations and public records behind the 17 December 2026 review. It works from a repository checkout or an extracted audit ZIP. The website build and tests require the [full repository](https://github.com/unicodeveloper/thepaperlens).
 
 | Question | Start here |
 | --- | --- |
@@ -91,7 +91,7 @@ The optional Bash example below prompts for a key without displaying it or putti
 )
 ```
 
-Do not put the key in a file in the repository or any client-side code. Running these discovery searches is separate from enabling the live website. See the [deployment guide](https://github.com/unicodeveloper/the-paper-lens/blob/main/DEPLOY.md) for the encrypted Cloudflare Pages secret, D1 binding and hostname checks.
+Do not put the key in a file in the repository or any client-side code. Running these discovery searches is separate from enabling the live website. See the [deployment guide](https://github.com/unicodeveloper/thepaperlens/blob/main/DEPLOY.md) for the encrypted Cloudflare Pages secret, D1 binding and hostname checks.
 
 ### Check the broader search
 
@@ -136,7 +136,7 @@ For the subsequent audit, see the [international report](international/REPORT.md
 .venv/bin/python international/verify.py
 ```
 
-This checks [the saved papers](evidence/catalogue.json) against the [institution directory](evidence/international-education.json), date range, country codes and unique DOIs. It does not contact publishers. Each record gives the OpenAlex work URL, DOI, dates, authors and [ROR](https://ror.org/) identifiers. Follow the work URL or look up the DOI in Crossref to inspect its source. For example, compare the [Ghana collection](https://the-paper-lens.pages.dev/?country=GH#library) with [one paper’s Crossref deposit](https://api.crossref.org/works/10.3389/feduc.2026.1869961).
+This checks [the saved papers](evidence/catalogue.json) against the [institution directory](evidence/international-education.json), date range, country codes and unique DOIs. It does not contact publishers. Each record gives the OpenAlex work URL, DOI, dates, authors and [ROR](https://ror.org/) identifiers. Follow the work URL or look up the DOI in Crossref to inspect its source. For example, compare the [Ghana collection](https://thepaperlens.pages.dev/?country=GH#library) with [one paper’s Crossref deposit](https://api.crossref.org/works/10.3389/feduc.2026.1869961).
 
 ### Repeat the selection online
 
@@ -151,17 +151,17 @@ Run this in a **fresh checkout** to regenerate the catalogue. It makes hundreds 
 3. The script checks Crossref for a matching journal article DOI, at least 94% normalised title similarity and no recorded update relationship. Both the DOI creation date and the earliest available publication date must fall between 17 December 2025 and 17 December 2026 inclusive. The OpenAlex date must agree at the available precision. For 25 month-only records, OpenAlex supplies the day. The script rejects month-only matches in the boundary months. A newer block of OpenAlex identifiers (at least 4,400,000,000) further reduces older records with recent DOI deposits. An identifier alone cannot establish a publication date.
 4. Selection favours a mix of fields, first institutions and publication types, breaking ties by recency and title length. Each DOI appears once across the 29 samples. Charts count the selected records only. The process favours well-indexed and cited publications, so these samples cannot support comparisons of countries or institutions.
 
-Live search uses the selected country and accepts any matching education affiliation in the index or the saved catalogue. It can surface papers outside the sample. A missing DOI, country or affiliation can prevent a match. When live indexes miss a saved international DOI, the site checks any abstract and references in its Crossref deposit. See the [deployment guide](https://github.com/unicodeveloper/the-paper-lens/blob/main/DEPLOY.md) for the limits.
+Live search uses the selected country and accepts any matching education affiliation in the index or the saved catalogue. It can surface papers outside the sample. A missing DOI, country or affiliation can prevent a match. When live indexes miss a saved international DOI, the site checks any abstract and references in its Crossref deposit. See the [deployment guide](https://github.com/unicodeveloper/thepaperlens/blob/main/DEPLOY.md) for the limits.
 
 ## Build and test the website
 
-This section requires a full source checkout. If you downloaded the audit ZIP, first obtain the [repository](https://github.com/unicodeveloper/the-paper-lens) and set up the Python environment there.
+This section requires a full source checkout. If you downloaded the audit ZIP, first obtain the [repository](https://github.com/unicodeveloper/thepaperlens) and set up the Python environment there.
 
 ```sh
 .venv/bin/python scripts/build_site.py
 ```
 
-The [builder](scripts/build_site.py) combines the [trial catalogue](evidence/studies.json), [additional studies](expansion/studies.json), [labels](evidence/labels.json) and aggregate results. It calculates the illustrative 90% interval for the labour trial, regenerates the review notes and builds the downloadable archives. Open `The-Paper-Lens.html` for the self-contained offline site. Local search covers the selected country’s collection.
+The [builder](scripts/build_site.py) combines the [trial catalogue](evidence/studies.json), [additional studies](expansion/studies.json), [labels](evidence/labels.json) and aggregate results. It calculates the illustrative 90% interval for the labour trial, regenerates the review notes and builds the downloadable archives. Open `ThePaperLens.html` for the self-contained offline site. Local search covers the selected country’s collection.
 
 The optional website tests require Node 24, Playwright Core and Chrome. If Chrome is outside its default macOS location, set `CHROME_BIN` to the browser executable.
 

@@ -250,7 +250,7 @@ notes = {
 extra = {
     "PK03": {"Registration": "https://clinicaltrials.gov/study/NCT06963957"},
     "JP02": {
-        "Recalculation": "https://github.com/unicodeveloper/the-paper-lens/blob/main/international/REPORT.md#update-intervals-in-agent-readmes"
+        "Recalculation": "https://github.com/unicodeveloper/thepaperlens/blob/main/international/REPORT.md#update-intervals-in-agent-readmes"
     },
     "GH07": {"Retraction notice": "https://doi.org/10.1155/2024/9812157"},
 }
