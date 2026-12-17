@@ -1,7 +1,7 @@
 // Pages advanced-mode worker. Build injects public bibliographic data only.
 const rors = /* ROR_INDEX */ {};
 const archiveNames = /* NAME_INDEX */ {};
-const archive = /* REVIEW_INDEX */ {};
+const countries = /* COUNTRIES */ {};
 const start="2025-12-17", end="2026-12-17";
 const headers={"content-type":"application/json; charset=utf-8","cache-control":"private, no-store","x-content-type-options":"nosniff","cross-origin-resource-policy":"same-origin"};
 const reply=(data,status=200)=>new Response(JSON.stringify(data),{headers,status});
@@ -53,19 +53,20 @@ export function different(a,b){
   const x=words(a),y=words(b);
   return Math.min(x.size,y.size)>=5 && ![...x].some(t=>y.has(t));
 }
-function eligible(r){
+function eligible(r,cc){
   const d=identifier(r.doi), date=String(r.publication_date||"").slice(0,10),m=r.metadata||{};
   if(!d||!r.title||!/^\d{4}-\d\d-\d\d$/.test(date)||date<start||date>end)return null;
-  const unis=[...new Set(list(m.institution_rors).map(s=>rors[s]).filter(Boolean))];
-  if(!unis.length && !archive[d])return null;
-  if(!archive[d] && list(m.countries).length && !m.countries.includes("NG"))return null;
+  const archived=archiveNames[cc]?.[d];
+  const unis=[...new Set(list(m.institution_rors).map(s=>rors[cc]?.[s]).filter(v=>typeof v==="string"))];
+  if(!unis.length && !archived)return null;
+  if(!archived && list(m.countries).length && !m.countries.includes(cc))return null;
   if(/^(?:editorial|correction|retraction|erratum|letter|dataset|peer-review)$/i.test(m.work_type))return null;
-  return {doi:d,title:tidy(r.title).slice(0,550),authors:list(r.authors).slice(0,100).map(s=>tidy(s).slice(0,100)),date,venue:tidy(m.source_name).slice(0,120),universities:archive[d]||unis,source:r.sourceLabel||"Valyu",kind:m.work_type||"",text:[r.abstract,r.content].filter(Boolean).join("\n"),abstract:!!r.abstract,segments:r.content?1:0};
+  return {doi:d,title:tidy(r.title).slice(0,550),authors:list(r.authors).slice(0,100).map(s=>tidy(s).slice(0,100)),date,venue:tidy(m.source_name).slice(0,120),universities:archived?.universities||unis,source:r.sourceLabel||"Valyu",kind:m.work_type||"",text:[r.abstract,r.content].filter(Boolean).join("\n"),abstract:!!r.abstract,segments:r.content?1:0};
 }
-export function collect(results,doi=""){
+export function collect(results,doi="",cc="NG"){
   const map=new Map();
   for(const r of results){
-    const p=eligible(r);
+    const p=eligible(r,cc);
     if(!p||(doi&&p.doi!==doi))continue;
     const other=map.get(p.doi);
     if(!other)map.set(p.doi,p);
@@ -73,10 +74,10 @@ export function collect(results,doi=""){
   }
   return [...map.values()];
 }
-async function oa(query,doi){
+async function oa(query,doi,cc){
   // Bibliographic fallback for names, titles or DOIs missed by the excerpt index.
   const base="https://api.openalex.org/";
-  let filter="institutions.country_code:ng,from_publication_date:"+start+",to_publication_date:"+end;
+  let filter="institutions.country_code:"+cc.toLowerCase()+",from_publication_date:"+start+",to_publication_date:"+end;
   let search="";
   if(doi)filter+=",doi:"+encodeURIComponent(doi);
   else {
@@ -90,10 +91,10 @@ async function oa(query,doi){
   }
   const data=await json(base+"works?filter="+filter+search+"&per_page=7&select=title,doi,publication_date,authorships,primary_location,type,abstract_inverted_index");
   return list(data.results).map(x=>{
-    const affiliations=list(x.authorships).flatMap(a=>list(a.institutions)).filter(i=>i.country_code==="NG"&&i.type==="education");
+    const affiliations=list(x.authorships).flatMap(a=>list(a.institutions)).filter(i=>i.country_code===cc&&i.type==="education");
     const tokens=[];
     for(const [word,indices] of Object.entries(x.abstract_inverted_index||{}))for(const n of list(indices))if(n>=0&&n<4000)tokens[n]=word;
-    return {...x,sourceLabel:"OpenAlex",authors:list(x.authorships).map(a=>a.author?.display_name),abstract:tokens.join(" "),metadata:{countries:["NG"],institution_rors:affiliations.map(i=>i.ror),work_type:x.type,source_name:x.primary_location?.source?.display_name}};
+    return {...x,sourceLabel:"OpenAlex",authors:list(x.authorships).map(a=>a.author?.display_name),abstract:tokens.join(" "),metadata:{countries:[cc],institution_rors:affiliations.map(i=>i.ror),work_type:x.type,source_name:x.primary_location?.source?.display_name}};
   });
 }
 async function crossref(d){
@@ -144,11 +145,11 @@ export async function assess(item,lookup=crossref,index=referenceIndex){
     refs:refs.length,identifiers:[...counts.values()].reduce((a,b)=>a+b,0),duplicates:[...counts].filter(([,n])=>n>1).slice(0,8),
     attempted:candidates.length,located:candidates.filter(c=>metadata.has(c.d)).length,notices,compared:comparisons.length,comparisons:comparisons.filter((c,i)=>c.check||i<3)};
 }
-export function localDOI(q){
+export function localDOI(q,cc="NG"){
   const term=normal(q),tokens=term.split(" ");
   if(term.length<3)return "";
-  const ids=Object.entries(archiveNames).filter(([,v])=>normal(v.title)===term||
-    (tokens.length<=5&&v.authors.split(", ").some(n=>tokens.every(t=>normal(n).split(" ").includes(t)))));
+  const ids=Object.entries(archiveNames[cc]||{}).filter(([,v])=>normal(v.title)===term||
+    (tokens.length<=5&&v.authors.some(n=>tokens.every(t=>normal(n).split(" ").includes(t)))));
   return ids.length===1?ids[0][0]:"";
 }
 async function search(request,env){
@@ -158,13 +159,15 @@ async function search(request,env){
   if(!/^application\/json(?:\s*;|$)/i.test(request.headers.get("content-type")||""))return failure("Use JSON.",415);
   if(!/^\d+$/.test(request.headers.get("content-length")||"")||Number(request.headers.get("content-length"))>2048)return failure("Shorten the search.",413);
   const body=await request.json().catch(()=>null),q=typeof body?.query==="string"?body.query.trim().replace(/\s+/g," "):"";
-  const requested=identifier(q),resolved=requested?"":localDOI(q),d=requested||resolved;
+  const cc=body?.country===undefined?"NG":body.country;
+  if(typeof cc!=="string"||!Object.hasOwn(countries,cc))return failure("Choose a supported country.",400);
+  const requested=identifier(q),resolved=requested?"":localDOI(q,cc),d=requested||resolved;
   if(q.length<3||q.length>300||!normal(q)||(!requested&&(/https?:|@|[<>{}\u0000-\u001f]|^10\.\d+\//i.test(q))))return failure("Enter a public paper title, author name or valid DOI.",400);
-  if(!env.VALYU_API_KEY||!env.BUDGET)return failure("Live search is unavailable. Browse the reviewed papers below.",503);
+  if(!env.VALYU_API_KEY||!env.BUDGET)return failure("Live search is unavailable. Browse this collection below.",503);
   const limit=await quota(env,request.headers.get("CF-Connecting-IP")||"shared");
   if(limit)return failure(limit,429);
-  const result=await json("https://api.valyu.ai/v1/search",{method:"POST",headers:{"Content-Type":"application/json","X-API-Key":env.VALYU_API_KEY},body:JSON.stringify({query:"Nigeria "+(d||q),included_sources:["academic"],start_date:start,end_date:end,max_num_results:8,response_length:2400})}).catch(()=>null);
-  let papers=collect(list(result?.results),d);
+  const result=await json("https://api.valyu.ai/v1/search",{method:"POST",headers:{"Content-Type":"application/json","X-API-Key":env.VALYU_API_KEY},body:JSON.stringify({query:countries[cc]+" "+(d||q),included_sources:["academic"],start_date:start,end_date:end,max_num_results:8,response_length:2400})}).catch(()=>null);
+  let papers=collect(list(result?.results),d,cc);
   const tokens=normal(q).split(" ").filter(t=>t.length>=2);
   const author=p=>p.authors.some(n=>tokens.every(w=>normal(n).split(" ").includes(w)));
   if(!d&&tokens.length<=4){
@@ -178,11 +181,17 @@ async function search(request,env){
   }
   let fallback;
   if(!papers.length){
-    fallback=await oa(q,d).catch(()=>null);
-    papers=collect(fallback||[],d);
+    fallback=await oa(q,d,cc).catch(()=>null);
+    papers=collect(fallback||[],d,cc);
   }
-  if(!result?.results&&!fallback)return failure("The research indexes are unavailable. Please try later.",502);
-  return reply({resolved,unavailable:!papers.length&&fallback===null,papers:await Promise.all(papers.slice(0,4).map(p=>assess(p))),valyu:!!result?.results});
+  // No search hit. Check Crossref for an abstract and references for a saved DOI.
+  const saved=archiveNames[cc]?.[d];
+  if(!papers.length && saved?.date){
+    papers=collect([{doi:d,title:saved.title,authors:saved.authors,publication_date:saved.date,
+      sourceLabel:"Collection",metadata:{source_name:saved.journal}}],d,cc);
+  }
+  if(!papers.length&&!result?.results&&!fallback)return failure("The research indexes are unavailable. Please try later.",502);
+  return reply({country:cc,resolved,unavailable:!papers.length&&fallback===null,papers:await Promise.all(papers.slice(0,4).map(p=>assess(p))),valyu:!!result?.results});
 }
 export default {async fetch(request,env){
   const path=new URL(request.url).pathname;

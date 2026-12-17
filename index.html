@@ -5,19 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="canonical" href="https://trial-lens.pages.dev/" />
     <meta name="theme-color" content="#fbfaf6" />
-    <title>Trial Lens — A closer look at Nigerian research</title>
+    <title>Trial Lens — Explore research by country</title>
     <meta
       name="description"
-      content="Review notes on 11 papers with Nigerian university affiliations. Explore reproducible results, suggested corrections and open questions for authors and reviewers."
+      content="Explore papers by university affiliation across 30 countries. Search with Valyu, compare references and read detailed reviews of 11 Nigerian papers."
     />
     <link rel="icon" href="assets/lens.svg" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="audit-data.js" defer></script>
-    <script src="app.js" defer></script>
-    <script src="library.js" defer></script>
+    <link rel="stylesheet" href="styles.css?v=0199d1571680" />
+    <script src="audit-data.js?v=28d455ebae69" defer></script>
+    <script src="app.js?v=371d49bcf35d" defer></script>
+    <script src="library.js?v=3ccdf8c61fce" defer></script>
+    <script src="countries.js?v=01ffa59e4f13" defer></script>
   </head>
   <body>
-    <a class="skip" href="#labels">Skip to review notes</a>
+    <a class="skip" href="#library">Skip to the library</a>
     <header id="mast">
       <div class="wrap mast">
         <a class="brand" href="#overview"
@@ -25,9 +26,10 @@
           Lens</a
         >
         <nav id="nav" aria-label="Main">
-          <a href="#library" aria-current="location">Library</a><a href="#research">Research</a
-          ><a href="#findings">Clinical trials</a
-          ><a href="#peer-review">Peer review</a><a href="#methods">Methods</a>
+          <a href="#overview" data-global hidden>Paper search</a>
+          <a href="#library" aria-current="location">Library</a><a href="#research" data-ng>Research</a
+          ><a href="#findings" data-ng>Clinical trials</a
+          ><a data-ng href="#peer-review">Peer review</a><a data-ng href="#methods">Methods</a><a data-global href="#coverage" hidden>Coverage</a><a data-global href="#country-methods" hidden>Methods</a>
         </nav>
         <div class="actions">
           <a class="repo-header" href="https://github.com/unicodeveloper/trial-lens"
@@ -53,9 +55,9 @@
           <div class="copy">
             <div class="eyebrow"><span></span>Independent research review</div>
             <h1 id="h1">
-              A closer look at<br /><em>Nigerian research<span>.</span></em>
+              A closer look at<br /><em class="country-line"><button id="country-trigger" type="button" aria-label="Change country, Nigeria" aria-haspopup="dialog" aria-controls="country-picker" aria-expanded="false"><span id="country-word">Nigerian</span><svg class="swash" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M1 11 Q109 -1 299 6 Q131 3 1 13Z"/></svg><svg class="country-indicator" viewBox="0 0 28 28" aria-hidden="true"><path d="m8 11 6 6 6-6"/></svg></button> research<span>.</span></em>
             </h1>
-            <p>Find a paper with a Nigerian university affiliation. Run a first check or read one of our 11 detailed reviews.</p>
+            <p id="country-intro">Find a paper with a Nigerian university affiliation. Run a first check or read one of our 11 detailed reviews.</p>
             <form role="search" id="paper-search">
               <label for="query" class="sr">Search by paper title, author or DOI</label>
               <div class="search-box"><i data-icon="search"></i>
@@ -112,7 +114,7 @@
       <section id="library" class="wrap" aria-labelledby="library-heading">
         <div class="shelf">
           <div>
-            <div class="eyebrow"><span></span>Reviewed collection</div>
+            <div class="eyebrow"><span></span><b id="collection-label">Reviewed collection</b></div>
             <div class="lib-head">
               <h2 id="library-heading">Latest papers</h2>
               <span class="paper-count" id="paper-count"></span>
@@ -121,7 +123,7 @@
             <div id="feed"></div>
             <button class="quiet" id="expand-feed" aria-controls="feed"></button>
           </div>
-          <div class="coverage">
+          <div class="coverage" id="coverage">
             <h3>Collection by</h3>
             <div class="modes" role="group" aria-label="Group papers by">
               <button aria-pressed="true" data-axis="field">Field</button>
@@ -133,14 +135,25 @@
             <p id="bar-guide"></p>
           </div>
         </div>
-        <div class="citation-strip">
+        <div class="citation-strip" data-ng>
           <div><h3>Inside the bibliographies</h3>
             <p>We screened 409 references and added notes on 131. Four DOIs led to a different work. Nine entries had DOIs that didn’t resolve, including one shared by two papers. A broken link alone tells us little about the underlying work.</p></div>
           <div><button id="see-refs" class="button ink" aria-haspopup="dialog">Explore citations<i data-icon="right"></i></button>
             <a class="quiet" href="citations/register.csv" download>Download CSV</a></div>
         </div>
       </section>
-      <section id="labels" class="wrap" aria-labelledby="labels-heading">
+      <section class="wrap section" data-global id="country-methods" hidden aria-labelledby="country-about">
+        <div class="eyebrow"><span></span>Sources &amp; scope</div>
+        <h2 id="country-about">About this collection</h2>
+        <p id="country-about-text"></p>
+        <p>We checked the titles, DOIs and dates against Crossref. OpenAlex supplies the field and publication type. We group papers by the institution listed in the author’s affiliation. This says nothing about nationality. These selections cannot represent a country’s entire research output.</p>
+        <details class="review-guide"><summary>What does a live check cover?</summary>
+          <p>Valyu searches academic sources. OpenAlex can fill gaps. We check direct count–percentage pairs in available text, look for duplicate identifiers and notices, and compare up to 120 distinct reference DOIs with available titles. Missing sources, adjusted estimates and translations can all affect results. No paper receives a grade.</p>
+          <p>We share public search terms and DOIs with the research indexes. Searches do not enter the public collection. Usage limits are three per minute and twelve per day per connection, with sixty daily across the site. Daily limits reset at midnight UTC.</p>
+        </details>
+        <div class="card-actions"><a class="quiet" href="https://github.com/unicodeveloper/trial-lens/blob/main/REPRODUCING.md" target="_blank" rel="noopener noreferrer">See selection methods<i data-icon="out"></i></a><a class="quiet" href="/#library" id="back-ng">Read the Nigerian reviews<i data-icon="right"></i></a></div>
+      </section>
+      <section id="labels" data-ng class="wrap" aria-labelledby="labels-heading">
         <h2 id="labels-heading">Review notes</h2>
         <p class="lead">Each colour and icon identifies a type of check. We don’t grade papers, researchers or universities.
           Select a label for an example.</p>
@@ -154,7 +167,7 @@
           <p></p>
         </details>
       </section>
-      <section id="research" class="wrap section" aria-labelledby="research-heading">
+      <section id="research" data-ng class="wrap section" aria-labelledby="research-heading">
         <div class="section-heading">
           <h2 id="research-heading">Beyond clinical trials</h2>
           <a class="more jump" href="#findings">Skip to trials<i data-icon="down"></i></a>
@@ -162,7 +175,7 @@
         <p class="lead">Open any of these five studies to compare the numbers, inspect the sources and see a question for reviewers.</p>
         <div id="briefs"></div>
       </section>
-      <section id="findings" class="wrap section" aria-labelledby="fh">
+      <section id="findings" data-ng class="wrap section" aria-labelledby="fh">
         <div class="section-heading">
           <h2 id="fh">Clinical trials</h2>
           <div class="pager">
@@ -256,7 +269,7 @@
           to read the full reports.</noscript
         >
       </section>
-      <section class="beyond" id="claims" aria-labelledby="ch">
+      <section class="beyond" id="claims" data-ng aria-labelledby="ch">
         <div class="wrap section">
           <div class="section-heading"><h2 id="ch">Beyond the numbers</h2></div>
           <p class="lead">
@@ -266,7 +279,7 @@
           <div id="questions"></div>
         </div>
       </section>
-      <section id="peer-review" aria-labelledby="rh" class="wrap section">
+      <section id="peer-review" data-ng aria-labelledby="rh" class="wrap section">
         <div class="section-heading">
           <h2 id="rh">Were the papers peer reviewed?</h2>
         </div>
@@ -299,7 +312,7 @@
         </p>
         <aside id="history"></aside>
       </section>
-      <section id="methods" aria-labelledby="mh">
+      <section id="methods" data-ng aria-labelledby="mh">
         <div class="wrap section">
           <div class="method-intro">
             <div class="eyebrow"><span></span>Scope &amp; limitations</div>
@@ -320,7 +333,7 @@
           <div class="steps">
             <details>
               <summary>What does live search check?</summary>
-              <p>Typing searches the 11 reviews locally. Submitting sends your terms to Valyu’s academic index. When a name or exact title identifies one reviewed paper, we search its DOI directly. OpenAlex can fill gaps for author names, titles and DOIs. We look for a Nigerian education affiliation in institutional records or the reviewed papers. Results are limited to this review period and may miss papers with incomplete records.</p>
+              <p>Typing searches the 11 reviews locally. Submitting sends your terms to Valyu’s academic index. When a name or exact title identifies one reviewed paper, we search its DOI directly. OpenAlex can fill gaps for author names, titles and DOIs. We look for an education affiliation in the selected country using institutional records and the local catalogue. Results are limited to this review period and may miss papers with incomplete records.</p>
               <p>Live results use abstracts and indexed excerpts. We check simple count–percentage pairs for agreement within rounding precision. Weighted estimates and adjusted percentages may differ for good reasons. We use Crossref for notices and deposited references, then look up at most 120 distinct reference DOIs per paper via OpenAlex and Crossref. Entries and titles with at least five distinct words of four or more characters are compared for shared words. No overlap prompts a closer look. Shared words cannot establish that the source supports a claim.</p>
               <p>These checks can suggest a question or reproduce arithmetic. Only the reviewed notes suggest corrections. Searches never enter the feed. We send DOI lookups to the indexes, store no search text in the application and use short-lived counters for usage limits. Live search allows three requests per minute and twelve per UTC day per connection, with sixty daily across the site. The reviewed collection remains available without a quota.</p>
             </details>
@@ -455,6 +468,19 @@
       ><span>Independent audit · 17 December 2026</span
       ><a href="#overview">Back to top<i data-icon="up"></i></a>
     </footer>
+    <dialog id="country-picker" aria-labelledby="country-heading">
+      <div class="country-top">
+        <span id="country-heading">Choose a country</span>
+        <button type="button" aria-label="Close country selector" id="dismiss-countries" autofocus><i data-icon="close"></i></button>
+      </div>
+      <div class="country-search">
+        <i data-icon="search"></i>
+        <input type="search" autocomplete="off" spellcheck="false" aria-label="Filter countries" placeholder="Find a country" id="country-filter" aria-controls="country-list"/>
+      </div>
+      <div id="country-list" role="group" aria-label="Research collections"></div>
+      <div class="country-foot"><span id="country-count" role="status"></span><span>By university affiliation</span></div>
+    </dialog>
+    <span class="sr" role="status" id="country-status"></span>
     <dialog id="citations" aria-labelledby="cite-title">
       <div class="dialog-bar"><span class="label">Reference register</span>
         <button class="round" aria-label="Close citations" autofocus><i data-icon="close"></i></button>

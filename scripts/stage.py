@@ -6,7 +6,7 @@ public=Path("work/deploy/public")
 public.mkdir(exist_ok=True,parents=True)
 with ZipFile("trial-lens-public-upload.zip") as z:
     for name in z.namelist():
-        assert re.fullmatch(r'(?:index.html|_worker.js|_routes.json|styles.css|library.js|app.js|audit-data.js|trial-audit.zip|assets/(?:fonts/)?[\w.-]+|citations/register.csv)',name)
+        assert re.fullmatch(r'(?:index.html|_worker.js|_routes.json|styles.css|library.js|countries.js|app.js|audit-data.js|trial-audit.zip|assets/(?:fonts/)?[\w.-]+|citations/register.csv)',name)
     assert not {p.relative_to(public).as_posix() for p in public.rglob('*') if p.is_file()}-set(z.namelist())
     z.extractall(public)
 db=sys.argv[1] if len(sys.argv)>1 else re.search(r'"database_id": "([0-9a-f-]+)"',Path("work/d1.log").read_text())[1]

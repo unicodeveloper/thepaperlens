@@ -3,6 +3,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||"playwright-core");
 const assert=require("node:assert/strict");
 const path=require("node:path");
 const fs=require("node:fs");
+fs.mkdirSync("work",{recursive:true});
 (async()=>{
   const b=await chromium.launch({executablePath:process.env.CHROME_BIN||'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});
   try{

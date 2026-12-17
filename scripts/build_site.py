@@ -2,8 +2,11 @@
 
 import json
 from pathlib import Path
+from hashlib import sha256
+import re
 from zipfile import ZipFile, ZIP_DEFLATED
 from scipy.stats import t
+from catalogue import verify as verify_catalogue
 
 
 def load(key):
@@ -49,7 +52,12 @@ directory=load("directory")
 registry=json.loads(Path("citations/register.json").read_text())
 assert len(registry)==409 and sum(bool(r["assessment"]) for r in registry)==131
 assert list(directory)==list("DTMBCHSLPGN")
+regions=load("regions")
+catalogue=load("catalogue")
+verify_catalogue(catalogue)
 entry = {
+    "regions":regions,
+    "catalogue":catalogue,
     "directory":directory,
     "registry":registry,
     "studies": studies,
@@ -139,11 +147,11 @@ lines += [
 Path("CLAIMS.md").write_text("\n\n".join(lines) + "\n")
 
 
-def bundle(name, files):
+def bundle(name, files, aliases=None):
     with ZipFile(name, "w", compression=ZIP_DEFLATED, compresslevel=9) as z:
         for f in sorted(files):
             if Path(f).is_file():
-                z.write(f)
+                z.write(f, (aliases or {}).get(f,f))
 
 
 bundle(
@@ -153,7 +161,7 @@ bundle(
         *[str(f) for f in Path("citations").glob("*.*") if f.suffix in (".py",".json",".csv",".md")],
         "REVIEW-NOTES.md",
         "RECHECK.md",
-        "README.md",
+        "REPRODUCING.md",
         "CLAIMS.md",
         "requirements.txt",
         *map(str, Path("expansion").glob("*.md")),
@@ -162,14 +170,35 @@ bundle(
         *map(str, Path("evidence").glob("*.*")),
         *map(str, Path("scripts").glob("*.py")),
     ],
+    aliases={"REPRODUCING.md":"README.md"},
 )
 if Path("index.html").exists():
-    searchIndex={
-        v[0].lower():dict(authors=v[5],title=paper["title"])
+    # Keep returning browsers from mixing an earlier catalogue with a new UI.
+    index=Path("index.html")
+    source=index.read_text()
+    for asset in ["styles.css","audit-data.js","app.js","library.js","countries.js"]:
+        version=sha256(Path(asset).read_bytes()).hexdigest()[:12]
+        source,count=re.subn('="'+re.escape(asset)+r'(?:\?v=[0-9a-f]+)?"',
+                             '="'+asset+'?v='+version+'"', source)
+        assert count==1, asset
+    if source!=index.read_text():
+        index.write_text(source)
+    # Only the country names and public ROR, DOI and author metadata reach the worker.
+    searchIndex={"NG":{
+        v[0].lower():dict(authors=v[5].split(", "),title=paper["title"],universities=v[4])
         for v,paper in zip(directory.values(),[p for s in studies for p in s["papers"]]+research)
-    }
-    compiled=Path("worker.mjs").read_text().replace("/* ROR_INDEX */ {}",json.dumps(load("ng-education"))).replace("/* REVIEW_INDEX */ {}",json.dumps({v[0].lower():v[4] for v in directory.values()}))
-    compiled=compiled.replace("/* NAME_INDEX */ {}",json.dumps(searchIndex))
+    }}
+    for cc,items in catalogue.items():
+        searchIndex[cc]={p['doi']:dict(authors=p['authors'],title=p['title'],date=p['date'],journal=p['journal'],universities=list(p['institutions'].values())) for p in items}
+    compiled=Path("worker.mjs").read_text()
+    for marker,data in [
+        ("ROR_INDEX",{"NG":load("ng-education"),**load("international-education")}),
+        ("NAME_INDEX",searchIndex),
+        ("COUNTRIES",{cc:pair[0] for cc,pair in regions.items()}),
+    ]:
+        key=f"/* {marker} */ {{}}"
+        assert compiled.count(key)==1
+        compiled=compiled.replace(key,json.dumps(data,ensure_ascii=False,separators=(",",":")))
     Path("_worker.js").write_text(compiled)
     bundle(
         "trial-lens-public-upload.zip",
@@ -180,6 +209,7 @@ if Path("index.html").exists():
             "styles.css",
             "app.js",
             "library.js",
+            "countries.js",
             "citations/register.csv",
             "audit-data.js",
             "trial-audit.zip",
@@ -198,10 +228,12 @@ if Path("index.html").exists():
             "styles.css",
             "app.js",
             "library.js",
+            "countries.js",
             "citations/register.csv",
             "scripts/test-site.cjs",
             "scripts/test-worker.mjs",
             "scripts/test-library.cjs",
+            "scripts/test-countries.cjs",
             "worker.mjs",
             "schema.sql",
             "DEPLOY.md",
@@ -246,7 +278,7 @@ if Path("index.html").exists():
         el["href"] = uri(el["href"])
     for el in html.select("script[src]"):
         script = html.new_tag("script")
-        script.string = Path(el["src"]).read_text().replace("</script>", r"<\/script>")
+        script.string = Path(el["src"].split("?",1)[0]).read_text().replace("</script>", r"<\/script>")
         el.decompose()
         html.body.append(script)
     licenses = html.new_tag("script", type="text/plain", id="asset-licenses")

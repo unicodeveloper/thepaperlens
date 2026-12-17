@@ -423,8 +423,8 @@ document.addEventListener("keydown", (e) => {
     menu.focus();
   }
 });
-const anchors = $$("#nav a");
 function syncNav() {
+  const anchors = $$("#nav a").filter(link=>!link.hidden);
   const atBottom =
     window.innerHeight + window.scrollY >=
     document.documentElement.scrollHeight - 4;
@@ -433,7 +433,8 @@ function syncNav() {
     : anchors
         .filter(
           (link) =>
-            $(link.hash).getBoundingClientRect().top <= mast.offsetHeight + 100,
+            // On desktop, Coverage starts just below the Library heading.
+            $(link.hash).getBoundingClientRect().top <= mast.offsetHeight + (link.hash === "#coverage" ? 24 : 100),
         )
         .at(-1) || anchors[0];
   anchors.forEach((el) => {

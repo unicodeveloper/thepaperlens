@@ -348,7 +348,7 @@ footer a svg {
 .illustration {
   position: absolute;
   inset: 0 calc((var(--width) - 100vw) / 2) 0 auto;
-  width: min(55.5vw, 956px);
+  width: min(51.5vw, 916px);
   mix-blend-mode: multiply;
   user-select: none;
 }
@@ -1129,7 +1129,7 @@ body:has(dialog[open]) {
     --head: 76px;
   }
   .illustration {
-    width: 56vw;
+    width: 51.5vw;
   }
   .hero {
     min-height: 0;
@@ -1184,8 +1184,8 @@ body:has(dialog[open]) {
     height: 32px;
   }
   .illustration {
-    width: 57vw;
-    right: -6vw;
+    width: 50vw;
+    right: -5.5vw;
   }
   .hero-cta {
     flex-wrap: wrap;
@@ -2349,3 +2349,95 @@ html.still *::after {
 }
 @media(max-width:420px){.repo-methods{font-size:14px;gap:9px}}
 @media print {.repo-corner{display:none}}
+/* Country selector */
+#h1 .country-line {
+  display:inline-block; white-space:nowrap; font-size:calc(1em * var(--line-scale, 1));
+  vertical-align:baseline; letter-spacing:-.053em;
+}
+#country-trigger {
+  position:relative; display:inline-block; padding:0 .41em .015em 0;
+  line-height:inherit; letter-spacing:inherit; vertical-align:baseline;
+  color:var(--ink); border-radius:6px; text-align:left;
+}
+#h1 #country-word{display:inline-block;position:relative;z-index:1;color:inherit}
+.motion #country-trigger .swash{animation:underline-country .65s cubic-bezier(.17,.75,.22,1) .32s backwards}
+@keyframes underline-country{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+#country-trigger:focus-visible{outline:none}
+#country-trigger:focus-visible .country-indicator{outline:2px solid var(--ember);outline-offset:3px}
+@media(min-width:721px) and (max-width:970px){
+  #country-intro{max-width:93%}
+  .hero .illustration{width:48vw}
+}
+@media(min-width:721px) and (max-width:840px){.search-box>svg{display:none}}
+#country-trigger .swash{
+  position:absolute;left:.035em;bottom:-.062em;width:calc(100% - .43em);
+  height:.105em;fill:var(--red);transform-origin:left;
+}
+.country-indicator{
+  position:absolute;right:.025em;top:50%;margin-top:-.105em;
+  width:.30em;height:.30em;border-radius:50%;background:#d73610;color:#fff;
+  fill:none;stroke:currentColor;stroke-width:2.45;stroke-linejoin:round;stroke-linecap:round;
+  transition:transform .32s cubic-bezier(.2,.86,.3,1),background-color .2s;
+}
+#country-trigger:hover .country-indicator{transform:translateY(8%) scale(1.07);background:#b22a0e}
+#country-trigger[aria-expanded=true] .country-indicator{transform:rotate(180deg)}
+#collection-label{font-weight:inherit}
+#country-picker {
+  position:fixed;inset:auto;margin:0;overflow:hidden;padding:0;max-width:none;
+  width:min(478px,calc(100vw - 24px));border-radius:17px;
+  background:var(--bg);border:1px solid #d3d3c7;color:var(--ink);
+  box-shadow:0 26px 65px #29251e27,0 4px 14px #29251e0d;
+  transform-origin:20% 0;overscroll-behavior:contain;
+}
+#country-picker[open]{display:flex;flex-direction:column}
+body:has(#country-picker[open]){overflow:hidden}
+#country-picker::backdrop{background:rgba(30,27,14,.10)}
+.country-top,.country-search,.country-foot,#country-list button{
+  display:flex;align-items:center;
+}
+.country-top,.country-foot{justify-content:space-between}
+.country-top{margin:13px 15px 9px 21px;font-size:19px;font-weight:600;letter-spacing:-.03em}
+#dismiss-countries{width:32px;height:32px;color:var(--muted);border-radius:50%}
+#dismiss-countries:hover{background:var(--wash);color:var(--ink)}
+#dismiss-countries svg{width:17px;height:17px}
+.country-search{border:1px solid #d4d2ca;border-radius:9px;margin:0 17px;padding:0 12px;gap:10px;background:white}
+.country-search:focus-within{border-color:#bc381f;box-shadow:0 0 0 2px var(--tint)}
+.country-search svg{width:18px;height:18px;color:var(--muted)}
+#country-filter{font:inherit;font-size:16px;outline:none;border:0;flex:1;min-width:0;padding:10px 0;background:none}
+#country-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 7px;padding:4px 8px 6px;margin:8px;overflow-y:auto;scrollbar-width:thin;overscroll-behavior:contain;min-height:0}
+#country-list button{font-size:15px;line-height:1.18;font-weight:500;padding:10px 11px;gap:10px;justify-content:flex-start;min-height:43px;text-align:left;border-radius:8px}
+#country-list button:hover{background:var(--wash)}
+#country-list button:focus-visible{outline-offset:-2px;outline-width:2px}
+#country-list button[aria-pressed=true]{background:#ffebdf;color:#a6280a;font-weight:700}
+#country-list button svg{width:17px;margin-left:auto}
+#country-list .flag{font-size:21px;line-height:1}
+#country-list p{grid-column:1/-1;font-size:15px;padding:22px 8px}
+.country-foot{border-top:1px solid var(--line);color:var(--muted);padding:11px 20px;font-size:13px;background:var(--wash)}
+.country-foot span:first-child{font-weight:600;color:var(--ink)}
+#country-methods h2{margin:18px 0}
+#country-methods p{line-height:1.65;max-width:72ch;margin-bottom:14px}
+#country-methods .card-actions{margin-top:22px}
+.indexed .review-link{line-height:1.32}
+.indexed .review-link svg{align-self:flex-start;margin-top:4px}
+.indexed .by-author{margin:9px 0 4px;color:var(--ink)}
+.indexed .run-check{color:var(--ember);gap:5px}
+.indexed .card-actions{margin-top:11px;gap:7px 14px}
+.indexed .run-check:hover{text-decoration:underline}
+#coverage{scroll-margin-top:20px}
+#suggest{max-height:300px;overflow:auto;overscroll-behavior:contain}
+#overview:has(#suggest:not([hidden])){overflow:visible;position:relative;z-index:2}
+html:has(#suggest:not([hidden])){overflow-x:clip}
+#bars span,.indexed,.review-link,#filtered span,.indexed .kicker{overflow-wrap:anywhere}
+.still .country-indicator{transition:none}
+@media(max-width:720px){
+  #country-picker{width:min(440px,calc(100vw - 24px))}
+  .country-top{margin:10px 11px 7px 16px}
+  .country-search{margin:0 13px}
+  #country-list{padding:3px;margin:6px;gap:3px}
+  #country-list button{font-size:14px;gap:7px;padding:9px 6px;min-height:46px}
+  #country-list .flag{font-size:19px}
+  .country-foot{font-size:12px;padding:10px 15px}
+  .country-indicator{width:.36em;height:.36em;right:0}
+}
+@media(max-width:355px){#country-list{grid-template-columns:1fr}}
+@media(max-height:345px){.country-foot{display:none}.country-top{margin:4px 12px}.country-search input{padding-block:6px}}
